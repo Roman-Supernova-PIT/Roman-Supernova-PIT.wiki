@@ -16,3 +16,9 @@
 
 * Science working group liaisons: Dan Scolnic & Rebekah Hounsell
 * HLTD Core-community survey definition liaison: Rebekah Hounsell
+
+## External - Technical Working Group Members
+
+* Software
+* Calibration
+* Simulation
