@@ -13,7 +13,7 @@
 * Project manager/scientist - Dan & Rebekah
 
 * Chief of Software and Data - Ben
-* Empress of Software - Meg
+* Chief Software Architect - Meg
 * Pipeline Managers
     * Simulation & Characterization - Kessler
     * Spec - Russel
