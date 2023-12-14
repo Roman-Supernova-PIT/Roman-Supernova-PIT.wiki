@@ -8,7 +8,12 @@
     * Diane Markoff
 * publication
 * e-board
-    * ...
+    * Diane Markoff
+    * Lou Strolger
+    * Masao Sako
+    * Megan Posey
+    * Russell Ryan
+    * Susana Deustua
 
 * Project manager/scientist - Dan & Rebekah
 
