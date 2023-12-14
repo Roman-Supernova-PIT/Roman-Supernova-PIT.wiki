@@ -28,8 +28,9 @@
     * Spec - Bhavin (lead) & Lou (deputy)
 
 
-## External - SOC/SCC
+## External - Project/SOC/SCC
 
+* Implementation science working group - Dan & Rebekah
 * Software rep with STScI: Ben Rose
 * Prism rep with IPAC: David Rubin
 
@@ -42,16 +43,15 @@
 
 ## External - Community
 
-* Science working group liaisons: Dan Scolnic (lead) & Rebekah Hounsell (deputy)
+* Roman Science Collaboration liaisons: 
 * HLTD Core-community survey definition liaison: Rebekah Hounsell
 
 
 ## External - Technical Working Group Members
 
 * Software
-    * Ben, Meg, -- Get Rob and Rick and MWV to go
+    * Ben, Meg, -- Get Rob and Rick and MWV and Russel to go
 * Calibration
-    * David, Stefano (partical), Susana, Rebekah, Ben
+    * David, Stefano (partial), Susana, Rebekah, Ben -- get MWV to go
 * Simulation
-    * Troxel
-
+    * Troxel - need to get Justin, Lauren, & Rick
