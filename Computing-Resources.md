@@ -1,9 +1,9 @@
 
 
-* [[NASA NCCS]]
-* [[Duke]]
-* [[U Chicago, Midway2]]
-* [[NERSC]]
+* [[Computing Resources/NASA NCCS]]
+* [[Computing Resources/Duke]]
+* [[Computing Resources/U Chicago, Midway2]]
+* [[Computing Resources/NERSC]]
 
 ---
 
