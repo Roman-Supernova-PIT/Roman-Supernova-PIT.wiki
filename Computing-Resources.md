@@ -4,7 +4,7 @@ Allocations
 |----------|----------|---------------|---------|---------------|-------|
 | NCCS     | 35M hrs  | yes           | 5 TB    | calibration   | contact Rebekah for access|
 | Duke DCC | 75 nodes | yes           | 315 TB  | pixel sims    | contact Dan for access |
-| Midway 2 | 2M hrs   | yes           | ~1 TB   | catalog sims  | contact Rick for access |
+| Midway 2 | 1M hrs   | yes           | ~1 TB   | catalog sims  | contact Rick for access |
 | NSERC    | 500 hrs  | yes           | 20 TB, shared | testing and collaborations with DESC | contact Ben for access |
 
 ---
@@ -19,8 +19,9 @@ Allocations
 # NCCS
 
 Not a storage place and who do ask
-Could be used for image subtraction and forward modeling GPU intensive .  
+Could be used for image subtraction and forward modeling GPU intensive.  
 Spectra likely to be GPU intensive as well
+Use the PRISM CPUs when working with data on ADAPT.
 
 
 # DCC
