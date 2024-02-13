@@ -1,10 +1,39 @@
+Allocations
 
-
-* [[Computing Resources/NASA NCCS]]
-* [[Computing Resources/Duke]]
-* [[Computing Resources/U Chicago, Midway2]]
-* [[Computing Resources/NERSC]]
+| Computer | CPU      | GPU available | Storage | Current Usage | Access |
+|----------|----------|---------------|---------|---------------|-------|
+| NCCS     | 35M hrs  | yes           | 5 TB    | calibration   | contact Rebekah for access|
+| Duke DCC | 75 nodes | yes           | 315 TB  | pixel sims    | contact Dan for access |
+| Midway 2 | 2M hrs   | yes           | ~1 TB   | catalog sims  | contact Rick for access |
+| NSERC    | 500 hrs  | yes           | 20 TB, shared | testing and collaborations with DESC | contact Ben for access |
 
 ---
 
-Allocations
+* NASA [NCCS](#NCCS)
+* Duke [DCC](#DCC)
+* U. Chicago [Midway2](#Midway2)
+* [NERSC](#NERSC)
+
+---
+
+# NCCS
+
+Not a storage place and who do ask
+Could be used for image subtraction and forward modeling GPU intensive .  
+Spectra likely to be GPU intensive as well
+
+
+# DCC
+
+Easy access which can be maintained - can sort out accounts for PIT members
+Whole Dept. 30,000 available vCPU-cores and 850 GPUs for shared use
+Probable use: Storage of image sims in DCC (Roman side 70 TB - DESC bigger)
+
+
+# Midway2
+
+batch jobs - https://rcc-uchicago.github.io/user-guide/slurm-sbatch/?h=squeue#squeue-status-and-reason-codes
+
+# NERSC
+
+Group m4385 and titled Roman Supernova Cosmology
