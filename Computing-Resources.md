@@ -25,6 +25,8 @@ Could be used for image subtraction and forward modeling GPU intensive.
 Spectra likely to be GPU intensive as well
 Use the PRISM CPUs when working with data on ADAPT.
 
+Details on ADAPT and getting access to project data are on [Outerspace](https://outerspace.stsci.edu/pages/viewpage.action?pageId=38176139).
+
 
 # DCC
 
