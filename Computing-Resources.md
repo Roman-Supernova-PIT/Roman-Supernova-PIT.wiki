@@ -2,8 +2,8 @@ Allocations
 
 | Computer | CPU      | GPU available | Storage | Current Usage | Access |
 |----------|----------|---------------|---------|---------------|--------|
-| NCCS     | 35M hrs  | yes           | 5 TB    | calibration   | contact Rebekah for access|
-| Duke DCC | 75 nodes | yes           | 315 TB  | pixel sims    | contact Dan for access |
+| NCCS     | 35M hrs  | yes           | 5 TB    | calibration & spec? & cat sims later? | contact Rebekah for access|
+| Duke DCC | 75 nodes | yes           | 315 TB  | pixel sims & phot?   | contact Dan for access |
 | Midway 2 | 1M hrs   | yes           | ~1 TB   | catalog sims  | contact Rick for access |
 | NSERC    | 500 hrs  | yes           | 20 TB, shared | testing and collaborations with DESC | contact Ben for access |
 | NAS (@Ames) | 0     | yes           | more than NCCS | photometry on GPU? maybe not cat sims | |
