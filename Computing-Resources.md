@@ -10,6 +10,16 @@ Allocations
 
 ---
 
+Data Location 
+
+|     | Cluster | File Path | Point of Contact
+|:----|:--------|:----------|:----------------|
+| Roman-DESC image sims | Duke DCC | ? | Troxel
+| SCC Survey Variations | Midway 2 |  | Rick K.
+| HLTDS Time Domain Forecast | Midway 2 | | Ben R.
+
+---
+
 * NASA [NCCS](#NCCS)
 * Duke [DCC](#DCC)
 * U. Chicago [Midway2](#Midway2)
