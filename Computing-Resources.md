@@ -12,12 +12,12 @@ Allocations
 
 Data Location 
 
-|     | Cluster | File Path | Point of Contact
-|:----|:--------|:----------|:----------------|
-| Roman-DESC image sims [Roman] | Duke DCC | /hpc/group/cosmology/RomanDESC_sims_2024 | Troxel
-| Roman-DESC image sims [Sample Roman] | NERSC | /global/cfs/cdirs/m4385/www/sims/RomanDESC/ | Rob Knop
-| SCC Survey Variations | Midway 2 |  | Rick K.
-| HLTDS Time Domain Forecast | Midway 2 | | Ben R.
+|     | Cluster | group | File Path | Point of Contact
+|:----|:--------|:------|:----------|:----------------|
+| Roman-DESC image sims [Roman] | Duke DCC | `cosmology` | `/hpc/group/cosmology/RomanDESC_sims_2024` | Troxel
+| Roman-DESC image sims [Sample Roman] | NERSC | `m4385` | `/global/cfs/cdirs/m4385/www/sims/RomanDESC` | Rob Knop
+| SCC Survey Variations | Midway 2 | |  | Rick K.
+| HLTDS Time Domain Forecast | Midway 2 | | | Ben R.
 
 
 ---
@@ -32,7 +32,7 @@ Data Location
 
 # NCCS
 
-Not a storage place and who do ask
+Not a storage place.
 Could be used for image subtraction and forward modeling GPU intensive.  
 Spectra likely to be GPU intensive as well
 Use the PRISM CPUs when working with data on ADAPT.
@@ -42,7 +42,7 @@ Details on ADAPT and getting access to project data are on [Outerspace](https://
 
 # DCC
 
-Easy access which can be maintained - can sort out accounts for PIT members
+Easy access which can be maintained - can sort out accounts for PIT members group `cosmology`
 Whole Dept. 30,000 available vCPU-cores and 850 GPUs for shared use
 Probable use: Storage of image sims in DCC (Roman side 70 TB - DESC bigger)
 
