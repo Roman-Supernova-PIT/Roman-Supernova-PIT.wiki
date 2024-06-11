@@ -14,9 +14,11 @@ Data Location
 
 |     | Cluster | File Path | Point of Contact
 |:----|:--------|:----------|:----------------|
-| Roman-DESC image sims | Duke DCC | ? | Troxel
+| Roman-DESC image sims [Roman] | Duke DCC | /hpc/group/cosmology/RomanDESC_sims_2024 | Troxel
+| Roman-DESC image sims [Sample Roman] | NERSC | /global/cfs/cdirs/m4385/www/sims/RomanDESC/ | Rob Knop
 | SCC Survey Variations | Midway 2 |  | Rick K.
 | HLTDS Time Domain Forecast | Midway 2 | | Ben R.
+
 
 ---
 
