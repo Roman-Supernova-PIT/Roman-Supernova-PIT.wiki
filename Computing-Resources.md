@@ -62,6 +62,33 @@ Easy access which can be maintained - can sort out accounts for PIT members grou
 Whole Dept. 30,000 available vCPU-cores and 850 GPUs for shared use
 Probable use: Storage of image sims in DCC (Roman side 70 TB - DESC bigger)
 
+## Activating conda
+
+Each time you log in you will need to run (or add to you login script).
+```
+module load Anaconda3/2024.02
+conda activate /hpc/group/cosmology/roman-sn-pit/conda_env/envs/sn-pit-dev
+```
+
+The first time, you will need to run `conda init $SHELL` after `module load Anaconda3/2024.02`.
+It may be convenient to adjust environment path names with `conda config --set env_prompt '({name})'`.
+
+<details>
+
+<summary>Conda Installation Instructions</summary>
+
+This is what got me from zero to installing a new env from a file.
+
+```bash
+   module load Anaconda3/2024.02
+   conda init $SHELL
+   cd /hpc/group/cosmology/roman-sn-pit/conda_env/
+   conda env create -f sn_pit_dev.yaml -p ./envs/sn-pit-dev
+   conda config --set env_prompt '({name})'
+   conda activate /hpc/group/cosmology/roman-sn-pit/conda_env/envs/sn-pit-dev
+```
+</details>
+
 
 # Midway2
 
