@@ -40,6 +40,21 @@ Use the PRISM CPUs when working with data on ADAPT.
 
 Details on ADAPT and getting access to project data are on [Outerspace](https://outerspace.stsci.edu/pages/viewpage.action?pageId=38176139).
 
+## Requesting access
+
+- Complete the NCCS User Administration Request Form, available from the NCCS Web-site
+at the following URL: [https://www.nccs.nasa.gov/sites/default/files/NCCS_User_Administration_Request_Form_Fillable_1.pdf](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nccs.nasa.gov%2Fsites%2Fdefault%2Ffiles%2FNCCS_User_Administration_Request_Form_Fillable_1.pdf&data=05%7C02%7CBen_Rose%40baylor.edu%7Cff5cfb2f02c24c5e875208dc275e6adb%7C22d2fb35256a459bbcf4dc23d42dc0a4%7C0%7C0%7C638428533726416451%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=PHLA3I9aNtTVVsXI8xwHY%2BTsv1NF4GDKS2SUgbUALLg%3D&reserved=0)
+    - On the form please specify the following:
+    - Type of request: Addition
+    - NCCS Computing system to add: b and d
+    - Preferred Shell Program: Bourne-again Shell (bash)
+    - Computational Project: S2996, Scolnic, Add
+- Forward your completed form to Dan for his review and signature
+- Dan then signs the completed forms and forwards to the NCCS via [support@nccs.nasa.gov](mailto:support@nccs.nasa.gov), for processing.
+
+Please contact Rebekah, Ben, Dan, or the NCCS support help desk ([support@nccs.nasa.gov](mailto:support@nccs.nasa.gov)) if you run into any problems.
+
+
 
 # DCC
 
