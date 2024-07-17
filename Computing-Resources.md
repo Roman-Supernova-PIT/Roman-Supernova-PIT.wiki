@@ -66,23 +66,21 @@ Probable use: Storage of image sims in DCC (Roman side 70 TB - DESC bigger)
 
 Each time you log in you will need to run (or add to you login script).
 ```
-module load Anaconda3/2024.02
-conda activate /hpc/group/cosmology/roman-sn-pit/conda_env/envs/sn-pit-dev
+source /hpc/group/cosmology/roman-sn-pit/conda_env/setup_roman_snpit.sh
 ```
 
-The first time, you will need to run `conda init bash` after `module load Anaconda3/2024.02`. This assumes
-that you are using bash; if you are using another shell perform the proper conda init.
-It may be convenient to adjust environment path names with `conda config --set env_prompt '({name})'`.
+It may be convenient to adjust your Conda environment display setting with `conda config --set env_prompt '({name})'`.
+This makes it so Conda environments defined by a path only show the final folder, and not the full path.
 
 <details>
 
-<summary>Conda Installation Instructions</summary>
+<summary>Conda Zero to Running</summary>
 
-This is what got me from zero to installing a new env from a file.
+This is what got me (Ben Rose) from zero to installing a new env from a file.
 
 ```bash
    module load Anaconda3/2024.02
-   conda init $SHELL
+   conda init zsh
    cd /hpc/group/cosmology/roman-sn-pit/conda_env/
    conda env create -f sn_pit_dev.yaml -p ./envs/sn-pit-dev
    conda config --set env_prompt '({name})'
