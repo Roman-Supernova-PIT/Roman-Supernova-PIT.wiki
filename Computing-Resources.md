@@ -70,7 +70,8 @@ module load Anaconda3/2024.02
 conda activate /hpc/group/cosmology/roman-sn-pit/conda_env/envs/sn-pit-dev
 ```
 
-The first time, you will need to run `conda init $SHELL` after `module load Anaconda3/2024.02`.
+The first time, you will need to run `conda init bash` after `module load Anaconda3/2024.02`. This assumes
+that you are using bash; if you are using another shell perform the proper conda init.
 It may be convenient to adjust environment path names with `conda config --set env_prompt '({name})'`.
 
 <details>
