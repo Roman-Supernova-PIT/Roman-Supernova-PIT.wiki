@@ -1,5 +1,6 @@
-Allocations
+# Computing Systems
 
+## Systems and Allocations
 | Computer | CPU      | GPU available | Storage | Current Usage | Access |
 |----------|----------|---------------|---------|---------------|--------|
 | NCCS     | 35M hrs  | yes           | 5 TB    | calibration & spec? & cat sims later? | contact Rebekah for access|
@@ -10,7 +11,7 @@ Allocations
 
 ---
 
-Data Location 
+## Datasets and Locations
 
 |     | Cluster | group | File Path | Point of Contact
 |:----|:--------|:------|:----------|:----------------|
@@ -20,16 +21,14 @@ Data Location
 | SCC Survey Variations | Midway 2 | |  | Rick Kessler
 | HLTDS Time Domain Forecast | Midway 2 | | | Ben Rose
 
-
 ---
+# Systems
 
 * NASA [NCCS](#NCCS)
 * Duke [DCC](#DCC)
 * U. Chicago [Midway2](#Midway2)
 * [NERSC](#NERSC)
 * [NAS](#NAS)
-
----
 
 # NCCS
 
@@ -40,7 +39,7 @@ Use the PRISM CPUs when working with data on ADAPT.
 
 Details on ADAPT and getting access to project data are on [Outerspace](https://outerspace.stsci.edu/pages/viewpage.action?pageId=38176139).
 
-## Requesting access
+### Requesting access
 
 - Complete the NCCS User Administration Request Form, available from the NCCS Web-site
 at the following URL: [https://www.nccs.nasa.gov/sites/default/files/NCCS_User_Administration_Request_Form_Fillable_1.pdf](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nccs.nasa.gov%2Fsites%2Fdefault%2Ffiles%2FNCCS_User_Administration_Request_Form_Fillable_1.pdf&data=05%7C02%7CBen_Rose%40baylor.edu%7Cff5cfb2f02c24c5e875208dc275e6adb%7C22d2fb35256a459bbcf4dc23d42dc0a4%7C0%7C0%7C638428533726416451%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=PHLA3I9aNtTVVsXI8xwHY%2BTsv1NF4GDKS2SUgbUALLg%3D&reserved=0)
@@ -56,13 +55,13 @@ Please contact Rebekah, Ben, Dan, or the NCCS support help desk ([support@nccs.n
 
 
 
-# DCC
+## DCC
 
 Easy access which can be maintained - can sort out accounts for PIT members group `cosmology`
 Whole Dept. 30,000 available vCPU-cores and 850 GPUs for shared use
 Probable use: Storage of image sims in DCC (Roman side 70 TB - DESC bigger)
 
-## Activating conda
+### Activating conda
 
 Each time you log in you will need to run (or add to you login script).
 ```
@@ -89,15 +88,15 @@ This is what got me (Ben Rose) from zero to installing a new env from a file.
 </details>
 
 
-# Midway2
+## Midway2
 
 batch jobs - https://rcc-uchicago.github.io/user-guide/slurm-sbatch/?h=squeue#squeue-status-and-reason-codes
 
-# NERSC
+## NERSC
 
 Group m4385 and titled Roman Supernova Cosmology
 
-# NAS
+## NAS
 
 NASA Advanced Supercomputing, at Ames.
 
