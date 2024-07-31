@@ -1,6 +1,6 @@
 (work in progress. Not final.)
 
-## Interanal
+## Internal
 
 * DEIA
     * Diane Markoff
