@@ -1,13 +1,13 @@
 # Computing Systems
 
 ## Systems and Allocations
-| Computer | CPU      | GPU available | Storage | Current Usage | Access |
-|----------|----------|---------------|---------|---------------|--------|
-| NCCS     | 35M hrs  | yes           | 5 TB    | calibration & spec? & cat sims later? | contact Rebekah for access|
-| Duke DCC | 75 nodes | yes           | 315 TB  | pixel sims & phot?   | contact Dan for access |
-| Midway 2 | 1M hrs   | yes           | ~1 TB   | catalog sims  | contact Rick for access |
-| NERSC    | 500 hrs  | yes           | 20 TB, shared | testing and collaborations with DESC | contact Ben for access |
-| NAS (@Ames) | 0     | yes           | more than NCCS | photometry on GPU? maybe not cat sims | |
+| Computer | Institution | CPU      | GPU | Storage | Current Usage | Contact for Access |
+|----------|-------------|----------:|-----|---------:|---------------|--------|
+| [NCCS](#NCCS)     | NASA | 35M core hrs  | yes           | 5 TB    | calibration & spec? & cat sims later? | Rebekah |
+| [DCC](#DCC) | Duke | 75 nodes | yes           | 315 TB  | pixel sims & phot?   | Dan |
+| [Midway2](#Midway2) | U. Chicago | 1M core hrs   | yes           | ~1 TB   | catalog sims  | Rick |
+| [NERSC](#NERSC)    | DOE/LBNL | 500 node hrs  | yes           | 20 TB, shared | testing and collaborations with DESC | Ben |
+| [NAS](#NAS)  | NASA/Ames | 0     | yes           | more than NCCS | photometry on GPU? maybe not cat sims | |
 
 ---
 
@@ -22,15 +22,11 @@
 | HLTDS Time Domain Forecast | Midway 2 | | | Ben Rose
 
 ---
-# Systems
+# System Details
 
-* NASA [NCCS](#NCCS)
-* Duke [DCC](#DCC)
-* U. Chicago [Midway2](#Midway2)
-* [NERSC](#NERSC)
-* [NAS](#NAS)
 
-# NCCS
+
+## NCCS
 
 Not a storage place.
 Could be used for image subtraction and forward modeling GPU intensive.  
