@@ -6,8 +6,8 @@
     * Diane Markoff
 * Outreach
     * Diane Markoff
-* publication
-* e-board
+* Publication
+* E-Board
     * Diane Markoff
     * Lou Strolger
     * Masao Sako
@@ -21,7 +21,7 @@
 * Chief Software Architect - Meg
 * Pipeline Managers
     * Simulation & Characterization - Kessler
-    * Spec - Russel
+    * Spectroscopy - Russell
     * Local and external databases - Rob
     * Calibration & Photometry - MWV
 
@@ -30,7 +30,7 @@
     * Simulations - Justin (lead) & Lauren (deputy)
     * Calibration - Stefano & Susana (co-leads)
     * Photometry - Masao (lead) & Charlotte (deputy)
-    * Spec - Bhavin (lead) & Lou (deputy)
+    * Spectroscopy - Bhavin (lead) & Lou (deputy)
 
 
 ## External - Project/SOC/SCC
@@ -55,7 +55,7 @@
 ## External - Technical Working Group Members
 
 * Software
-    * Ben, Meg, -- Get Rob and Rick and MWV and Russel to go
+    * Ben, Meg, MWV -- Get Rob and Rick and Russell to go
 * Calibration
     * David, Stefano (partial), Susana, Rebekah, Ben -- get MWV to go
 * Simulation
