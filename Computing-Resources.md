@@ -3,11 +3,11 @@
 ## Systems and Allocations
 | Computer | Institution | CPU      | GPU | Storage | Current Usage | Contact for Access |
 |----------|-------------|----------:|-----|---------:|---------------|--------|
-| [NCCS](#NCCS)     | NASA | 35M core hrs  | yes           | 5 TB    | calibration & spec? & cat sims later? | Rebekah |
-| [DCC](#DCC) | Duke | 75 nodes | yes           | 315 TB  | pixel sims & phot?   | Dan |
-| [Midway2](#Midway2) | U. Chicago | 1M core hrs   | yes           | ~1 TB   | catalog sims  | Rick |
-| [NERSC](#NERSC)    | DOE/LBNL | 500 node hrs  | yes           | 20 TB, shared | testing and collaborations with DESC | Ben |
-| [NAS](#NAS)  | NASA/Ames | 0     | yes           | more than NCCS | photometry on GPU? maybe not cat sims | |
+| [NCCS](#NCCS)     | NASA | 35M core hrs  | yes           | 5 TB    | calibration & spec? & cat sims later? | Ben Rose |
+| [DCC](#DCC) | Duke | 75 nodes | yes           | 315 TB  | pixel sims & phot?   | Dan Scolnic |
+| [Midway2](#Midway2) | U. Chicago | 1M core hrs   | yes           | ~1 TB   | catalog sims  | Rick Kessler |
+| [NERSC](#NERSC)    | DOE/LBNL | 500 node hrs  | yes           | 20 TB, shared | testing and collaborations with DESC | Rob Knop/Ben Rose |
+| [NAS](#NAS)  | NASA/Ames | 0     | yes           | more than NCCS | photometry on GPU? maybe not cat sims | tbd |
 
 ---
 
@@ -19,7 +19,35 @@
 | Roman-DESC image sims [Roman] | NERSC | `m4385` | `/global/cfs/cdirs/lsst/production/roman-desc-sims/Roman_data` | Rob Knop
 | Roman-DESC image sims [Rubin/LSST] | NERSC | `lsst` ('m1727') | `/global/cfs/cdirs/lsst/production/roman-desc-sims/raw_data/` | Rob Knop
 | SCC Survey Variations | Midway 2 | |  | Rick Kessler
-| HLTDS Time Domain Forecast | Midway 2 | | | Ben Rose
+| HLTDS Time Domain Forecast | Midway 2 | | `$SNANA_ROMAN_USERS/brose3/roman`, `$PIPPIN_OUTPUT/PIPPIN_ROMAN_TRANS/`| Ben Rose
+
+---
+# Activating the SNPIT env
+
+Each time you log in you will need to run (or add to you login scripts):
+
+- NCCS: `source /global/cfs/cdirs/m4385/setup_roman_snpit.sh`
+- DCC: `source /hpc/group/cosmology/roman-sn-pit/conda_env/setup_roman_snpit.sh`
+
+
+It may be convenient to adjust your Conda environment display setting with `conda config --set env_prompt '({name})'`.
+This makes it so Conda environments defined by a path only show the final folder, and not the full path.
+
+<details>
+
+<summary>Conda Zero to Running</summary>
+
+This is what got me (Ben Rose) from zero to installing a new env from a file on the DCC.
+
+```bash
+   module load Anaconda3/2024.02
+   conda init zsh
+   cd /hpc/group/cosmology/roman-sn-pit/conda_env/
+   conda env create -f sn_pit_dev.yaml -p ./envs/sn-pit-dev
+   conda config --set env_prompt '({name})'
+   conda activate /hpc/group/cosmology/roman-sn-pit/conda_env/envs/sn-pit-dev
+```
+</details>
 
 ---
 # System Details
@@ -43,12 +71,11 @@ at the following URL: [https://www.nccs.nasa.gov/sites/default/files/NCCS_User_A
     - Type of request: Addition
     - NCCS Computing system to add: b and d
     - Preferred Shell Program: Bourne-again Shell (bash)
-    - Computational Project: S2996, Scolnic, Add
-- Forward your completed form to Dan for his review and signature
-- Dan then signs the completed forms and forwards to the NCCS via [support@nccs.nasa.gov](mailto:support@nccs.nasa.gov), for processing.
+    - Computational Project: S2996, Rose, Add
+- Forward your completed form to [Ben Rose](mailto:ben_rose@baylor.edu) for his review and signature
+- Ben then signs the completed forms and forwards to the NCCS via [support@nccs.nasa.gov](mailto:support@nccs.nasa.gov), for processing.
 
-Please contact Rebekah, Ben, Dan, or the NCCS support help desk ([support@nccs.nasa.gov](mailto:support@nccs.nasa.gov)) if you run into any problems.
-
+Please contact Ben Rose or the NCCS support help desk ([support@nccs.nasa.gov](mailto:support@nccs.nasa.gov)) if you run into any problems.
 
 
 ## DCC
@@ -57,32 +84,9 @@ Easy access which can be maintained - can sort out accounts for PIT members grou
 Whole Dept. 30,000 available vCPU-cores and 850 GPUs for shared use
 Probable use: Storage of image sims in DCC (Roman side 70 TB - DESC bigger)
 
-### Activating conda
+### Requesting Access
 
-Each time you log in you will need to run (or add to you login script).
-```
-source /hpc/group/cosmology/roman-sn-pit/conda_env/setup_roman_snpit.sh
-```
-
-It may be convenient to adjust your Conda environment display setting with `conda config --set env_prompt '({name})'`.
-This makes it so Conda environments defined by a path only show the final folder, and not the full path.
-
-<details>
-
-<summary>Conda Zero to Running</summary>
-
-This is what got me (Ben Rose) from zero to installing a new env from a file.
-
-```bash
-   module load Anaconda3/2024.02
-   conda init zsh
-   cd /hpc/group/cosmology/roman-sn-pit/conda_env/
-   conda env create -f sn_pit_dev.yaml -p ./envs/sn-pit-dev
-   conda config --set env_prompt '({name})'
-   conda activate /hpc/group/cosmology/roman-sn-pit/conda_env/envs/sn-pit-dev
-```
-</details>
-
+Contact Dan Scolnic.
 
 ## Midway2
 
@@ -91,6 +95,10 @@ batch jobs - https://rcc-uchicago.github.io/user-guide/slurm-sbatch/?h=squeue#sq
 ## NERSC
 
 Group m4385 and titled Roman Supernova Cosmology
+
+### Requesting Access
+
+Contact Rob Knop.
 
 ## NAS
 
