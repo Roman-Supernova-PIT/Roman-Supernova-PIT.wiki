@@ -18,6 +18,7 @@
 | Roman-DESC image sims [Roman] | Duke DCC | `cosmology` | `/hpc/group/cosmology/RomanDESC_sims_2024` | Troxel
 | Roman-DESC image sims [Roman] | NERSC | `m4385` | `/global/cfs/cdirs/lsst/shared/external/roman-desc-sims/Roman_data` | Rob Knop
 | Roman-DESC image sims [Rubin/LSST] | NERSC | `lsst` ('m1727') | `/global/cfs/cdirs/lsst/production/roman-desc-sims/raw_data/` | Rob Knop
+| Roman-DESC image sims [Transient truth files] | NERSC | `lsst` ('m1727') | `/global/cfs/cdirs/lsst/www/DESC_TD_PUBLIC/Roman+DESC` | Rob Knop
 | SCC Survey Variations | Midway 2 | |  | Rick Kessler
 | HLTDS Time Domain Forecast | Midway 2 | | `$SNANA_ROMAN_USERS/brose3/roman`, `$PIPPIN_OUTPUT/PIPPIN_ROMAN_TRANS/`| Ben Rose
 
