@@ -3,7 +3,7 @@
 ## Systems and Allocations
 | Computer | Institution | CPU      | GPU | Storage | Current Usage | Contact for Access |
 |----------|-------------|----------:|-----|---------:|---------------|--------|
-| [NCCS](#NCCS)     | NASA | 35M core hrs  | yes           | 5 TB    | calibration & spec? & cat sims later? | Ben Rose |
+| [NCCS](#NCCS)     | NASA | 35M core hrs  | yes           | 80 TB    | calibration & spec? & cat sims later? | Ben Rose |
 | [DCC](#DCC) | Duke | 75 nodes | yes           | 315 TB  | pixel sims & phot?   | Dan Scolnic |
 | [Midway2](#Midway2) | U. Chicago | 1M core hrs   | yes           | ~1 TB   | catalog sims  | Rick Kessler |
 | [NERSC](#NERSC)    | DOE/LBNL | 500 node hrs  | yes           | 20 TB, shared | testing and collaborations with DESC | Rob Knop/Ben Rose |
