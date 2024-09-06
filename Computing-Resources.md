@@ -7,7 +7,7 @@
 | [DCC](#DCC) | Duke | 75 nodes | yes           | 315 TB  | pixel sims & phot?   | Dan Scolnic |
 | [Midway2](#Midway2) | U. Chicago | 1M core hrs   | yes           | ~1 TB   | catalog sims  | Rick Kessler |
 | [NERSC](#NERSC)    | DOE/LBNL | 500 node hrs  | yes           | 20 TB, shared | testing and collaborations with DESC | Rob Knop/Ben Rose |
-| [NAS](#NAS)  | NASA/Ames | 0     | yes           | more than NCCS | photometry on GPU? maybe not cat sims | tbd |
+| [NAS](#NAS)  | NASA/Ames | 0     | yes           | >5 TB | photometry on GPU? maybe not cat sims | tbd |
 
 ---
 
