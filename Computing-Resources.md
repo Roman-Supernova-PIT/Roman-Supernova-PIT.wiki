@@ -28,7 +28,7 @@
 Each time you log in you will need to run (or add to you login scripts):
 
 - DCC: `source /hpc/group/cosmology/roman-sn-pit/conda_env/setup_roman_snpit.sh`
-- NERC: `source /global/cfs/cdirs/m4385/setup_roman_snpit.sh`
+- NERSC: `source /global/cfs/cdirs/m4385/setup_roman_snpit.sh`
 
 
 It may be convenient to adjust your Conda environment display setting with `conda config --set env_prompt '({name})'`.
