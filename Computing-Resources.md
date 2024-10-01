@@ -8,6 +8,7 @@
 | [Midway2](#Midway2) | U. Chicago | 1M core hrs   | yes           | ~1 TB   | catalog sims  | Rick Kessler |
 | [NERSC](#NERSC)    | DOE/LBNL | 500 node hrs  | yes           | 20 TB, shared | testing and collaborations with DESC | Rob Knop/Ben Rose |
 | [NAS](#NAS)  | NASA/Ames | 0     | yes           | >5 TB | photometry on GPU? maybe not cat sims | tbd |
+| Roman Science Platform | STScI | low | low | low | testing pipelines | Ben |
 
 ---
 
@@ -29,6 +30,7 @@ Each time you log in you will need to run (or add to you login scripts):
 
 - DCC: `source /hpc/group/cosmology/roman-sn-pit/conda_env/setup_roman_snpit.sh`
 - NERSC: `source /global/cfs/cdirs/m4385/setup_roman_snpit.sh`
+- Roman Science Platform: `source /teams/orca/environment/setup_roman_snpit.sh`
 
 
 It may be convenient to adjust your Conda environment display setting with `conda config --set env_prompt '({name})'`.
