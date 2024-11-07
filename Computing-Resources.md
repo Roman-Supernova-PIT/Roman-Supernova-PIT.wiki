@@ -16,7 +16,7 @@
 
 |     | Cluster | group | File Path | Point of Contact
 |:----|:--------|:------|:----------|:----------------|
-| Roman-DESC image sims [Roman] | Duke DCC | `cosmology` | `/hpc/group/cosmology/RomanDESC_sims_2024` | Troxel
+| Roman-DESC image sims [Roman] | Duke DCC | `cosmology` | `/hpc/group/cosmology/OpenUniverse2024` | Troxel
 | Roman-DESC image sims [Roman] | NERSC | `m4385` | `/global/cfs/cdirs/lsst/shared/external/roman-desc-sims/Roman_data` | Rob Knop
 | Roman-DESC image sims [Rubin/LSST] | NERSC | `lsst` ('m1727') | `/global/cfs/cdirs/lsst/production/roman-desc-sims/raw_data/` | Rob Knop
 | Roman-DESC image sims [Transient truth files] | NERSC | `lsst` ('m1727') | `/global/cfs/cdirs/lsst/www/DESC_TD_PUBLIC/Roman+DESC` | Rob Knop
