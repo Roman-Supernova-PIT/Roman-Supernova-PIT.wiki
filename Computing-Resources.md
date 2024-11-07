@@ -83,6 +83,7 @@ at the following URL: [https://www.nccs.nasa.gov/sites/default/files/NCCS_User_A
         - Computational Project: j1001, Jennifer Yin, Add
 - Forward your completed form to [Ben Rose](mailto:ben_rose@baylor.edu) for his review and signature
 - Ben will send the application to Jennifer Yin [xianghong.yin@nasa.gov](mailto:xianghong.yin@nasa.gov) if needed.
+- Ben will request NASA identities via Ryan Smallcomb [ryan.smallcomb@nasa.gov](mailto:ryan.smallcomb@nasa.gov).
 - Ben then signs the completed forms and forwards to the NCCS via [support@nccs.nasa.gov](mailto:support@nccs.nasa.gov), for processing.
 
 Please contact Ben Rose or the NCCS support help desk ([support@nccs.nasa.gov](mailto:support@nccs.nasa.gov)) if you run into any problems.
