@@ -28,7 +28,7 @@
 * Pipeline Science lead - David
 * Science lead
     * Simulations - Justin (lead) & Lauren (deputy)
-    * Calibration - Stefano & Susana (co-leads)
+    * Calibration - Dillon (lead)
     * Photometry - Masao (lead) & Charlotte (deputy)
     * Spectroscopy - Bhavin (lead) & Lou (deputy)
 
