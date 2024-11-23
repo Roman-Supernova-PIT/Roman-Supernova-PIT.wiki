@@ -14,16 +14,36 @@
 
 ## Datasets and Locations
 
-|     | Cluster | group | File Path | Point of Contact
-|:----|:--------|:------|:----------|:----------------|
-| Roman-DESC image sims [Roman] | Duke DCC | `cosmology` | `/hpc/group/cosmology/OpenUniverse2024` | Troxel
-| Roman-DESC image sims [Roman] | NERSC | `m4385` | `/global/cfs/cdirs/lsst/shared/external/roman-desc-sims/Roman_data` | Rob Knop
-| Roman-DESC image sims [Rubin/LSST] | NERSC | `lsst` ('m1727') | `/global/cfs/cdirs/lsst/production/roman-desc-sims/raw_data` | Rob Knop
-| Roman-DESC image sims [Transient truth files] | NERSC | `lsst` ('m1727') | `/global/cfs/cdirs/lsst/www/DESC_TD_PUBLIC/Roman+DESC` | Rob Knop
-| SCC Survey Variations | Midway 2 | |  | Rick Kessler
-| HLTDS Time Domain Forecast | Midway 2 | | `$SNANA_ROMAN_USERS/brose3/roman`, `$PIPPIN_OUTPUT/PIPPIN_ROMAN_TRANS/`| Ben Rose
-| Roman-DESC image sims (TDS only) | NASA NCCS | s2996 | `/discover/nobackup/projects/snpit/OpenUniverse2024` | Ben Rose
-| TVAC 2 data | NASA NCCS, adapt | j1001 | ? | Rebekah Hounsell
+### Open Universe (Roman-DESC) image sims
+
+| Cluster | group | File Path | Point of Contact| Notes|
+|:--------|:------|:----------|:----------------|:-----|
+| Duke DCC | `cosmology` | `/hpc/group/cosmology/OpenUniverse2024` | Troxel | Roman only |
+| NERSC | `m4385` | `/global/cfs/cdirs/lsst/shared/external/roman-desc-sims/Roman_data` | Rob Knop | Roman only |
+| NERSC | `lsst` ('m1727') | `/global/cfs/cdirs/lsst/production/roman-desc-sims/raw_data` | Rob Knop | Rubin & LSST |
+| NERSC | `lsst` ('m1727') | `/global/cfs/cdirs/lsst/www/DESC_TD_PUBLIC/Roman+DESC` | Rob Knop | Transient truth files |
+| NASA NCCS | s2996 | `/discover/nobackup/projects/snpit/OpenUniverse2024` | Ben Rose | Roman TDS only |
+| Roman Science Platform |  | | | in asdf format |
+| Open Universe AWS Bucket | | | | |
+
+### Catalog sims
+
+| Cluster | group | File Path | Point of Contact| Notes|
+|:--------|:------|:----------|:----------------|:-----|
+| Midway 2 | |  | Rick Kessler | SCC Survey Variations |
+| Midway 2 | | `$SNANA_ROMAN_USERS/brose3/roman`, `$PIPPIN_OUTPUT/PIPPIN_ROMAN_TRANS/`| Ben Rose | Hourglass | 
+
+### TVAC data
+
+| Cluster | group | File Path | Point of Contact| Notes|
+|:--------|:------|:----------|:----------------|:-----|
+| NASA NCCS, adapt | j1001 | ? | Rebekah Hounsell | TVAC 2 data |
+
+
+## Desired sample datasets
+
+* Single example SCA for each filter
+* 1 SCA (1 filter is fine) all epochs.
 
 ---
 # Activating the SNPIT env
