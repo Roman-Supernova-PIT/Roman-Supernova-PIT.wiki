@@ -2,23 +2,34 @@
 
 ## Internal
 
-* DEIA
-    * Diane Markoff
-* Outreach
-    * Diane Markoff
-* Publication
-* E-Board
+* Co-PIs: responsibilities
+    * Rebekah
+    * Dan
+    * David
+    * Ben
+* E-Board:
     * Diane Markoff
     * Lou Strolger
     * Masao Sako
     * Megan Posey
     * Russell Ryan
     * Susana Deustua
+* Ethic Board:
+* Publication Board:
 
 * Project manager/scientist - Dan & Rebekah
 
-* Chief of Software and Data - Ben
+* Chief of Software and Computing Environment - Ben
 * Chief Software Architect - Meg
+
+* Pipelines:
+    * Calibration
+        * 
+    * Transient Detection
+    * Photometry 
+    * Spectral Extraction
+    * Characterization and Cosmology
+
 * Pipeline Managers
     * Simulation & Characterization - Kessler
     * Spectroscopy - Russell
@@ -32,6 +43,16 @@
     * Photometry - Masao (lead) & Charlotte (deputy)
     * Spectroscopy - Bhavin (lead) & Lou (deputy)
 
+## External - Meetings/Working Group Members
+
+* Software
+    * Ben, Meg, MWV -- Get Rob and Rick and Russell to go
+* Calibration
+    * David, Stefano (partial), Susana, Rebekah, Ben -- get MWV to go
+* Simulation
+    * Troxel - need to get Justin, Lauren, & Rick
+* STRIDE
+    * 
 
 ## External to Project/SOC/SCC
 
@@ -50,18 +71,9 @@
 
 ## External - Community
 
-* Roman Science Collaboration liaisons: 
+* Roman Science Collaboration liaisons: Dan & Ben
 * HLTD Core-community survey definition liaison: Rebekah Hounsell
 
 
-## External - Technical Working Group Members
 
-* Software
-    * Ben, Meg, MWV -- Get Rob and Rick and Russell to go
-* Calibration
-    * David, Stefano (partial), Susana, Rebekah, Ben -- get MWV to go
-* Simulation
-    * Troxel - need to get Justin, Lauren, & Rick
-* STRIDE
-    * 
 
