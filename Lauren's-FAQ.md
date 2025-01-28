@@ -32,7 +32,7 @@ A good science image (i.e. the SN is in this image) to use is R062, 35083, 8.
 
 **How do I identify images with certain coordinates, or find transients with certain criteria?**
 
-Use Rob's database: `https://github.com/Roman-Supernova-PIT/roman-desc-simdex/blob/main/documentation.ipynb`
+Use Rob's database: [https://github.com/Roman-Supernova-PIT/roman-desc-simdex/blob/main/documentation.ipynb](https://github.com/Roman-Supernova-PIT/roman-desc-simdex/blob/main/documentation.ipynb)
 
 *** 
 
