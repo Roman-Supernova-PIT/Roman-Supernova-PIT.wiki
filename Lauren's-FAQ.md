@@ -38,3 +38,29 @@ Use Rob's database: `https://github.com/Roman-Supernova-PIT/roman-desc-simdex/bl
 **How do I get the correct PSF for the OpenUniverse sims?**
 
 I don't know. The input PSFs are from `galsim` (https://github.com/Roman-Supernova-PIT/phrosty/blob/main/phrosty/imagesubtraction.py#L239), but I can't get our scatter lower than ~20 mmag using these. I have gotten our scatter down to ~8 mmag using `photutils.psf.EPSFBuilder` (https://photutils.readthedocs.io/en/latest/user_guide/epsf.html), with dividing a chip into a 4x4 grid and using stars across multiple images from that chip (because the PSF is a function of the detector itself, not where the telescope is pointing). 
+
+*** 
+
+**How do I zeropoint the OpenUniverse sims?**
+
+```
+from galsim import roman
+
+exptime = {'F184': 901.175,
+           'J129': 302.275,
+           'H158': 302.275,
+           'K213': 901.175,
+           'R062': 161.025,
+           'Y106': 302.275,
+           'Z087': 101.7}
+
+area_eff = roman.collecting_area
+# This is what’s in the ‘mag’ column of the truth txt files:
+truth_txt[‘mag’] = -2.5 * np.log10(truth_txt[‘flux’]) + roman.getBandpasses()[band].zeropoint
+
+# This is what’s in the image headers: 
+header[‘ZPTMAG’] = 2.5 * np.log10(exptime[band] * area_eff)
+
+zeropointed_truth_mags = truth_txt[‘mag’] + header[‘ZPTMAG’]
+
+```
