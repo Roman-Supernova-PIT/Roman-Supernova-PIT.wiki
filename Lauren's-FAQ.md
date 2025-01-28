@@ -2,6 +2,8 @@
 
 See my slides about this: [https://docs.google.com/presentation/d/1qcSATHqcus2co623QINdPB-urO_POS6nUp4kLEVSFd0/edit?usp=sharing](https://docs.google.com/presentation/d/1qcSATHqcus2co623QINdPB-urO_POS6nUp4kLEVSFd0/edit?usp=sharing)
 
+***
+
 **Where can I find the OpenUniverse sims?**
 
 * They are publicly available here: [https://irsa.ipac.caltech.edu/data/theory/openuniverse2024/overview.html](https://irsa.ipac.caltech.edu/data/theory/openuniverse2024/overview.html)
@@ -12,23 +14,26 @@ The corresponding SNANA truth light curves are in `/hpc/group/cosmology/OpenUniv
 * The path to the sims in NERSC is `/global/cfs/cdirs/lsst/shared/external/roman-desc-sims/Roman_data`. 
 * You can also check [https://github.com/Roman-Supernova-PIT/Roman-Supernova-PIT/wiki/Computing-Resources#datasets-and-locations](https://github.com/Roman-Supernova-PIT/Roman-Supernova-PIT/wiki/Computing-Resources#datasets-and-locations) for the locations of the OpenUniverse datasets. 
 
+*** 
 
 **What's a good OpenUniverse test SN Ia to use?**
 
 Use object ID 20172782. It is relatively nearby, bright, separated from its host galaxy, and well-sampled. 
 
-RA = 7.551093989996849
+RA = 7.551093989996849 \
+Dec = -44.8071792854653 \
+z ~ 0.36 \
 
-Dec = -44.8071792854653
-
-z ~ 0.36
-
-A good template image (i.e. the SN is not in this image) to use is R062, 6, 17. 
+A good template image (i.e. the SN is not in this image) to use is R062, 6, 17. \
 A good science image (i.e. the SN is in this image) to use is R062, 35083, 8. 
 
-**How do I identify images with certain coordinates, or find transients with certain criteria? **
+*** 
+
+**How do I identify images with certain coordinates, or find transients with certain criteria?**
 
 Use Rob's database: `https://github.com/Roman-Supernova-PIT/roman-desc-simdex/blob/main/documentation.ipynb`
+
+*** 
 
 **How do I get the correct PSF for the OpenUniverse sims?**
 
