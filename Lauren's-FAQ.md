@@ -1,7 +1,9 @@
-I want to work with the OpenUniverse sims. Where do I start?
+**I want to work with the OpenUniverse sims. Where do I start?**
+
 See my slides about this: [https://docs.google.com/presentation/d/1qcSATHqcus2co623QINdPB-urO_POS6nUp4kLEVSFd0/edit?usp=sharing](https://docs.google.com/presentation/d/1qcSATHqcus2co623QINdPB-urO_POS6nUp4kLEVSFd0/edit?usp=sharing)
 
-**Where can I find the OpenUniverse sims? **
+**Where can I find the OpenUniverse sims?**
+
 * They are publicly available here: [https://irsa.ipac.caltech.edu/data/theory/openuniverse2024/overview.html](https://irsa.ipac.caltech.edu/data/theory/openuniverse2024/overview.html)
 * The transient models (truth light curves) are here: [https://zenodo.org/records/14749318](https://zenodo.org/records/14749318)
 * The path to the sims in DCC is `/hpc/group/cosmology/OpenUniverse2024/`. 
@@ -12,6 +14,7 @@ The corresponding SNANA truth light curves are in `/hpc/group/cosmology/OpenUniv
 
 
 **What's a good OpenUniverse test SN Ia to use?**
+
 Use object ID 20172782. It is relatively nearby, bright, separated from its host galaxy, and well-sampled. 
 RA = 7.551093989996849
 Dec = -44.8071792854653
@@ -21,7 +24,9 @@ A good template image (i.e. the SN is not in this image) to use is R062, 6, 17.
 A good science image (i.e. the SN is in this image) to use is R062, 35083, 8. 
 
 **How do I identify images with certain coordinates, or find transients with certain criteria? **
+
 Use Rob's database: `https://github.com/Roman-Supernova-PIT/roman-desc-simdex/blob/main/documentation.ipynb`
 
 **How do I get the correct PSF for the OpenUniverse sims?**
+
 I don't know. The input PSFs are from `galsim` (https://github.com/Roman-Supernova-PIT/phrosty/blob/main/phrosty/imagesubtraction.py#L239), but I can't get our scatter lower than ~20 mmag using these. I have gotten our scatter down to ~8 mmag using `photutils.psf.EPSFBuilder` (https://photutils.readthedocs.io/en/latest/user_guide/epsf.html), with dividing a chip into a 4x4 grid and using stars across multiple images from that chip (because the PSF is a function of the detector itself, not where the telescope is pointing). 
