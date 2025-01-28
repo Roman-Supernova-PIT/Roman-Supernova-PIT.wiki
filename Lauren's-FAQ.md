@@ -13,7 +13,7 @@ The SNANA parquet files (tables with things like RA, dec, z, ...) are at `/hpc/g
 The corresponding SNANA truth light curves are in `/hpc/group/cosmology/OpenUniverse2024/ROMAN+LSST_LARGE_SNIa-normal`. 
 * The path to the sims in NERSC is `/global/cfs/cdirs/lsst/shared/external/roman-desc-sims/Roman_data`. 
 * You can also check [https://github.com/Roman-Supernova-PIT/Roman-Supernova-PIT/wiki/Computing-Resources#datasets-and-locations](https://github.com/Roman-Supernova-PIT/Roman-Supernova-PIT/wiki/Computing-Resources#datasets-and-locations) for the locations of the OpenUniverse datasets. 
-* The corresponding publication is at `https://ui.adsabs.harvard.edu/abs/2025arXiv250105632O/abstract`.
+* The corresponding publication is at [https://ui.adsabs.harvard.edu/abs/2025arXiv250105632O/abstract](https://ui.adsabs.harvard.edu/abs/2025arXiv250105632O/abstract).
 
 *** 
 
@@ -43,6 +43,8 @@ I don't know. The input PSFs are from `galsim` (https://github.com/Roman-Superno
 *** 
 
 **How do I zeropoint the OpenUniverse sims?**
+
+See the below code snippet. Note that you can only zeropoint the information in the truth files this way--_not_ something you measure yourself with your own photometry code. 
 
 ```
 from galsim import roman
