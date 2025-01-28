@@ -3,4 +3,4 @@
 * [[Roles]]
 * [[Links to Information]]
 * Personal Scratch Pages
-    * [[Lauren]]
+    * [[Lauren's FAQ]]
