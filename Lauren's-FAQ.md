@@ -16,8 +16,11 @@ The corresponding SNANA truth light curves are in `/hpc/group/cosmology/OpenUniv
 **What's a good OpenUniverse test SN Ia to use?**
 
 Use object ID 20172782. It is relatively nearby, bright, separated from its host galaxy, and well-sampled. 
+
 RA = 7.551093989996849
+
 Dec = -44.8071792854653
+
 z ~ 0.36
 
 A good template image (i.e. the SN is not in this image) to use is R062, 6, 17. 
