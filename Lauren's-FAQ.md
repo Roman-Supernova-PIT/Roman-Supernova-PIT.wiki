@@ -22,7 +22,7 @@ Use object ID 20172782. It is relatively nearby, bright, separated from its host
 
 RA = 7.551093989996849 \
 Dec = -44.8071792854653 \
-z ~ 0.36 \
+z ~ 0.36 
 
 A good template image (i.e. the SN is not in this image) to use is R062, 6, 17. \
 A good science image (i.e. the SN is in this image) to use is R062, 35083, 8. 
