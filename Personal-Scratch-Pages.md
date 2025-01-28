@@ -1,0 +1,1 @@
+A folder for individuals to have personal wiki/FAQ pages.
