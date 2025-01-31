@@ -11,7 +11,7 @@
     * Diane Markoff
     * Lou Strolger
     * Masao Sako
-    * Megan Posey
+    * Megan Sosey
     * Russell Ryan
     * Susana Deustua
 * Ethic Board:
