@@ -20,8 +20,12 @@
 
 # Instrument Information
 
-`$SNANA_ROMAN_ROOT/instrument_params` on Midway 2.
+* STScI owned repo - https://github.com/spacetelescope/roman-technical-information
+* Outerspace Page - https://outerspace.stsci.edu/display/ISWG/Roman+WFI+and+Observatory+Performance
+* Roman Docs (includes details on ground testing) - https://roman-docs.stsci.edu/roman-instruments-home/wfi-imaging-mode-user-guide/wfi-detectors/detector-performance
+* Our documentation - `$SNANA_ROMAN_ROOT/instrument_params` on Midway 2.
 
 # Data Formats
 
 ASDF
+* https://roman-docs.stsci.edu/data-handbook-home/wfi-data-format/introduction-to-asdf
