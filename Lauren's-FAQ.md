@@ -67,3 +67,9 @@ header[‘ZPTMAG’] = 2.5 * np.log10(exptime[band] * area_eff)
 zeropointed_truth_mags = truth_txt[‘mag’] + header[‘ZPTMAG’]
 
 ```
+
+***
+
+**Where are the simulated difference images?**
+
+There is currently no set of premade difference images. However, you can run `phrosty` by following Rob's tutorial: https://github.com/Roman-Supernova-PIT/phrosty/tree/main/examples/perlmutter
