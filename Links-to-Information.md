@@ -12,6 +12,9 @@
 * `roman_datamodels`, datamodels used to read and write asdf files
    * https://github.com/spacetelescope/roman_datamodels 
 
+* `roman_photoz`, Tool for determining photometric redshift from Roman catalogs
+   * https://github.com/spacetelescope/roman_photoz
+
 * `TVAC CRDS`, TVAC calibration reference file server
    * https://roman-crds-tvac.stsci.edu
 
