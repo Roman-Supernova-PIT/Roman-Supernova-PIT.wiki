@@ -11,7 +11,7 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 | **Photometry** |
 | Deep Template Creation | 
 | Transient Detection | 
-| DIA photometry | 
+| DIA photometry | | 500 | 100 GB (on GPU) | 
 | SMP photometry |
 | **Prism** | 
 | Prism host subtraction | | unknown | 500 GB |
@@ -27,6 +27,10 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 ---
 
 # Examples
+
+* phrosty GPU time is ~2 min per object at 40 GB ram per object
+    * lets say its 2 min per 50 photometric data pts
+    * uses a whole A100 GPU for one object.
 
 * 340 core hours and 54 GB for one training run of SALTShaker with 5000k objects (Kene Anumba)
 * 250 core hours and 40 GB for training SCONE for Hourglass (Ben Rose)
