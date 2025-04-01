@@ -8,7 +8,9 @@
 | [Midway2](#Midway2) | U. Chicago | 1M core hrs   | yes           | ~1 TB   | catalog sims  | Rick Kessler |
 | [NERSC](#NERSC)    | DOE/LBNL | 15k node hrs  | 2k node hrs | 20 TB, shared | testing and collaborations with DESC | Rob Knop or Ben Rose |
 | [NAS](#NAS)  | NASA/Ames | 0     | yes           | >5 TB | photometry on GPU? maybe not cat sims | tbd |
-| Roman Science Platform | STScI | low | low | low | testing pipelines | Ben |
+| Roman Research Nexus | STScI | low | low | low | testing pipelines | Ben |
+| SMCE AWS | Goddard | low | lower | low | testing data flow | Ben & Eric Switzer | 
+
 
 ---
 
@@ -120,6 +122,11 @@ Probable use: Storage of image sims in DCC (Roman side 70 TB - DESC bigger)
 ### Requesting Access
 
 Contact Dan Scolnic.
+
+
+### Example of Interactive Node
+
+`srun -n 1 -N 1 -t 4:00:00 --mem 20000 -p cosmology --account=cosmology --pty bash -I`
 
 ## Midway2
 
