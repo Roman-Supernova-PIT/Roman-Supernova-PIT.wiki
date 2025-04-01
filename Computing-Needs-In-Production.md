@@ -21,7 +21,7 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 | Typing and LC fitting | 
 | Catalog Creation | | --- | --- | --- | --- | --- | 20 GB | 
 | |
-| **Total | 1,000 | 500 | < 500 GB | 
+| **Total** | **1,000** | **500** | **< 500 GB** | 
 
 * Temp storage is for during the analysis
 * Long term storage is for internal reference files, like difference images
