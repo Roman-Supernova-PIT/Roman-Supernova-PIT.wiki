@@ -18,7 +18,7 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 | **Characterization** |
 | Training SN Models & Classifiers |
 | Typing and LC fitting | 
-| catalog creation | | --- | --- | --- | --- | --- | 20 GB | 
+| Catalog Creation | | --- | --- | --- | --- | --- | 20 GB | 
 
 
 
