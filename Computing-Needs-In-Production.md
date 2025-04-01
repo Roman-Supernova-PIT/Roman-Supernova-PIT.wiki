@@ -1,3 +1,4 @@
+# Breakdown of need
 
 For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric values, and 575k spectra. (From hourglass. Will be updated)
 
@@ -20,12 +21,13 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 | Typing and LC fitting | 
 | Catalog Creation | | --- | --- | --- | --- | --- | 20 GB | 
 
-
-
 * Temp storage is for during the analysis
 * Long term storage is for internal reference files, like difference images
 
+---
 
-340 core hours and 54 GB for one training run of SALTShaker with 5000k objects (Kene Anumba)
-250 core hours and 40 GB for training SCONE for Hourglass (Ben Rose)
-100 core hours and 40 GB for classifying with SCONE for Hourglass (Ben Rose)
+# Examples
+
+* 340 core hours and 54 GB for one training run of SALTShaker with 5000k objects (Kene Anumba)
+* 250 core hours and 40 GB for training SCONE for Hourglass (Ben Rose)
+* 100 core hours and 40 GB for classifying with SCONE for Hourglass (Ben Rose)
