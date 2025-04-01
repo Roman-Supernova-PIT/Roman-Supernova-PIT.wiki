@@ -26,4 +26,6 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 * Long term storage is for internal reference files, like difference images
 
 
-340 core hours and 54 GB for one training run of SALTShaker with 5000k objects. (Kene Anumba)
+340 core hours and 54 GB for one training run of SALTShaker with 5000k objects (Kene Anumba)
+250 core hours and 40 GB for training SCONE for Hourglass (Ben Rose)
+100 core hours and 40 GB for classifying with SCONE for Hourglass (Ben Rose)
