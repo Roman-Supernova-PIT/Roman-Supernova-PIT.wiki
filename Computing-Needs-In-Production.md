@@ -1,6 +1,6 @@
 # Breakdown of need
 
-For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric values, and 575k spectra. (From hourglass. Will be updated)
+For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric values, and 575k spectra (from 14.3k hosts). (From hourglass, and will be updated. For the prism, there are the same number of pointings between Hourglass and the recommendation of the committee---with two deep pointings become wide.)
 
 
 | Pipeline Component | kCPU-hrs | kGPU-hrs | max ram | I/O bound | Temp Storage | Long term storage | Data release |
@@ -14,8 +14,8 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 | DIA photometry | | 500 | 40 GB (on GPU) | 
 | SMP photometry |
 | **Prism** | 
-| Prism host subtraction | | unknown | 500 GB |
-| 2D to 1D spectra |
+| Prism host subtraction | 100--1000 | unknown | 500 GB |
+| 2D to 1D spectra | de minimus | --- | de minimus | no | 
 | **Characterization** |
 | Training SN Models & Classifiers | 1.5 | yes | 54 GB | --- |  
 | Typing and LC fitting | 
@@ -32,6 +32,13 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
     * lets say its 2 min per 50 photometric data pts
     * uses a whole A100 GPU for one object.
 
-* 340 core hours and 54 GB for one training run of SALTShaker with 5000k objects (Kene Anumba)
-* 250 core hours and 40 GB for training SCONE for Hourglass (Ben Rose)
-* 100 core hours and 40 GB for classifying with SCONE for Hourglass (Ben Rose)
+* Host subtraction, 1hr-days per host
+    * optimistically 7 hr/ host * 7000 SNIa hosts = 50 kCPU-hrs 
+    * if it takes 6 days/host * 7000 SNIa hosts * 24 hr/host = 1,000 kCPU-hrs
+    * Uncertain if this scales up (from laptop results) better with many low-core count CPUs or few large-core count CPUs
+* 2D-1D, 0.02 s/spectra * 575,000 spectra = 3.2 CPU-hrs. (Russel Ryan, Apr 1, 2025)
+* spectral characterization, similar to 2D-1D.
+
+* 340 core hours and 54 GB for one training run of SALTShaker with 5000k objects (Kene Anumba, Apr 1, 2025)
+* 250 core hours and 40 GB for training SCONE for Hourglass (Ben Rose, Apr 1, 2025)
+* 100 core hours and 40 GB for classifying with SCONE for Hourglass (Ben Rose, Apr 1, 2025)
