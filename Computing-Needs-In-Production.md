@@ -24,3 +24,6 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 
 * Temp storage is for during the analysis
 * Long term storage is for internal reference files, like difference images
+
+
+340 core hours and 54 GB for one training run of SALTShaker with 5000k objects. (Kene Anumba)
