@@ -4,7 +4,7 @@
 | Computer | Institution | CPU      | GPU | Storage | Current Usage | Contact for Access |
 |----------|-------------|----------:|-----|---------:|---------------|--------|
 | [NCCS](#NCCS)     | NASA | 35M core hrs  | yes           | 80 TB    | calibration & spec? & cat sims later? | Ben Rose |
-| [DCC](#DCC) | Duke | 75 nodes | yes           | 315 TB  | pixel sims & phot?   | Dan Scolnic |
+| [DCC](#DCC) | Duke | 15 cosmo-nodes (60 cores, 500 GB RAM) | yes           | 315 TB  | pixel sims & phot?   | Dan Scolnic |
 | [Midway2](#Midway2) | U. Chicago | 1M core hrs   | yes           | ~1 TB   | catalog sims  | Rick Kessler |
 | [NERSC](#NERSC)    | DOE/LBNL | 15k node hrs  | 2k node hrs | 20 TB, shared | testing and collaborations with DESC | Rob Knop or Ben Rose |
 | [NAS](#NAS)  | NASA/Ames | 0     | yes           | >5 TB | photometry on GPU? maybe not cat sims | tbd |
