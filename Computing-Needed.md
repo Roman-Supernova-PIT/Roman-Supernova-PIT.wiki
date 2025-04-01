@@ -1,0 +1,26 @@
+
+For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric values, and 575k spectra. (From hourglass. Will be updated)
+
+
+| Pipeline Component | kCPU-hrs | kGPU-hrs | max ram | I/O bound | Temp Storage | Long term storage | Data release |
+|:-------------------|----------|----------|---------|-----------|--------------|-------------------|--------------|
+| **Calibration** |
+| Calibration Validation |
+| Applying Photometric Calibration | 
+| **Photometry** |
+| Deep Template Creation | 
+| Transient Detection | 
+| DIA photometry | 
+| SMP photometry |
+| **Prism** | 
+| Prism host subtraction | 
+| 2D to 1D spectra |
+| **Characterization** |
+| Training SN Models & Classifiers |
+| Typing and LC fitting | 
+| catalog creation | | --- | --- | --- | --- | --- | 20 GB | 
+
+
+
+* Temp storage is for during the analysis
+* Long term storage is for internal reference files, like difference images
