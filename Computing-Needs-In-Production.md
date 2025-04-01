@@ -11,7 +11,7 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 | **Photometry** |
 | Deep Template Creation | 
 | Transient Detection | 
-| DIA photometry | | 500 | 100 GB (on GPU) | 
+| DIA photometry | | 500 | 40 GB (on GPU) | 
 | SMP photometry |
 | **Prism** | 
 | Prism host subtraction | | unknown | 500 GB |
