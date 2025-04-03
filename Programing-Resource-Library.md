@@ -3,3 +3,6 @@ This page is a set of links to tutorials and guides that can teach you about dif
 # General 
 
 - https://realpython.com/python-code-quality/
+
+# Workshops
+- https://semaphorep.github.io/codeastro/
