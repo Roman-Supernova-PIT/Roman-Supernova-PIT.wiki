@@ -30,6 +30,8 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 
 # Examples
 
+* detection only needs two images in memory, phrosty holds all of them.
+* Need to use some CPU time to manage the GPU. This is not separate time, but coordinated with the GPU.
 * phrosty GPU time is ~2 min per object at 40 GB ram per object
     * lets say its 2 min per 50 photometric data pts
     * uses a whole A100 GPU for one object.
