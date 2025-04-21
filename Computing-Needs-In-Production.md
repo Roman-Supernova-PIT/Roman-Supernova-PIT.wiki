@@ -3,22 +3,22 @@
 For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric values, and 575k spectra (from 14.3k hosts). (From hourglass, and will be updated. For the prism, there are the same number of pointings between Hourglass and the recommendation of the committee---with two deep pointings become wide.)
 
 
-| Pipeline Component | kCPU-hrs | kGPU-hrs | Max RAM | I/O bound | Temp Storage | Long term storage | Data release |
-|:-------------------|----------|----------|---------|-----------|--------------|-------------------|--------------|
+| Pipeline Component | kCPU-hrs | kGPU-hrs | Max RAM | Co-located? | I/O bound | Temp Storage | Long term storage | Data release |
+|:-------------------|----------|----------|---------|-------------|-----------|--------------|-------------------|--------------|
 | **Calibration** |
 | Calibration Validation |
 | Applying Photometric Calibration | 
 | **Photometry** |
-| Deep Template Creation | 50 | 50 | 256 (CPU)/40 (GPU) | | | 4x HLTDS L2 | |
+| Deep Template Creation | 50 | 50 | 256 (CPU)/40 (GPU) | | | | 4x HLTDS L2 | |
 | Transient Detection (duplicate of DIA) | 100 | 500 | 40 GB (GPU) | 
 | DIA photometry | 100 | 500 | 40 GB (GPU) | 
 | SMP photometry |
 | **Prism** | 
-| Prism host subtraction | 100–1,000 | unknown | 500 GB |
-| 2D to 1D spectra | de minimus | --- | de minimus | no | 
+| Prism host subtraction | 100–1,000 | unknown | 500 GB | no
+| 2D to 1D spectra | de minimus | --- | de minimus | | no | 
 | **Characterization** |
-| Training SN Models & Classifiers | 1.5 | yes | 54 GB | --- |  
-| Typing and LC fitting | 0.5 | --- |
+| Training SN Models & Classifiers | 1.5 | yes | 54 GB | mostly no | --- |  
+| Typing and LC fitting | 0.5 | --- | | no |
 | Catalog Creation | | --- | --- | --- | --- | --- | 20 GB | 
 | |
 | **Total** | **1,250** | **1,050** | **< 500 GB** & **40 GB (on GPU)** | 
