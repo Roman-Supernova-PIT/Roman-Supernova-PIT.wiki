@@ -3,15 +3,15 @@
 For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric values, and 575k spectra (from 14.3k hosts). (From hourglass, and will be updated. For the prism, there are the same number of pointings between Hourglass and the recommendation of the committee---with two deep pointings become wide.)
 
 
-| Pipeline Component | kCPU-hrs | kGPU-hrs | max ram | I/O bound | Temp Storage | Long term storage | Data release |
+| Pipeline Component | kCPU-hrs | kGPU-hrs | Max RAM | I/O bound | Temp Storage | Long term storage | Data release |
 |:-------------------|----------|----------|---------|-----------|--------------|-------------------|--------------|
 | **Calibration** |
 | Calibration Validation |
 | Applying Photometric Calibration | 
 | **Photometry** |
-| Deep Template Creation |  | | | | | LOTS | |
-| Transient Detection (duplicate of DIA) | --- | 500 | 40 GB | 
-| DIA photometry | --- | 500 | 40 GB (on GPU) | 
+| Deep Template Creation | 50 | 50 | 256 (CPU)/40 (GPU) | | | 4x HLTDS L2 | |
+| Transient Detection (duplicate of DIA) | 100 | 500 | 40 GB (GPU) | 
+| DIA photometry | 100 | 500 | 40 GB (GPU) | 
 | SMP photometry |
 | **Prism** | 
 | Prism host subtraction | 100–1,000 | unknown | 500 GB |
@@ -21,7 +21,7 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 | Typing and LC fitting | 0.5 | --- |
 | Catalog Creation | | --- | --- | --- | --- | --- | 20 GB | 
 | |
-| **Total** | **1,000** | **500** | **< 500 GB** | 
+| **Total** | **1,250** | **1,050** | **< 500 GB** & **40 GB (on GPU)** | 
 
 * Temp storage is for during the analysis or < 1 month
 * Long term storage is for internal reference files, like difference images
