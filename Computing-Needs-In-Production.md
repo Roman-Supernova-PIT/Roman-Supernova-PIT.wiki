@@ -9,16 +9,16 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 | Calibration Validation |
 | Applying Photometric Calibration | 
 | **Photometry** |
-| Deep Template Creation | 
-| Transient Detection | 
-| DIA photometry | | 500 | 40 GB (on GPU) | 
+| Deep Template Creation |  | | | | | LOTS | |
+| Transient Detection (duplicate of DIA) | --- | 500 | 40 GB | 
+| DIA photometry | --- | 500 | 40 GB (on GPU) | 
 | SMP photometry |
 | **Prism** | 
-| Prism host subtraction | 100--1000 | unknown | 500 GB |
+| Prism host subtraction | 100–1,000 | unknown | 500 GB |
 | 2D to 1D spectra | de minimus | --- | de minimus | no | 
 | **Characterization** |
 | Training SN Models & Classifiers | 1.5 | yes | 54 GB | --- |  
-| Typing and LC fitting | 
+| Typing and LC fitting | 0.5 | --- |
 | Catalog Creation | | --- | --- | --- | --- | --- | 20 GB | 
 | |
 | **Total** | **1,000** | **500** | **< 500 GB** | 
@@ -44,3 +44,6 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 * 340 core hours and 54 GB for one training run of SALTShaker with 5000k objects (Kene Anumba, Apr 1, 2025)
 * 250 core hours and 40 GB for training SCONE for Hourglass (Ben Rose, Apr 1, 2025)
 * 100 core hours and 40 GB for classifying with SCONE for Hourglass (Ben Rose, Apr 1, 2025)
+
+* LCFITS: For SNIa, the SN+host photo-z fit take ~1 sec on average. For SNCC it takes x3 longer.  For physical mix of SNIa and SNCC the LCFIT speed is 2 sec/event for full sample. For systematics fits on sample after cuts (very few CCSN), about 1/sec. (Rick Kessler, Apr 21, 2025)
+    * 75k objects * 2 sec/object + 20 systematics * (15k SNIa * 1 sec/SNIa) = 125 cpu-hrs
