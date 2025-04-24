@@ -12,7 +12,7 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 | Deep Template Creation | 50 | 50 | 256 (CPU)/40 (GPU) | | | | 4x HLTDS L2 | |
 | Transient Detection (duplicate of DIA) | 100 | 500 | 40 GB (GPU) | 
 | DIA photometry | 100 | 500 | 40 GB (GPU) | 
-| SMP photometry | 375 | --- | ok | 256 (CPU) | 
+| SMP photometry | 375 | --- | 256 GB (CPU) | 
 | **Prism** | 
 | Prism host subtraction | 100–1,000 | unknown | 500 GB | no
 | 2D to 1D spectra | de minimus | --- | de minimus | | no | 
@@ -21,7 +21,7 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 | Typing and LC fitting | 0.5 | --- | | no |
 | Catalog Creation | | --- | --- | --- | --- | --- | 20 GB | 
 | |
-| **Total** | **1,250** | **1,050** | **< 500 GB** & **40 GB (on GPU)** | 
+| **Total** | **1,400** | **1,050** | **< 500 GB** & **40 GB (on GPU)** | 
 
 * Temp storage is for during the analysis or < 1 month
 * Long term storage is for internal reference files, like difference images
