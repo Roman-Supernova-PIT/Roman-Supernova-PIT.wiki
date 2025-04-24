@@ -12,7 +12,7 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 | Deep Template Creation | 50 | 50 | 256 (CPU)/40 (GPU) | | | | 4x HLTDS L2 | |
 | Transient Detection (duplicate of DIA) | 100 | 500 | 40 GB (GPU) | 
 | DIA photometry | 100 | 500 | 40 GB (GPU) | 
-| SMP photometry | 375 | --- | ok | 
+| SMP photometry | 375 | --- | ok | 256 (CPU) | 
 | **Prism** | 
 | Prism host subtraction | 100–1,000 | unknown | 500 GB | no
 | 2D to 1D spectra | de minimus | --- | de minimus | | no | 
@@ -37,6 +37,7 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
     * uses a whole A100 GPU for one object.
 
 * 1 hour per object per band. 5 bands, 75,000 objects (lots of CCSN) = 375 kCPU-hrs. From scaling up DES with Michael, Rob, Rick and Ben (Apr 24, 2025).
+* 256 GB RAM is worse case scenario. We can likely reduce this with smart programing.
 
 * Host subtraction, 1hr-days per host
     * optimistically 7 hr/ host * 7000 SNIa hosts = 50 kCPU-hrs 
