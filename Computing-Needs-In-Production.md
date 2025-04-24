@@ -9,8 +9,8 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 | Calibration Validation |
 | Applying Photometric Calibration | 
 | **Photometry** |
-| Deep Template Creation | 50 | 50 | 256 (CPU)/40 (GPU) | | | | 4x HLTDS L2 | |
-| Transient Detection (duplicate of DIA) | 100 | 500 | 40 GB (GPU) | 
+| Deep Template Creation | 50 | 50 | 256 (CPU)/40 (GPU) | | | 0.5*HLTDS L2 | 0.1*HLTDS L2 | |
+| Transient Detection (duplicate of DIA) | 100 | 500 | 40 GB (GPU) |  | | 4*HLTDS L2 | 2*HLTDS L2 | 
 | DIA photometry | 100 | 500 | 40 GB (GPU) | 
 | SMP photometry | 375 | --- | 256 GB (CPU) | 
 | **Prism** | 
@@ -23,8 +23,9 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 | |
 | **Total** | **1,400** | **1,050** | **< 500 GB** & **40 GB (on GPU)** | 
 
-* Temp storage is for during the analysis or < 1 month
+* Temp storage is for during the analysis or < 1 month. And assumes that we will re-do everything at once.
 * Long term storage is for internal reference files, like difference images
+* HLTDS L2 includes science and error arrays
 
 ---
 
