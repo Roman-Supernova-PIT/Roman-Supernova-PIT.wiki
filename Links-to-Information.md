@@ -21,6 +21,16 @@
 * `Operations CRDS`, operations data calibration reference file server
    * https://roman-crds.stsci.edu
 
+* `Software & Example Data Relevant for Roman WFI data processing (Software Working Group)`
+   * https://outerspace.stsci.edu/pages/viewpage.action?pageId=315621530
+
+* `Notebooks about asdf, GWCS, romancal along with example files`
+   * https://github.com/spacetelescope/roman-data-workshop
+
+* `GWCS (Generalized World Coordinate System)`
+   * https://github.com/spacetelescope/gwcs
+   * https://gwcs.readthedocs.io/en/latest/
+
 # Instrument Information
 
 * STScI owned repo - https://github.com/spacetelescope/roman-technical-information
