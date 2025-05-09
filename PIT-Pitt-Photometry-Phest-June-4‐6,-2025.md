@@ -19,3 +19,13 @@ Day 1: Status, goals for week.  Plan refactor.  Plan tests.
 Day 2: Break into teams to make progress on   
 Day 3: Evaluate where we are.  Plan for future.  
 
+Lodging:
+1.  Courtyard Pittsburgh University Center
+100 Lytton Ave, Pittsburgh, PA 15213
+2.  The Mansions On Fifth Luxury Hotel
+5105 Fifth Ave, Pittsburgh, PA 15232
+3.  Hilton Garden Inn Pittsburgh University Place
+3454 Forbes Ave, Pittsburgh, PA 15213
+
+These are all about $200/night for June 4-6.  MWV is looking into any Pitt discounts now.
+
