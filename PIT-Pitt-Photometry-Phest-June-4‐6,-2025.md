@@ -36,7 +36,7 @@ Lodging:
 
 These are all about $200/night for June 4-6.  All of these are within walking distance to the department.
 
-Activities:
+Activities:  
 The big Thursday night activity in my family will be by daughter's dance recital.  If you are interested in some other options, I might suggest
 1. Pittsburgh Pirates game.  The stadium has a beautiful view of the city and easily accessible by public transportation from the university to downtown and then walk across the bridge to the stadium.  There are 18:40 EDT games Tue, Wed, Thu, and Fri night.  
 https://www.mlb.com/pirates/schedule/2025-06
