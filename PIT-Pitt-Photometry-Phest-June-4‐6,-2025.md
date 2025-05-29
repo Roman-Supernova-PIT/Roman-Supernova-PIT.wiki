@@ -21,7 +21,7 @@ Day 2: Break into teams to make progress on
 Day 3: Evaluate where we are.  Plan for future.  
 
 ## Transportation:  
-1. If you flying in to Pittsburgh International Airport (PIT)  
+1. If you are flying in to Pittsburgh International Airport (PIT)  
   a. There is a 28X bus that runs every half-hour that takes you to the university area in 60 minutes.  Fare is $2.75.  This is what I take back and for the to the airport.  
   b. A taxi or ride-share will take 30 minutes and cost $65-$85 dollars.  
 2. Bus/Train.  If you are arriving by bus or train, you will arrive in downtown Pittsburgh.  It's about a 20-30 minute bus ride on the 67/69 bus into the university area from there.  Fare is $2.75.
