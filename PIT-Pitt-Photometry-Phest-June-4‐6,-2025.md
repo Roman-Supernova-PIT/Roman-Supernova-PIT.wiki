@@ -1,6 +1,6 @@
 ## Purpose: Bring Photometry codes to full pipeline running state, re-factor to standard utilities, and identify prioritized list of tasks for remainder of Y2 and plan for Y3.  
 Dates: 2025 June 4-6  
-Participants: Lauren Aldoroty, Rob Knop, Lei Hu, Cole Meldorf, Masao Sako  
+Participants: Lauren Aldoroty, Rob Knop, Lei Hu, Shu Liu, Cole Meldorf, Masao Sako  
 Host: Michael Wood-Vasey  
 
 ## Location:   
