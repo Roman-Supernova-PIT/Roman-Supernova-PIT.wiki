@@ -32,8 +32,10 @@
 * Wrap `detect_supernova` into a package (Michael). 
     * Adapt to package template.
     * Run in environment, and make sure that's what the README says. 
-    * Rename `detect_supernova` to `sidecar` (Michael). 
-* File access/config file/packaging/docker. `phrosty` and `campari` should use the same config file (Rob). 
-* Abstract away all truth/`galsim` stuff to `snappl` (Rob). 
-* Build tests, particularly pertaining to auxiliary data, e.g., tds.yaml. Difference between unit testing, verification, continuous integration testing, etc. 
-* Build central location for test data so that `snappl`, `phrosty`, `campari`, and `sidecar` share the same test data. 
+    * Rename `detect_supernova` to `sidecar`. 
+* File access/config file/packaging/docker (Rob). 
+    * `phrosty` and `campari` should use the same config file. 
+    * Packages all installable. 
+    * Abstract away all truth/`galsim` stuff to `snappl`. 
+    * Build tests, particularly pertaining to auxiliary data, e.g., tds.yaml. Difference between unit testing, verification, continuous integration testing, etc. 
+    * Build central location for test data so that `snappl`, `phrosty`, `campari`, and `sidecar` share the same test data. 
