@@ -20,4 +20,5 @@
 * Add score image to `phrosty` (Lei). 
 * `MultiSMP` package setup.
 * `MultiSMP` refactoring. 
-* Change `MultiSMP` name to `campari`. 
+* Change `MultiSMP` name to `campari`. And figure out what the 'c' in `campari` stands for.
+* Investigate `galsim` PSF, try to understand the model.
