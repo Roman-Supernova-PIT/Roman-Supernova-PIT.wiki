@@ -42,4 +42,7 @@
 * Keep intermediate products. `phrosty` first, then the rest (Lauren, Rob).
 * Decisions on file formats such that a database is adaptable to it later (Rob, Cole, Lauren). 
 
+## Board Plan
+![photphestgoals](https://github.com/user-attachments/assets/60a405d2-14de-4beb-82c7-fb3a80ec82db)
+
 ## Stuff we got done today
