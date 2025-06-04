@@ -16,10 +16,16 @@
 ## Goals for this week
 
 * `phrosty` paper pipeline. L1. FITS OpenUniverse files with Lauren's ePSFs (Lauren). 
+    * Connect Lauren's ePSFs to `snappl`. 
+    * Write script (not in phrosty but that uses phrosty) that produces a LC using the ePSFs. 
 * WCS (GWCS, JWST, ADSF) (Lei). 
-* Add score image to `phrosty` (Lei). 
+    * Plot that shows residuals between GWCS and WCS approximation. 
+* Add variance, score image to `SFFT` (Lei). 
 * `MultiSMP` package setup.
+    * Be able to `pip install`. 
 * `MultiSMP` refactoring. 
+    * Pull `galsim` out into `snappl`. 
+    * Cole promises to not care too much about the precision of the results for now. 
 * Change `MultiSMP` name to `campari`. And figure out what the 'c' in `campari` stands for.
 * Investigate `galsim` PSF, try to understand the model (Masao). 
 * Wrap `detect_supernova` into a package (Michael). 
