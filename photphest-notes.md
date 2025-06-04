@@ -21,4 +21,6 @@
 * `MultiSMP` package setup.
 * `MultiSMP` refactoring. 
 * Change `MultiSMP` name to `campari`. And figure out what the 'c' in `campari` stands for.
-* Investigate `galsim` PSF, try to understand the model.
+* Investigate `galsim` PSF, try to understand the model (Masao). 
+* Wrap `detect_supernova` into a package (Michael). 
+* Rename `detect_supernova` to `sidecar` (Michael). 
