@@ -1,7 +1,5 @@
 # 20250604
 
-***
-
 ## Levels of ``runnable'' definitions
 * L1: The person who wrote the software can run it.
 * L2: People near the software development, but not the primary developer, can run it. 
