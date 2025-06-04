@@ -41,3 +41,5 @@
     * Build central location for test data so that `snappl`, `phrosty`, `campari`, and `sidecar` share the same test data. 
 * Keep intermediate products. `phrosty` first, then the rest (Lauren, Rob).
 * Decisions on file formats such that a database is adaptable to it later (Rob, Cole, Lauren). 
+
+## Stuff we got done today
