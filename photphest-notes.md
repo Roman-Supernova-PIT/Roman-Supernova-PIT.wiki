@@ -14,3 +14,7 @@
 * 20260401: L3. Full pipeline runs, but not necessarily smoothly/easily.
 * 20261001: L3. Software complete, waiting for data and systems to access the data.
 * 20270401: L4. 
+
+## Goals for this week
+
+* `phrosty` paper pipeline. L1. FITS OpenUniverse files with Lauren's ePSFs. 
