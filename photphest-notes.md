@@ -26,10 +26,13 @@
 * `MultiSMP` refactoring. 
     * Pull `galsim` out into `snappl`. 
     * Cole promises to not care too much about the precision of the results for now. 
-* Change `MultiSMP` name to `campari`. And figure out what the 'c' in `campari` stands for.
+    * Change `MultiSMP` name to `campari`. And figure out what the 'c' in `campari` stands for.
 * Investigate `galsim` PSF, try to understand the model (Masao). 
+    * Take either Lauren or Cole's code, Masao figures out how to run it, and then deep-dives.
 * Wrap `detect_supernova` into a package (Michael). 
-* Rename `detect_supernova` to `sidecar` (Michael). 
+    * Adapt to package template.
+    * Run in environment, and make sure that's what the README says. 
+    * Rename `detect_supernova` to `sidecar` (Michael). 
 * File access/config file/packaging/docker. `phrosty` and `campari` should use the same config file (Rob). 
 * Abstract away all truth/`galsim` stuff to `snappl` (Rob). 
 * Build tests, particularly pertaining to auxiliary data, e.g., tds.yaml. Difference between unit testing, verification, continuous integration testing, etc. 
