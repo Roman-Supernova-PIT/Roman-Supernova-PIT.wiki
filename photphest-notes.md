@@ -15,5 +15,9 @@
 
 ## Goals for this week
 
-* `phrosty` paper pipeline. L1. FITS OpenUniverse files with Lauren's ePSFs. 
-* WCS (GWCS, JWST, ADSF). Lei. 
+* `phrosty` paper pipeline. L1. FITS OpenUniverse files with Lauren's ePSFs (Lauren). 
+* WCS (GWCS, JWST, ADSF) (Lei). 
+* Add score image to `phrosty` (Lei). 
+* `MultiSMP` package setup.
+* `MultiSMP` refactoring. 
+* Change `MultiSMP` name to `campari`. 
