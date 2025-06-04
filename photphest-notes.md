@@ -16,4 +16,4 @@
 ## Goals for this week
 
 * `phrosty` paper pipeline. L1. FITS OpenUniverse files with Lauren's ePSFs. 
-* WCS (GWCS, JWST). Lei. 
+* WCS (GWCS, JWST, ADSF). Lei. 
