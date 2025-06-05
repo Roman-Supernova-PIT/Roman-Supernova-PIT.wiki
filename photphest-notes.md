@@ -15,32 +15,34 @@
 
 ## Goals for this week
 
-* `phrosty` paper pipeline. L1. FITS OpenUniverse files with Lauren's ePSFs (Lauren, ~Rob). 
+1. `phrosty` paper pipeline. L1. FITS OpenUniverse files with Lauren's ePSFs (Lauren, ~Rob). 
     * Connect Lauren's ePSFs to `snappl`. 
     * Write script (not in phrosty but that uses phrosty) that produces a LC using the ePSFs. 
-* WCS (GWCS, JWST, ADSF) (Lei). 
+2. WCS (GWCS, JWST, ADSF) (Lei). 
     * Plot that shows residuals between GWCS and WCS approximation. 
-* Add variance, score image to `SFFT` (Lei, Michael, ~Lauren). 
-* `MultiSMP` package setup (Cole, Rob).
+3. Add variance, score image to `SFFT` (Lei, Michael, ~Lauren). 
+4. `MultiSMP` package setup (Cole, Rob).
     * Be able to `pip install`. 
-* `MultiSMP` refactoring (Cole, Rob). 
+   `MultiSMP` refactoring (Cole, Rob). 
     * Pull `galsim` out into `snappl`. 
     * Cole promises to not care too much about the precision of the results for now. 
     * Change `MultiSMP` name to `campari`. And figure out what the 'c' in `campari` stands for.
-* Investigate `galsim` PSF, try to understand the model (Masao, ~Lauren). 
+5. NAMES
+    * E.g., consider Rename `detect_supernova` to `sidecar`. 
+6. Investigate `galsim` PSF, try to understand the model (Masao, ~Lauren). 
     * Take either Lauren or Cole's code, Masao figures out how to run it, and then deep-dives.
-* Wrap `detect_supernova` into a package (Michael, ~Rob). 
+7. Wrap `detect_supernova` into a package (Michael, ~Rob). 
     * Adapt to package template.
     * Run in environment, and make sure that's what the README says. 
-    * Rename `detect_supernova` to `sidecar`. 
-* File access/config file/packaging/docker (Rob). 
+8. File access/config file/packaging/docker (Rob). 
     * `phrosty` and `campari` should use the same config file. 
     * Packages all installable. 
     * Abstract away all truth/`galsim` stuff to `snappl`. 
     * Build tests, particularly pertaining to auxiliary data, e.g., tds.yaml. Difference between unit testing, verification, continuous integration testing, etc. 
     * Build central location for test data so that `snappl`, `phrosty`, `campari`, and `sidecar` share the same test data. 
-* Keep intermediate products. `phrosty` first, then the rest (Lauren, Rob).
-* Decisions on file formats such that a database is adaptable to it later (Rob, Cole, Lauren). 
+9. testdata
+10. Keep intermediate products. `phrosty` first, then the rest (Lauren, Rob).
+11. Decisions on file formats such that a database is adaptable to it later (Rob, Cole, Lauren). 
 
 ## Board Plan
 ![photphestgoals](https://github.com/user-attachments/assets/60a405d2-14de-4beb-82c7-fb3a80ec82db)
