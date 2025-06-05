@@ -61,3 +61,7 @@ CFM:
 LNA: 
 1. Converted all pickled ePSF dictionaries to our serialized format. Found I was missing 3 of them, re-ran code, generated them, converted to serialized format. Need to re-tar and upload the new tarball to Zenodo so the dataset associated with the paper is complete... but not worried about the paper's results because at most this drops ~6 stars from the analysis (0-2 per band. Each missing PSF was for different bands). 
 2. `snappl` has an A25ePSF class. Need to finish PR with MWV. 
+
+rknop:
+1. Help Cole get campari in package template
+2. Add Aldoroty 2025 paper EPSFs to snappl.
