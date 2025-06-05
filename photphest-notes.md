@@ -65,3 +65,8 @@ LNA:
 rknop:
 1. Help Cole get campari in package template
 2. Add Aldoroty 2025 paper EPSFs to snappl.
+
+# 20250605
+
+LNA:
+1. Added ability to optionally output intermediate files in `phrosty`. Still needs to pass ruff checks and review. [PR here.](https://github.com/Roman-Supernova-PIT/phrosty/pull/82)
