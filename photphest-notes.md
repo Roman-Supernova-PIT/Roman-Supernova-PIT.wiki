@@ -45,4 +45,6 @@
 ## Board Plan
 ![photphestgoals](https://github.com/user-attachments/assets/60a405d2-14de-4beb-82c7-fb3a80ec82db)
 
-## Stuff we got done today
+## Day 1 Accomplishments
+MWV:
+1. detect_supernova package template.  Adapted to template.  Today working on tests. https://github.com/Roman-Supernova-PIT/detect_supernova/issues/2
