@@ -53,3 +53,6 @@ MWV:
 
 CFM:
 1. campari now uses the package template. Further removed more dependencies on galsim WCS. Added some tests.
+
+LNA: 
+1. `snappl` has an A25ePSF class. Need to finish PR with MWV. 
