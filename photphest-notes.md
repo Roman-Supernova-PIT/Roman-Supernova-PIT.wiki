@@ -48,3 +48,6 @@
 ## Day 1 Accomplishments
 MWV:
 1. detect_supernova package template.  Adapted to template.  Today working on tests. https://github.com/Roman-Supernova-PIT/detect_supernova/issues/2
+
+CFM:
+1. campari now uses the package template. Further removed more dependencies on galsim WCS. Added some tests.
