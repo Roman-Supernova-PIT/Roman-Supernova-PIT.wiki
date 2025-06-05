@@ -14,6 +14,9 @@
 * 20270401: L4. 
 
 ## Goals for this week
+[photphest project board](https://github.com/orgs/Roman-Supernova-PIT/projects/9/views/1)
+
+***
 
 1. `phrosty` paper pipeline. L1. FITS OpenUniverse files with Lauren's ePSFs (Lauren, ~Rob). 
     * Connect Lauren's ePSFs to `snappl`. 
