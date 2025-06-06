@@ -78,3 +78,8 @@ LNA:
 1. Finished PR from yesterday. 
 2. Adjusted some arguments in `sfft` to enable future use of noise images. 
 3. Update `phrosty` to be compatible with the A25ePSF class. 
+4. Got the first ePSF light curves! We learned something important! See below for the R062 and H158 LCs:
+![image](https://github.com/user-attachments/assets/793e3e17-a6d0-448e-9e21-0f5877d99b16) 
+![image](https://github.com/user-attachments/assets/c93138e0-6658-43aa-8a9b-84260d26f231)
+
+The ePSF scatter is better than OU for H158, but definitely worse for R062 because that photometry has a systematic offset below the model LC. Conclusion: we need color-dependent ePSFs. 
