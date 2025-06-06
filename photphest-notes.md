@@ -66,7 +66,7 @@ rknop:
 1. Help Cole get campari in package template
 2. Add Aldoroty 2025 paper EPSFs to snappl.
 
-# 20250605
+## Day 2 Accomplishments
 
 LNA:
 1. Finished PR from yesterday.
