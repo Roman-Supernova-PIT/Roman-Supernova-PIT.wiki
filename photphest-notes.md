@@ -75,6 +75,11 @@ LNA:
 1. Finished PR from yesterday.
 2. Added ability to optionally output intermediate files in `phrosty`. Still needs to pass review. [PR here.](https://github.com/Roman-Supernova-PIT/phrosty/pull/82)
 
+LH:
+1. Add score image into RomanSNPIT/SFFT, an optimial product for transient detection.
+2. Add variance image into RomanSNPIT/SFFT. It traces variance through the convolutions in SFFT, and output the variance image for decorrelation image where differential PSF photometry will be performed.
+3. Improve mask image for better SFFT fitting in RomanSNPIT/SFFT. It can prevent the bright stars and sharp things from fitting, making it more stable. See pull request: (https://github.com/Roman-Supernova-PIT/sfft/pull/9)
+
 ## Day 3 Accomplishments
 
 LNA: 
