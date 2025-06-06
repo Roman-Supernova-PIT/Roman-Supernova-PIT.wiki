@@ -69,4 +69,4 @@ rknop:
 # 20250605
 
 LNA:
-1. Added ability to optionally output intermediate files in `phrosty`. Still needs to pass ruff checks and review. [PR here.](https://github.com/Roman-Supernova-PIT/phrosty/pull/82)
+1. Added ability to optionally output intermediate files in `phrosty`. Still needs to pass review. [PR here.](https://github.com/Roman-Supernova-PIT/phrosty/pull/82)
