@@ -66,6 +66,9 @@ rknop:
 1. Help Cole get campari in package template
 2. Add Aldoroty 2025 paper EPSFs to snappl.
 
+LH:
+1. Read GWCS from Roman ASDF files. Approximate GWCS using Astropy WCS. Evaluate the coordinate transformation accuracy from detector to sky of approximated Astropy WCS compared to original GWCS in ASDF. The error is as low as 2 mas for polynomial degree = 3 or 4, and drop to nearly zero for degree >= 5 (The polynomial transformation in ASDF GWCS is 5).
+
 ## Day 2 Accomplishments
 
 LNA:
