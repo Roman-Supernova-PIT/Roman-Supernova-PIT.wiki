@@ -83,3 +83,9 @@ LNA:
 ![image](https://github.com/user-attachments/assets/c93138e0-6658-43aa-8a9b-84260d26f231)
 
 The ePSF scatter is better than OU for H158, but definitely worse for R062 because that photometry has a systematic offset below the model LC. Conclusion: we need color-dependent ePSFs. 
+
+## Still to do
+
+LNA: 
+1. Upload fixed ePSF tarball to Zenodo
+2. Incorporate variance image into `phrosty` (including intermediate output)
