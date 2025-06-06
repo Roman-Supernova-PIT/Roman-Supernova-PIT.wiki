@@ -92,6 +92,9 @@ LNA:
 
 The ePSF scatter is better than OU for H158, but definitely worse for R062 because that photometry has a systematic offset below the model LC. Conclusion: we need color-dependent ePSFs. 
 
+LH:
+1. Add ASDF GWCS module into snappl, including the coordinate transformation between detector and sky, and the WCS conversion between ASDF and Astropy. 
+
 ## Still to do
 
 LNA: 
