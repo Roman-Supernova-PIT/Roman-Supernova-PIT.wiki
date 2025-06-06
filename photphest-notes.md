@@ -71,3 +71,10 @@ rknop:
 LNA:
 1. Finished PR from yesterday.
 2. Added ability to optionally output intermediate files in `phrosty`. Still needs to pass review. [PR here.](https://github.com/Roman-Supernova-PIT/phrosty/pull/82)
+
+## Day 3 Accomplishments
+
+LNA: 
+1. Finished PR from yesterday. 
+2. Adjusted some arguments in `sfft` to enable future use of noise images. 
+3. Update `phrosty` to be compatible with the A25ePSF class. 
