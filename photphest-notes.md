@@ -9,7 +9,7 @@
 
 ## Big-picture deadlines
 
-* 20251001: V1. AWS pipeline demo (internal). OpenUniverse, ASDF. 
+* 20251001: V1. AWS pipeline demo (internal). OpenUniverse FITS pipeline, ASDF demonstration. 
 * 20260401: V2. Full pipeline runs, but not necessarily smoothly/easily.
 * 20261001: V3. Software complete, waiting for data and systems to access the data.
 * 20270401: V4. Runs on real data from Roman.
