@@ -1,17 +1,18 @@
 # 20250604
 
 ## Levels of "runnable" definitions
-* L1: The person who wrote the software can run it.
-* L2: People near the software development, but not the primary developer, can run it. 
-* L3: Anyone in the PIT can run it. 
-* L4: Anyone can run it. 
+* D1: The person who wrote the software can run it.
+* D2: People near the software development, but not the primary developer, can run it. 
+* D3: Anyone in the PIT can run it. 
+* D4: Anyone can run it. 
+(Moved from "L" to "D" and away from "L" is used to describe data processing levels)
 
 ## Big-picture deadlines
 
-* 20251001: L2. AWS pipeline demo (internal). OpenUniverse, ASDF. 
-* 20260401: L3. Full pipeline runs, but not necessarily smoothly/easily.
-* 20261001: L3. Software complete, waiting for data and systems to access the data.
-* 20270401: L4. 
+* 20251001: V1. AWS pipeline demo (internal). OpenUniverse, ASDF. 
+* 20260401: V2. Full pipeline runs, but not necessarily smoothly/easily.
+* 20261001: V3. Software complete, waiting for data and systems to access the data.
+* 20270401: V4. Runs on real data from Roman.
 
 ## Goals for this week
 [photphest project board](https://github.com/orgs/Roman-Supernova-PIT/projects/9/views/1)
