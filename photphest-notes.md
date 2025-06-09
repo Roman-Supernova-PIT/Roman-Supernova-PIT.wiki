@@ -9,10 +9,10 @@
 
 ## Big-picture deadlines
 
-* 20251001: V1. AWS pipeline demo (internal). OpenUniverse FITS pipeline, ASDF demonstration. 
-* 20260401: V2. Full pipeline runs, but not necessarily smoothly/easily.
-* 20261001: V3. Software complete, waiting for data and systems to access the data.
-* 20270401: V4. Runs on real data from Roman.
+* 2025-10-01: V1. AWS pipeline demo (internal). OpenUniverse FITS pipeline, ASDF demonstration. 
+* 2026-04-01: V2. Full pipeline runs, but not necessarily smoothly/easily.
+* 2026-10-01: V3. Software complete, waiting for data and systems to access the data.
+* 2027-04-01: V4. Runs on real data from Roman.
 
 ## Goals for this week
 [photphest project board](https://github.com/orgs/Roman-Supernova-PIT/projects/9/views/1)
