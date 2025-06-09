@@ -96,6 +96,18 @@ The ePSF scatter is better than OU for H158, but definitely worse for R062 becau
 LH:
 1. Add ASDF GWCS module into snappl, including the coordinate transformation between detector and sky, and the WCS conversion between ASDF and Astropy. 
 
+MWV:
+1. Ran `detect_supernova` on NERSC with new Score Image from SFFT that Lei implemented.  Did simple peak detection with `photutils` and found simulated supernova with threshold of 10.
+
+<img width="1232" alt="supernova_negative_image" src="https://github.com/user-attachments/assets/cc2f69e8-da8c-49d5-a6f9-86b73c33bd7f" />
+Caption: Supernova found in subtraction of two direct images.  (lower-left): Image 1; (lower-right) Image 2;  (upper-left) Image 1 - Image 2 diff; (upper-right) Image 1 - Image 2 score image.  The "score image" is the statistical significance of a detection.  It's an image convolved by its own PSF and appropriate normalized by the variance.
+
+
+Largest remaining artifact are bright stars, which we will mask in a future Issue.
+
+<img width="1232" alt="bright_star_residuals" src="https://github.com/user-attachments/assets/c370cbed-2b8e-4ff4-9896-483c3ed4bddd" />
+Caption: Residuals from bright stars.  You can also see the square imprint as an artifact of the way the bright stars were simulated for OpenUniverse, but we also don't expect to get these cores of bright stars exactly right in general.
+
 ## Still to do
 
 LNA: 
