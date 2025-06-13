@@ -13,7 +13,7 @@ Could consider creating Issues under high-level management or individual repos t
 
 ## Photometry
   * Version 1:  Basic demonstration with simulated FITS data (OpenUniverse2024)
-    * Run 100 lightcurves for phrosty, and MultiSMP based on input catalog
+    * Run 100 lightcurves for difference-image photometry (phrosty), and forward-modeling (campari/MultiSMP) based on an input catalog
     * Demonstrate discovery of at least 10 supernova running detection search
     * Connect output of subtraction cat to input of photometry.
     * Can run on at least two computing systems (e.g., two of: NERSC, DCC, SMCE)
