@@ -36,10 +36,20 @@ Could consider creating Issues under high-level management or individual repos t
 
 ## Spectroscopy
 
+Russell
+
 ## Calibration
+
+Stefano
 
 ## Cosmology
 
-## Characterization
+Viv (with Tim Eifler/RSC cosmo working group)
+
+## Characterization (typing, redshifts, salt/others, galaxy mass/other)
+
+David Jones & Bhavin (for redshift parts)
 
 ## Simulation
+
+? asdf sims
