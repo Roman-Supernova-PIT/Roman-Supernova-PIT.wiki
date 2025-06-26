@@ -50,7 +50,7 @@ Viv (with Tim Eifler/RSC cosmo working group)
 
 David Jones & Bhavin (for redshift parts)
 
-#### Host galaxy redshift and stellar population properties:
+### Host galaxy redshift and stellar population properties:
     * Version 1 (redshifts only):
              * Demonstrate working pipeline capable of producing point
                estimates of redshift with uncertainties and also provide p(z) curves,
