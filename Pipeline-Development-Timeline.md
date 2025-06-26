@@ -50,6 +50,34 @@ Viv (with Tim Eifler/RSC cosmo working group)
 
 David Jones & Bhavin (for redshift parts)
 
+#### Host galaxy redshift and stellar population properties:
+    * Version 1 (redshifts only):
+             * Demonstrate working pipeline capable of producing point
+               estimates of redshift with uncertainties and also provide p(z) curves,
+               given simulated photometry from HLTDS.
+             * Allow at least two different redshift codes as options:
+               template-fitting and ML based. For SN Ia cosmology sample provide
+               results from both.
+             * The ML based redshift fitting code will require a training sample --
+               create initial repository just for HLTDS SN Ia cosmology? Larger repo later?
+               
+    * Version 2:
+             * Allow use of photometry + prism spectroscopy where available.
+             * Demonstrate working stellar population inference code (e.g., Prospector,
+               LePhare, Bagpipes) that works with the rest of the pipeline.
+             * Show that these codes can work with the expected ASDF files.
+
+    * Version 3:
+             * Include documentation and example notebooks for end users.
+             * Include ZP corrections to photometry if user provides data from
+               telescopes other than Roman.
+             * Ensure that outputs from redshift and stellar population fitting codes
+               can be passed to downstream cosmology pipeline. E.g., how are p(z)
+               curves handled downstream?
+
+    * Version 4:
+             * Final version ready to produce catalogs for cosmology and galaxy evolution.
+
 ## Simulation
 
 ? asdf sims
