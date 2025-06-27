@@ -42,15 +42,15 @@ Could consider creating Issues under high-level management or individual repos t
         * large-scale: gets distribution functions right.  gives realistic expectation on size of region of interest for all subsequent modeling --- establishes estimated CPU requirements
         * small-scale: allows for hyper-realistic simulations (full 3d SEDs), control observational systematics (e.g. contamination, S/N, number and diversity of roll angles, PSF modeling)
     * Host Galaxy Modeling
-      - Linear reconstruction: Use of data with many rolls to reconstruct underlying 3d flux cube 
+      1. Linear reconstruction: Use of data with many rolls to reconstruct underlying 3d flux cube 
         * Produce extracted flux cubes (in fits, but there is no good library for this)
         * produce "cleaned" 2d prism images (ie. the host galaxy has been subtracted)
         * examine how S/N, number and diversity of rolls, PSF, calibrations, etc affect results
-      - SED Modeling: model host galaxy by galaxy SEDs
+      2. SED Modeling: model host galaxy by galaxy SEDs
         * produce API to call the composite stellar population (CSP) models (this is the "BC03 code")
         * produce code to project a suite of CSPs onto a host of prism images
         * examine different techniques for sampling the posterior between a realization of a library of CSPs and the prism image(s)
-      - Direct Background Subtraction: simply measure host-galaxy light on detector, and subtract it
+      3. Direct Background Subtraction: simply measure host-galaxy light on detector, and subtract it
         * examine different techniques for directly measuring and subtracting host galaxy light (e.g. pixel infilling, spline modeling, parametric model fitting, etc.)
     * Spectral Extraction: conversion from a 2d prism image into a 1d spectrum
       - Implement "Optimal Extraction" technique (see Horne 1986)
@@ -58,15 +58,15 @@ Could consider creating Issues under high-level management or individual repos t
         * omit bad-pixel masking
   * Version 2: Refinement
     * Host-Galaxy Removal
-      - Linear reconstruction
+      1. Linear reconstruction
         * extend computing techniques to cloud computing
         * examine ways of reducing reliance on monochromatic PSFs
         * integrate ASDF for input prism images
         * trade-studies on output file types and relevant metadata
-      - SED Modeling
+      2. SED Modeling
         * integrate multiple, independent pixels
         * trade-studies for output file types and relevant metadata
-      - Direct subtraction
+      3. Direct subtraction
         * implement en masse processing of technique (established in V1)
     * Spectral Extraction
       - Implement empirical/effective PSF (ePSF)
