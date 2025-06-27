@@ -82,8 +82,8 @@ Could consider creating Issues under high-level management or individual repos t
       - implement end-to-end test
     * Examine realism of the calibrations (e.g. PSF, trace/dispersion, flat field, background, etc.)
     
- --- CONCERN HERE.  The spectroscopy pipeline needs a segmentation map that describes the region of the sky where the modeling should be done.  Not sure where that comes from, who is responsible, and so on.
-
+<span style="color:blue"> --- CONCERN HERE.  The spectroscopy pipeline needs a segmentation map that describes the region of the sky where the modeling should be done.  Not sure where that comes from, who is responsible, and so on.
+</span>.
 ## Calibration
 
 Stefano
