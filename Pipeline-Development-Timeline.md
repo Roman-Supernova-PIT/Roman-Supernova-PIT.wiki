@@ -55,16 +55,18 @@ Could consider creating Issues under high-level management or individual repos t
     * Spectral Extraction: conversion from a 2d prism image into a 1d spectrum
       - Implement "Optimal Extraction" technique (see Horne 1986)
         * use basic PSF library (from a parametric family of functions)
-        * omit bad-pixel masking
+        * ignoring bad-pixel masking, but including inverse variance weighting for noise
   * Version 2: Refinement
     * Host-Galaxy Removal
       1. Linear reconstruction
         * extend computing techniques to cloud computing
         * examine ways of reducing reliance on monochromatic PSFs
         * integrate ASDF for input prism images
+        * introduce bad pixel masking
         * trade-studies on output file types and relevant metadata
       2. SED Modeling
         * integrate multiple, independent pixels
+        * introduce bad pixel masking
         * trade-studies for output file types and relevant metadata
       3. Direct subtraction
         * implement en masse processing of technique (established in V1)
