@@ -35,8 +35,54 @@ Could consider creating Issues under high-level management or individual repos t
     * Verify that results are reasonable
 
 ## Spectroscopy
-
-Russell
+  Russell
+  * Version 1: Basic spectral extraction, still with fits files
+    * Simulation
+      * Build suite of simulations:
+        * large-scale: gets distribution functions right.  gives realistic expectation on size of region of interest for all subsequent modeling --- establishes estimated CPU requirements
+        * small-scale: allows for hyper-realistic simulations (full 3d SEDs), control observational systematics (e.g. contamination, S/N, number and diversity of roll angles, PSF modeling)
+    * Host Galaxy Modeling
+      * Linear reconstruction: Use of data with many rolls to reconstruct underlying 3d flux cube 
+        * Produce extracted flux cubes (in fits, but there is no good library for this)
+        * produce "cleaned" 2d prism images (ie. the host galaxy has been subtracted)
+        * examine how S/N, number and diversity of rolls, PSF, calibrations, etc affect results
+      * SED Modeling: model host galaxy by galaxy SEDs
+        * produce API to call the composite stellar population (CSP) models (this is the "BC03 code")
+        * produce code to project a suite of CSPs onto a host of prism images
+        * examine different techniques for sampling the posterior between a realization of a library of CSPs and the prism image(s)
+      * Direct Background Subtraction: simply measure host-galaxy light on detector, and subtract it
+        * examine different techniques for directly measuring and subtracting host galaxy light (e.g. pixel infilling, spline modeling, parametric model fitting, etc.)
+    * Spectral Extraction: conversion from a 2d prism image into a 1d spectrum
+      * Implement "Optimal Extraction" technique (see Horne 1986)
+        * use basic PSF library (from a parametric family of functions)
+        * omit bad-pixel masking
+  * Version 2: Refinement
+    * Host-Galaxy Removal
+      * Linear reconstruction
+        * extend computing techniques to cloud computing
+        * examine ways of reducing reliance on monochromatic PSFs
+        * integrate ASDF for input prism images
+        * trade-studies on output file types and relevant metadata
+      * SED Modeling
+        * integrate multiple, independent pixels
+        * trade-studies for output file types and relevant metadata
+      * Direct subtraction
+        * implement en masse processing of technique (established in V1)
+    * Spectral Extraction
+      * Implement empirical/effective PSF (ePSF)
+        * likely requires tailor-made simulations
+        * understanding of subpixel sampling
+      * Implement API to combine 1d spectra based on some criteria (e.g. all 1d spectra for a given transient within a date range)
+    * Begin Codebase integration: hierarchically bring all components together
+      * bring the 3 techniques for host-galaxy removal together
+      * bring the extraction and host-galaxy modeling together
+      * bring in various utilities and ancillary (eg code to implement trace/dispersion, generation of monochromatic PSFs, etc.)
+  * Version 3: Calibration and Realism
+    * Continue codebase integration
+      * implement end-to-end test
+    * Examine realism of the calibrations (e.g. PSF, trace/dispersion, flat field, background, etc.)
+    
+ --- CONCERN HERE.  The spectroscopy pipeline needs a segmentation map that describes the region of the sky where the modeling should be done.  Not sure where that comes from, who is responsible, and so on.
 
 ## Calibration
 
