@@ -99,7 +99,8 @@ Viv (with Tim Eifler/RSC cosmo working group)
 David Jones & Bhavin (for redshift parts)
 
 ### Host galaxy redshift and stellar population properties:
-    * Version 1 (redshifts only):
+    * Version 1
+        * redshifts:
              * Demonstrate working pipeline capable of producing point
                estimates of redshift with uncertainties and also provide p(z) curves,
                given simulated photometry from HLTDS.
@@ -108,7 +109,14 @@ David Jones & Bhavin (for redshift parts)
                results from both.
              * The ML based redshift fitting code will require a training sample --
                create initial repository just for HLTDS SN Ia cosmology? Larger repo later?
-               
+        * spectral classification:
+             * SNID-based classification pipeline
+             * Flexible rlap, N_templates matching, or best template thresholds
+        * photometric classification:
+             * SCONE training/classification
+        * SALTShaker
+             * SALTShaker training template for Roman and LSST
+             * Fully integrated in Pippin
     * Version 2:
              * Allow use of photometry + prism spectroscopy where available.
              * Demonstrate working stellar population inference code (e.g., Prospector,
