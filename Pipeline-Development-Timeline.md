@@ -100,7 +100,7 @@ David Jones & Bhavin (for redshift parts)
 
 ### Host galaxy redshift and stellar population properties:
     * Version 1
-        * redshifts:
+        * stellar pops & redshifts (redshifts only):
              * Demonstrate working pipeline capable of producing point
                estimates of redshift with uncertainties and also provide p(z) curves,
                given simulated photometry from HLTDS.
@@ -118,12 +118,14 @@ David Jones & Bhavin (for redshift parts)
              * SALTShaker training template for Roman and LSST
              * Fully integrated in Pippin
     * Version 2:
+        * stellar pops & redshifts
              * Allow use of photometry + prism spectroscopy where available.
              * Demonstrate working stellar population inference code (e.g., Prospector,
                LePhare, Bagpipes) that works with the rest of the pipeline.
              * Show that these codes can work with the expected ASDF files.
 
     * Version 3:
+        * stellar pops & redshifts
              * Include documentation and example notebooks for end users.
              * Include ZP corrections to photometry if user provides data from
                telescopes other than Roman.
@@ -132,6 +134,7 @@ David Jones & Bhavin (for redshift parts)
                curves handled downstream?
 
     * Version 4:
+        * stellar pops & redshifts
              * Final version ready to produce catalogs for cosmology and galaxy evolution.
 
 ## Simulation
