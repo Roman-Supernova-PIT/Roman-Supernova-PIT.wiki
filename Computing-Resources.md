@@ -28,6 +28,13 @@
 | Roman Science Platform |  | | | in asdf format |
 | Open Universe AWS Bucket | | | | |
 
+### Roman ImSim/ RomanCal image sims (examples made by Rebekah Hounsell)
+
+| Cluster | group | File Path | Point of Contact | Notes |
+|:--------|:------|:----------|:-----------------|:------|
+| Midway  |       | /project2/rkessler/SURVEYS/ROMAN/USERS/rhounsell/romanisim | Rebekah Hounsell | |
+| NERSC   |       |           |                  |       |
+
 ### Catalog sims
 
 | Cluster | group | File Path | Point of Contact| Notes|
