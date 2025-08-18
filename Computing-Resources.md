@@ -33,7 +33,7 @@
 | Cluster | group | File Path | Point of Contact | Notes |
 |:--------|:------|:----------|:-----------------|:------|
 | Midway  |       | /project2/rkessler/SURVEYS/ROMAN/USERS/rhounsell/romanisim | Rebekah Hounsell | |
-| NERSC   |       |           |                  |       |
+| NERSC   |       | /global/cfs/cdirs/m4385/sample_asdf_data | Rob Knop | |
 
 ### Catalog sims
 
