@@ -2,6 +2,7 @@
 * [[Computing Resources]]
     * [[Computing Needs In Production]]
 * [[Roles]]
+* [[Pipeline Details]]
 * [[Links to Information]]
 * [[Programing Resource Library]]
 * [[Pipeline Development Timeline]]
