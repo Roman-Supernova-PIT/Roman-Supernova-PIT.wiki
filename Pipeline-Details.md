@@ -118,3 +118,8 @@
 * PyPI name:
 * Documentation:
 * Paper(s):
+
+
+## Characterization
+
+[[Pipeline Details - Characterization]]
