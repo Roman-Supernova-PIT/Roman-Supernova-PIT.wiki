@@ -20,7 +20,7 @@ PyPI name:
 Documentation:
 Paper(s):
 
-#Spectroscopic Redshift of Transient (host subtracted)
+##Spectroscopic Redshift of Transient (host subtracted)
 
 Owner: Bhavin Joshi & Hallie Fausey
 Inputs:
