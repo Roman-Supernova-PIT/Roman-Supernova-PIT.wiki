@@ -20,7 +20,7 @@ PyPI name:
 Documentation:
 Paper(s):
 
-##Spectroscopic Redshift of Transient (host subtracted)
+## Spectroscopic Redshift of Transient (host subtracted)
 
 Owner: Bhavin Joshi & Hallie Fausey
 Inputs:
@@ -31,7 +31,7 @@ PyPI name:
 Documentation:
 Paper(s):
 
-##Host Galaxy Physical Properties
+## Host Galaxy Physical Properties
 
 Owner: Hallie Fausey
 Inputs: Photometry, spec-z (or potentially photo-z) w/ uncertainties, potentially others TBD
@@ -42,7 +42,7 @@ PyPI name:
 Documentation:
 Paper(s):
 
-##Photometric Typing
+## Photometric Typing
 
 Owner:
 Inputs:
@@ -53,7 +53,7 @@ PyPI name:
 Documentation:
 Paper(s):
 
-##Spectroscopic Typing/Template Fitting
+## Spectroscopic Typing/Template Fitting
 
 Owner: Mitchel Dixon & David Jones
 Inputs:
@@ -64,7 +64,7 @@ PyPI name:
 Documentation:
 Paper(s):
 
-##SALT2 Fits
+## SALT2 Fits
 
 Owner: Kene Anumba & David Jones
 Inputs:
@@ -75,7 +75,7 @@ PyPI name:
 Documentation:
 Paper(s):
 
-##Spectral Time Series Standardization
+## Spectral Time Series Standardization
 
 Owner: Patrick Armstrong
 Inputs:
