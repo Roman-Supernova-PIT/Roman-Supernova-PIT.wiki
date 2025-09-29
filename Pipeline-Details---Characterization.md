@@ -8,3 +8,80 @@ Repo:
 PyPI name:
 Documentation:
 Paper(s):
+
+## External Data
+
+Owner: Chris Hernandez
+Inputs:
+Outputs:
+Data Products:
+Repo:
+PyPI name:
+Documentation:
+Paper(s):
+
+#Spectroscopic Redshift of Transient (host subtracted)
+
+Owner: Bhavin Joshi & Hallie Fausey
+Inputs:
+Outputs:
+Data Products:
+Repo:
+PyPI name:
+Documentation:
+Paper(s):
+
+##Host Galaxy Physical Properties
+
+Owner: Hallie Fausey
+Inputs: Photometry, spec-z (or potentially photo-z) w/ uncertainties, potentially others TBD
+Outputs: Mass, fit redshift?, potentially others TBD
+Data Products:
+Repo:
+PyPI name:
+Documentation:
+Paper(s):
+
+##Photometric Typing
+
+Owner:
+Inputs:
+Outputs:
+Data Products:
+Repo:
+PyPI name:
+Documentation:
+Paper(s):
+
+##Spectroscopic Typing/Template Fitting
+
+Owner: Mitchel Dixon & David Jones
+Inputs:
+Outputs:
+Data Products:
+Repo:
+PyPI name:
+Documentation:
+Paper(s):
+
+##SALT2 Fits
+
+Owner: Kene Anumba & David Jones
+Inputs:
+Outputs:
+Data Products:
+Repo:
+PyPI name:
+Documentation:
+Paper(s):
+
+##Spectral Time Series Standardization
+
+Owner: Patrick Armstrong
+Inputs:
+Outputs:
+Data Products:
+Repo:
+PyPI name:
+Documentation:
+Paper(s):
