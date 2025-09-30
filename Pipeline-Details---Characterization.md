@@ -37,8 +37,11 @@ Paper(s):
 ## Host Galaxy Physical Properties
 
 Owner: Hallie Fausey
+
 Inputs: Photometry, spec-z (or potentially photo-z) w/ uncertainties, potentially others TBD
+
 Outputs: Mass, fit redshift?, potentially others TBD
+
 Data Products:
 Repo:
 PyPI name:
