@@ -1,8 +1,11 @@
 ## Host Galaxy Association
 
 Owner: Maria Acevedo
-Inputs:
-Outputs:
+
+Inputs: Galaxy Positions, Galaxy Shape (L4 galaxy catalog should hopefully have all relevant info), SN position
+
+Outputs: Potential host names/identifiers, separations, number of hosts within cutoff(can be flexible/discussed)
+
 Data Products:
 Repo:
 PyPI name:
