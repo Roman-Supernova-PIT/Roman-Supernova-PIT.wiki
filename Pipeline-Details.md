@@ -2,6 +2,8 @@
 
 ![SN-PIT-Pipeline.pdf](https://github.com/user-attachments/files/22297811/SN-PIT-Pipeline.pdf)
 
+*Note:* spectroscopy needs to be after phrosty since that will provide RA & Decs that are derived from multiple observations and not a single low S/N initial detection that sidecar will use to initially populate our database.
+
 # Utilities
 
 ## Databases
