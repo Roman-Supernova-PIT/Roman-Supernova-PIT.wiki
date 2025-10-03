@@ -5,7 +5,7 @@
 # Utilities
 
 ## Databases
-
+What are these used for (a high level sentence)
 * Owner: Rob Knop
 * Inputs:
 * Outputs:
@@ -16,7 +16,7 @@
 * Paper(s):
 
 ## Environment and Computer Hardware
-
+What are these used for (a high level sentence)
 * Owner: Ben Rose
 * Inputs:
 * Outputs:
@@ -27,7 +27,7 @@
 * Paper(s):
 
 ## snpit_utils
-
+What are these used for (a high level sentence)
 * Owner: Rob Knop
 * Inputs:
 * Outputs:
@@ -38,7 +38,7 @@
 * Paper(s):
 
 ## make_catalogs
-
+What are these used for (a high level sentence)
 * Owner: 
 * Inputs:
 * Outputs:
@@ -52,7 +52,7 @@
 # Calibration
 
 ## Pixel level
-
+What are these used for (a high level sentence)
 * Owner:
 * Inputs:
 * Outputs:
@@ -62,7 +62,7 @@
 * Paper(s):
 
 ## Catalog level
-
+What are these used for (a high level sentence)
 * Owner:
 * Inputs:
 * Outputs:
@@ -75,7 +75,7 @@
 # Photometry
 
 ## snappl
-
+What is this used for (a high level sentence)
 * Owner: Rob Knop
 * Inputs:
 * Outputs:
@@ -87,7 +87,7 @@
 
 
 ## sidecar
-
+What is this used for (a high level sentence)
 * Owner: MWV
 * Inputs:
 * Outputs:
@@ -98,7 +98,7 @@
 * Paper(s):
 
 ## phrosty
-
+What is this used for (a high level sentence)
 * Owner: Lauren Aldoroty
 * Inputs:
 * Outputs:
@@ -109,7 +109,7 @@
 * Paper(s):
 
 ## campari
-
+What is this used for (a high level sentence)
 * Owner: Cole Meldorf
 * Inputs:
 * Outputs:
