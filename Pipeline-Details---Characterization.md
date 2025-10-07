@@ -1,32 +1,31 @@
 ## Host Galaxy Association
 
-Owner: Maria Acevedo
+To associate a transient with a host galaxy. Host galaxy parameters are needed for SN standardization as well as other astrophysical studies.
 
-Inputs: Galaxy Positions, Galaxy Shape (L4 galaxy catalog should hopefully have all relevant info), SN position
-
-Outputs: Potential host names/identifiers, separations, number of hosts within cutoff(can be flexible/discussed)
-
-Data Products:
-Repo:
-PyPI name:
-Documentation:
-Paper(s):
+* Owner: Maria Acevedo
+* Inputs: Galaxy Positions (in pixel space), Galaxy Shape (L4 galaxy catalog should hopefully have all relevant info), SN position (in pixel space)
+* Outputs: Potential host names/identifiers, separations, number of hosts within cutoff (can be flexible/discussed)
+* Data Products:
+* Repo:
+* PyPI name:
+* Documentation:
+* Paper(s):
 
 ## External Data
 
-Owner: Chris Hernandez
-Inputs:
-Outputs:
-Data Products:
-Repo:
-PyPI name:
-Documentation:
-Paper(s):
+* Owner: Chris Hernandez
+* Inputs:
+* Outputs:
+* Data Products:
+* Repo:
+* PyPI name:
+* Documentation:
+* Paper(s):
 
 ## Spectroscopic Redshift of Transient (host subtracted)
 
 Owner: Bhavin Joshi & Hallie Fausey
-Inputs:
+Inputs: transient spectral timeseries
 Outputs:
 Data Products:
 Repo:
@@ -38,7 +37,7 @@ Paper(s):
 
 Owner: Hallie Fausey
 
-Inputs: Photometry, spec-z (or potentially photo-z) w/ uncertainties, potentially others TBD
+Inputs: Galaxy Photometry, spec-z (or potentially photo-z) w/ uncertainties, potentially others TBD
 
 Outputs: Mass, fit redshift?, potentially others TBD
 
@@ -50,9 +49,9 @@ Paper(s):
 
 ## Photometric Typing
 
-Owner:
-Inputs:
-Outputs:
+Owner: Rick & Ben
+Inputs: Transient Light curves
+Outputs: 
 Data Products:
 Repo:
 PyPI name:
@@ -62,7 +61,7 @@ Paper(s):
 ## Spectroscopic Typing/Template Fitting
 
 Owner: Mitchel Dixon & David Jones
-Inputs:
+Inputs: Transient spectral timeseries
 Outputs:
 Data Products:
 Repo:
@@ -70,7 +69,7 @@ PyPI name:
 Documentation:
 Paper(s):
 
-## SALT2 Fits
+## SALT2 Training & Fits
 
 Owner: Kene Anumba & David Jones
 
@@ -87,7 +86,7 @@ Paper(s):
 ## Spectral Time Series Standardization
 
 Owner: Patrick Armstrong
-Inputs:
+Inputs: transient spectral time series
 Outputs:
 Data Products:
 Repo:
