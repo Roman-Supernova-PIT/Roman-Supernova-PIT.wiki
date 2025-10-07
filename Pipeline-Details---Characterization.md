@@ -73,8 +73,8 @@ Paper(s):
 ## SALT2 Fits
 
 Owner: Kene Anumba & David Jones
-Inputs:
-Outputs:
+Inputs: SN light-curves, spectra
+Outputs: Trained SN model
 Data Products:
 Repo:
 PyPI name:
