@@ -7,7 +7,7 @@
 * [[Programing Resource Library]]
 * [[Pipeline Development Timeline]]
 * Schema
-    * [[Light curve File Schema]]
+    * [[Light-curve File Schema]]
 * General
     * [[Key Papers]] for Roman
 * Notes
