@@ -8,7 +8,9 @@ The PIT database will do its best to fill in all these parameters. If something 
 
 **Note: the use of {...} in the meta data is a placeholder for software names, such as scone and parsnip.**
 
-* name
+* provenance_id (UUID)
+* object_id (UUID)
+* name (string) -- (it's not clear this will be defined) 
 * ra
 * dec
 * redshift
