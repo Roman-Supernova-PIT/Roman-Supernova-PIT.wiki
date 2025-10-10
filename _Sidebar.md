@@ -8,7 +8,7 @@
 * [[Pipeline Development Timeline]]
 * [[Schema]]
     * [[lightcurve]]
-    * [[rich_lightcurve-Schema]]
+    * [[rich_lightcurve]]
     * [[spectral_time_series]]
     * [[rich_spectral_time_series]]
     * catalog (aka all the characterization, none of the underline data)
