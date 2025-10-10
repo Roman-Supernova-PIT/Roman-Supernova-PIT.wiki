@@ -6,8 +6,13 @@
 * [[Links to Information]]
 * [[Programing Resource Library]]
 * [[Pipeline Development Timeline]]
-* Schema
-    * [Light-curve File Schema](https://github.com/Roman-Supernova-PIT/Roman-Supernova-PIT/wiki/Light%E2%80%90curve-File-Schema)
+* [[Schema]]
+    * [[lightcurve]]
+    * [rich_lightcurve](https://github.com/Roman-Supernova-PIT/Roman-Supernova-PIT/wiki/Light%E2%80%90curve-File-Schema)
+    * [[spectral_time_series]]
+    * [[rich_spectral_time_series]]
+    * catalog (aka all the characterization, none of the underline data)
+    * calibration
 * General
     * [[Key Papers]] for Roman
 * Notes
