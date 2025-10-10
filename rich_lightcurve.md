@@ -1,4 +1,4 @@
-We need a way to pass light curves between different parts of our pipeline.
+If you want to query a LC from the database (most likely for down stream characterization computations or for data releases) what is the schema of what is returned? 
 
 # Schema
 
@@ -27,31 +27,6 @@ The PIT database will do its best to fill in all these parameters. If something 
 * flux{_err} DN/s
 * zpt
 
-# On disk
-
-parquet
-
 # In memory
 
 astropy.table using data and table level .info
-
-
-----
-
-Notes on what would be in the "catalog of transients" file/database view.
-
-Repeat info:
-* name
-* ra
-* dec
-* redshift
-* class
-* prob_Ia_{classifier}
-
-Additional info:
-* x1{_err}
-* c{_err}
-* host_id
-* host_logmass{_err}
-* host_logsfr{_err}
-* host_u-r{_err}
