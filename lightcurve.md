@@ -7,7 +7,7 @@ What is the output of the photometry codes/how will it be saved on disk?
 **Note: the use of {...} in the meta data is a placeholder for software names, such as scone and parsnip.**
 
 * provenance_id (UUID)
-* object_id (UUID)
+* diaobject_id (UUID)
 * iau_name (string)
 * ra
 * dec
