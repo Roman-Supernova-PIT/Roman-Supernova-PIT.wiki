@@ -24,7 +24,6 @@ The PIT database will do its best to fill in all these parameters. If something 
 * band, ---, string
 * flux{_err} DN/s
 * zpt
-* mag{_err}
 
 # On disk
 
