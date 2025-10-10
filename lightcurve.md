@@ -10,7 +10,9 @@ What is the output of the photometry codes/how will it be saved on disk?
 * diaobject_id (UUID)
 * iau_name (string)
 * ra
+* ra_err
 * dec
+* dec_err
 
 
 ## Data
