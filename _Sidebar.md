@@ -7,7 +7,7 @@
 * [[Programing Resource Library]]
 * [[Pipeline Development Timeline]]
 * Schema
-    * [[Light-curve File Schema]]
+    * [Light-curve File Schema](https://github.com/Roman-Supernova-PIT/Roman-Supernova-PIT/wiki/Light%E2%80%90curve-File-Schema)
 * General
     * [[Key Papers]] for Roman
 * Notes
