@@ -11,7 +11,7 @@
     * [[rich_lightcurve]]
     * [[spectral_time_series]]
     * [[rich_spectral_time_series]]
-    * catalog (aka all the characterization, none of the underline data)
+    * [[catalog]] (aka all the characterization, none of the underline data)
     * calibration
 * General
     * [[Key Papers]] for Roman
