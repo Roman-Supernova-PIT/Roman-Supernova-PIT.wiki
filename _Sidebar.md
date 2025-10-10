@@ -8,7 +8,7 @@
 * [[Pipeline Development Timeline]]
 * [[Schema]]
     * [[lightcurve]]
-    * [rich_lightcurve](https://github.com/Roman-Supernova-PIT/Roman-Supernova-PIT/wiki/Light%E2%80%90curve-File-Schema)
+    * [[rich_lightcurve-Schema]]
     * [[spectral_time_series]]
     * [[rich_spectral_time_series]]
     * catalog (aka all the characterization, none of the underline data)
