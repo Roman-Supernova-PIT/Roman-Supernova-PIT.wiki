@@ -13,7 +13,9 @@ The PIT database will do its best to fill in all these parameters. If something 
 * name (string) -- (it's not clear this will be defined) 
 * ra
 * dec
-* redshift
+* redshift # there is not one, which are we tracking?
+* redshift_err
+* redshift_source # spec, photo-z, sn, host
 * class
 * prob_Ia_{classifier}
 
