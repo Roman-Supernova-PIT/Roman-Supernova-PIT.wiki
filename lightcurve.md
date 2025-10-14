@@ -24,6 +24,8 @@ What is the output of the photometry codes/how will it be saved on disk?
 * band, ---, string
 * flux{_err} DN/s
 * zpt
+* NEA, pixels, float
+* sky_background, DN/s or DN^2/s^2, float  # all backgrounds, except no galaxy noise.
 
 
 ## Questions
