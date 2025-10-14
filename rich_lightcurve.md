@@ -12,7 +12,10 @@ The PIT database will do its best to fill in all these parameters. If something 
 * object_id (UUID)
 * name (string) -- (it's not clear this will be defined) 
 * ra
+* ra_err
 * dec
+* dec_err
+* local_surface_brightness{_band} # phrosty via aperture. Campari via modeled scene.
 * redshift # there is not one, which are we tracking?
 * redshift_err
 * redshift_source # spec, photo-z, sn, host
@@ -28,7 +31,13 @@ The PIT database will do its best to fill in all these parameters. If something 
 * band, ---, string
 * flux{_err} DN/s
 * zpt
+* NEA, pixels, float
+* sky_background, DN/s or DN^2/s^2, float  # all backgrounds, except no galaxy noise.
 
 # In memory
 
-astropy.table using data and table level .info
+* astropy.table using data and table level .info
+
+# Questions
+
+* Is there a way to package many light curves into one file?
