@@ -13,6 +13,7 @@ What is the output of the photometry codes/how will it be saved on disk?
 * ra_err
 * dec
 * dec_err
+* local_surface_brightness{_band} # phrosty via aperture. Campari via modeled scene.
 
 
 ## Data
