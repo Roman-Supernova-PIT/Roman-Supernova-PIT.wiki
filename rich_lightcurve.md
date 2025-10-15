@@ -33,6 +33,10 @@ The PIT database will do its best to fill in all these parameters. If something 
 * zpt
 * NEA, pixels, float
 * sky_background, DN/s or DN^2/s^2, float  # all backgrounds, except no galaxy noise.
+* vist_id, ---, int/string # should be the same for every snapshot, not every visit. (So ~15,000 values not 150)
+* detector, ---, int
+* pix_x, ---, int or float
+* pix_y, ---, int or float
 
 # In memory
 
