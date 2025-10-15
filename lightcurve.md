@@ -27,6 +27,10 @@ What is the output of the photometry codes/how will it be saved on disk?
 * zpt
 * NEA, pixels, float
 * sky_background, DN/s or DN^2/s^2, float  # all backgrounds, except no galaxy noise.
+* vist_id, ---, int/string # should be the same for every snapshot, not every visit. (So ~15,000 values not 150)
+* detector, ---, int
+* pix_x, ---, int or float
+* pix_y, ---, int or float
 
 
 ## Questions
