@@ -34,13 +34,18 @@ The following columns are _required_, and must come in this order.  There may be
 * flux, DN/s, float
 * flux_err, DN/s, float
 * zpt, ---, float            # AB magnitude m of object is m = -2.5 * log( flux ) + zpt
-* NEA, pixels, float   # How is this defined????
+* NEA, pixels, float   # See below
 * sky_rms, DN/s, float  # Background noise, all backgrounds (read noise, sky, etc.), but no galaxy background noise
 * pointing, ---, int/string      # will eventually have a different name, we're using this temporarily (at least through Nov)
 * sca, ---, int
 * pix_x, ---, float   # x-position of SN on the detector (0-offset)
 * pix_y, ---, float   # y-position of SN on the detector (0-offset)
 
+## NEA
+
+NEA means "Noise-Equivalent Area".  It's defined as the area of sky over which you must sum the noise (without weighting) in order to get the sky-noise contribution to PSF weighted photometry.  Mathematically:
+
+NEA = ( Σ | PSF_i |^2 ) / Σ (PSF_i²) 
 
 ## Questions
 
