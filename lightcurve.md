@@ -4,33 +4,42 @@ What is the output of the photometry codes/how will it be saved on disk?
 
 ## Metadata
 
+**Stored in memory as a dict**
+
+The following are required fields.  There may be additional fields to this.
+
 **Note: the use of {...} in the meta data is a placeholder for software names, such as scone and parsnip.**
 
 * provenance_id (UUID)
 * diaobject_id (UUID)
+* diaobject_position_id (UUID)   # None means it was taken from the diaobject table
 * iau_name (string)
 * ra
 * ra_err
 * dec
 * dec_err
-* local_surface_brightness{_band} # phrosty via aperture. Campari via modeled scene.
+* ra_dec_covar
+* local_surface_brightness{_band} # phrosty via aperture. Campari via modeled scene.  Included for all bands available, no guarantees
 
 
 ## Data
 
-**Note: the use of {...} in the data is to indicate a second column (named as the key with the brackets stripped), for the error of the previous column.**
+**Stored in memory as a pandas datafame.**
+
+The following columns are _required_, and must come in this order.  There may be additional columns following these coloumns.
 
 (key, unit, type)
 * mjd, ---, float
 * band, ---, string
-* flux{_err} DN/s
-* zpt
+* flux, DN/s, float
+* flux_err, DN/s, float
+* zpt, ---, float            # AB magnitude m of object is m = -2.5 * log( flux ) + zpt
 * NEA, pixels, float
-* sky_background, DN/s or DN^2/s^2, float  # all backgrounds, except no galaxy noise.
-* vist_id, ---, int/string # should be the same for every snapshot, not every visit. (So ~15,000 values not 150)
-* detector, ---, int
-* pix_x, ---, int or float
-* pix_y, ---, int or float
+* sky_background, DN/s, float  # all backgrounds, except no galaxy noise.
+* pointing, ---, int/string      # will eventually have a different name, we're using this temporarily (at least through Nov)
+* sca, ---, int
+* pix_x, ---, float   # x-position of SN on the detector (0-offset)
+* pix_y, ---, float   # y-position of SN on the detector (0-offset)
 
 
 ## Questions
