@@ -24,7 +24,7 @@ The following are required fields.  There may be additional fields to this.
 
 ## Data
 
-**Stored in memory as a pandas datafame.**
+**Stored in memory as a pandas datafame, or maybe a numpy record array (TBD)***
 
 The following columns are _required_, and must come in this order.  There may be additional columns following these coloumns.
 
