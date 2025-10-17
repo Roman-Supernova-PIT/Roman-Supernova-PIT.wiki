@@ -49,6 +49,8 @@ NEA = ( Σ | PSF_i |² ) / Σ (PSF_i²)
 
 Nominally, this sum is supposed to be out to ∞, but in practice as long as you do it on a clip that has ~99%+ of the PSF flux, it's good enough.
 
+https://arxiv.org/pdf/2506.04402
+
 ## Questions
 
 * What would need to change between phrosty and campari?
