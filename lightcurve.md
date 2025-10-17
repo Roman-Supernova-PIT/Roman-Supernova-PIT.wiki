@@ -35,7 +35,7 @@ The following columns are _required_, and must come in this order.  There may be
 * flux_err, DN/s, float
 * zpt, ---, float            # AB magnitude m of object is m = -2.5 * log( flux ) + zpt
 * NEA, pixels, float
-* sky_background, DN/s, float  # all backgrounds, except no galaxy noise.
+* sky_rms, DN/s, float  # Background noise, all backgrounds (read noise, sky, etc.), but no galaxy background noise
 * pointing, ---, int/string      # will eventually have a different name, we're using this temporarily (at least through Nov)
 * sca, ---, int
 * pix_x, ---, float   # x-position of SN on the detector (0-offset)
