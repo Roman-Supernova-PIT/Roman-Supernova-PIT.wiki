@@ -19,7 +19,7 @@ The following are required fields.  There may be additional fields to this.
 * dec
 * dec_err # May be None if errors aren't available
 * ra_dec_covar  # May be None if errors aren't available
-* local_surface_brightness{_band} # phrosty via aperture. Campari via modeled scene.  Included for all bands available, no guarantees
+* local_surface_brightness{_band} # For the host galaxy, not including sky. Included for all bands available, no guarantees. Calculation depends on lightcurve software.
 
 
 ## Data
