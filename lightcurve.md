@@ -10,10 +10,10 @@ The following are required fields.  There may be additional fields to this.
 
 **Note: the use of {...} in the meta data is a placeholder for software names, such as scone and parsnip.**
 
-* provenance_id (UUID)
-* diaobject_id (UUID)
-* diaobject_position_id (UUID)   # None means it was taken from the diaobject table
-* iau_name (string)
+* provenance_id (UUID or None)  # None means it's not in the SNPIT internal database
+* diaobject_id (UUID)  # None means the object is not in the SNPIT internal database
+* diaobject_position_id (UUID or None)   # None means it was taken from the diaobject table
+* iau_name (string or None)
 * ra
 * ra_err # May be None if errors aren't available
 * dec
