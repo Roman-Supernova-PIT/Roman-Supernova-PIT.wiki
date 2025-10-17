@@ -45,7 +45,7 @@ The following columns are _required_, and must come in this order.  There may be
 
 NEA means "Noise-Equivalent Area".  It's defined as the area of sky over which you must sum the noise (without weighting) in order to get the sky-noise contribution to PSF weighted photometry.  Mathematically:
 
-NEA = ( Σ | PSF_i |^2 ) / Σ (PSF_i²) 
+NEA = ( Σ | PSF_i |² ) / Σ (PSF_i²) 
 
 ## Questions
 
