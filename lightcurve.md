@@ -29,7 +29,7 @@ The following are required fields.  There may be additional fields to this.
 The following columns are _required_, and must come in this order.  There may be additional columns following these coloumns.
 
 (key, unit, type)
-* mjd, ---, float
+* mjd, days, float
 * band, ---, string
 * flux, DN/s, float
 * flux_err, DN/s, float
