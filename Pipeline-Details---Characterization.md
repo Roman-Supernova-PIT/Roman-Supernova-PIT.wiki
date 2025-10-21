@@ -37,9 +37,9 @@ Paper(s):
 
 Owner: Hallie Fausey
 
-Inputs: Galaxy Photometry, spec-z (or potentially photo-z) w/ uncertainties, potentially others TBD
+Inputs: Galaxy Photometry, spec-z (or potentially photo-z) w/ uncertainties, possibly some outputs/products from Ann Issacs
 
-Outputs: Mass, fit redshift?, potentially others TBD
+Outputs: Mass, fit redshift?, possible additions: star formation, age, restframe U-R
 
 Data Products:
 Repo:
