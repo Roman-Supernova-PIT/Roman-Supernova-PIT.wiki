@@ -20,3 +20,4 @@
 * Personal Scratch Pages
     * [[Lauren's FAQ]]
     * [[photphest notes]]
+    * [[Lauren & Cole's notes]]
