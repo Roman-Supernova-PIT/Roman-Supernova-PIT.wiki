@@ -14,6 +14,7 @@ The following are required fields.  There may be additional fields to this.
 * diaobject_id (UUID)  # None means the object is not in the SNPIT internal database
 * diaobject_position_id (UUID or None)   # None means it was taken from the diaobject table
 * iau_name (string or None)
+* band (string)
 * ra
 * ra_err # May be None if errors aren't available
 * dec
@@ -30,7 +31,6 @@ The following columns are _required_, and must come in this order.  There may be
 
 (key, unit, type)
 * mjd, days, float
-* band, ---, string
 * flux, DN/s, float
 * flux_err, DN/s, float
 * zpt, ---, float            # AB magnitude m of object is m = -2.5 * log( flux ) + zpt
