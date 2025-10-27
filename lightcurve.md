@@ -2,6 +2,19 @@ What is the output of the photometry codes/how will it be saved on disk?
 
 # Schema
 
+## Database table
+
+(This is just for backend information.)
+
+* id
+* provenance_id
+* diaobject_id
+* diaobject_position_id
+* band
+* filepath
+* created_at
+
+
 ## Metadata
 
 **Stored in memory as a dict**
