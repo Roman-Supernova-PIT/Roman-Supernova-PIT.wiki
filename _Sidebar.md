@@ -11,7 +11,7 @@
     * [[rich_lightcurve]]
     * [[spectrum_1d]]
     * [[spectrum_2d]]
-    * [[spetrum_3d]]
+    * [[spectrum_3d]]
     * [[spectral_time_series]]
     * [[rich_spectral_time_series]]
     * [[catalog]] (aka all the characterization, none of the underline data)
