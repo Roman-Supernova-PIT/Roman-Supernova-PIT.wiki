@@ -19,6 +19,8 @@ What is the output of the photometry codes/how will it be saved on disk?
 
 **Stored in memory as a dict**
 
+**Written to disk as the metadata of a parquet file**
+
 The following are required fields.  There may be additional fields to this.
 
 **Note: the use of {...} in the meta data is a placeholder for software names, such as scone and parsnip.**
@@ -39,6 +41,8 @@ The following are required fields.  There may be additional fields to this.
 ## Data
 
 **Stored in memory as a pandas datafame, or maybe a numpy record array (TBD)***
+
+**Written to disk as a parquet file.**
 
 The following columns are _required_, and must come in this order.  There may be additional columns following these coloumns.
 
