@@ -6,13 +6,13 @@ What is the output of the photometry codes/how will it be saved on disk?
 
 (This is just for backend information.)
 
-* id
-* provenance_id
-* diaobject_id
-* diaobject_position_id
-* band
-* filepath
-* created_at
+* id — UUID, id of the lightcurve
+* provenance_id — UUID, the provenance of the lightcurve
+* diaobject_id — UUID, the id of the object this is a lightcurve for
+* diaobject_position_id — UUID, the id of the improved position used for this lightcurve
+* band — string, the band
+* filepath — string, the filepath relative to the configuredbase lightcurve path
+* created_at — timestamp, when the database record was created
 
 
 ## Metadata
