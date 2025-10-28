@@ -14,8 +14,8 @@ To associate a transient with a host galaxy. Host galaxy parameters are needed f
 ## External Data
 
 * Owner: Chris Hernandez
-* Inputs:
-* Outputs:
+* Inputs: RA, DEC, HEALPix?
+* Outputs: Galaxy photometry, galaxy redshift
 * Data Products:
 * Repo:
 * PyPI name:
@@ -26,7 +26,7 @@ To associate a transient with a host galaxy. Host galaxy parameters are needed f
 
 Owner: Bhavin Joshi & Hallie Fausey
 Inputs: transient spectral timeseries
-Outputs:
+Outputs: redshift, uncertainty
 Data Products:
 Repo:
 PyPI name:
@@ -87,7 +87,7 @@ Paper(s):
 
 Owner: Patrick Armstrong
 Inputs: transient spectral time series
-Outputs:
+Outputs: Posteriors for: magnitude, phase, Av color, 3 additional machine learning parameters
 Data Products:
 Repo:
 PyPI name:
