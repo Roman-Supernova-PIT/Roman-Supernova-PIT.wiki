@@ -47,3 +47,27 @@ Once you have that provenance, call its save_to_db method, setting the tag argum
 It's an error to pass both --create-ltcv-provenance and --ltcv-provenance-id on the command line.
 
 Re: find_images for finding images, you may want to have additional arguments for figuring out what are templates and what are science images.  If you want to pass a list of images to use (like you do now), you can use the get_image method of your image collection to get images, just like you do right now.
+
+
+## More Rob wisdom, some of this repeats the above:
+
+For sanity, it would be good if campari and phrosty had the same command-line arguments for the same things.  These are my recommendations:
+--image-provenance-tag
+--image-process
+--diaobject-id
+--diaobject-provenance-tag
+--diaobject-process
+(maybe other ways to identify diaobject)
+--diaobject-position-provenance-tag (if this is None, it means use the position in the DiaObject)
+--diaobject-position-process
+--ltcv-provenance-id
+--ltcv-provenance-tag
+--ltcv-process
+--create-ltcv-provenance bool, default False
+
+
+Also:
+--image-collection (default snpitdb)
+--image-subset (default None)
+--diaobject-collection (default snpitdb)
+--diaobject-subset (default None)
