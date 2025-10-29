@@ -10,8 +10,6 @@ You set diaobject_position_id if you get an improved position with DiaObject.get
 Things we can do now:
 * Make sure we can pass all the provenance tags and processes so we can get images and DIAObjects from the database.
 * phrosty only: Save updated positions (iterative phot)
-
-Things we will do in the future but have to wait for Rob/snappl:
 * Save lightcurve
 
 ## Rob's wisdom on implementing all the provenance stuff:
