@@ -13,3 +13,36 @@ Things we can do now:
 
 Things we will do in the future but have to wait for Rob/snappl:
 * Save lightcurve
+
+Rob's notes on implementing all the provenance stuff:
+I would recommend having all of the following arguments (it's a lot):
+--image-provenance-tag
+--image-process
+--diaobject-id
+--diaobject-provenance-tag
+--diaobject-process
+(maybe other ways to identify diaobject)
+--ltcv-provenance-id
+--ltcv-provenance-tag
+--ltcv-process
+--create-ltcv-provenance bool, default False
+
+First: get your object.  Pass all of the --diaobject arguments to DiaObject.get_object.  You don't have to do any verification yourself, that function should do it.  (If it doesn't we should fix that.)  You get back a DiaObject
+
+Next, pass all of the --image thingies to ImageCollection.get_collection() .  Again, you don't have to verify yourself, that function should do it if you're doing it right.
+
+Use the find_images method of the image collection to get your images.
+You can pull the image provenance out of one of the returned images (just look at the provenance_id attribute) for making your upstreams for your own provenance.
+
+So, you don't have a whole lot of work to do for getting stuff in the first place, except where refactoring is needed.  You don't need to do any checks that the right things are there.
+
+The harder part is on output.
+
+First, if --create-ltcv-provenance is false, then ensure that either --ltcv-provenance-id is given, or both of --ltcv-provenance-tag and --ltcv-process is given.  Based on what you got, call either Provenance.get_by_id(), or Provenance.get_provs_for_tag() , to get the Provenance object for your lightcurve.  If you don't get one, that's an error.  If you do, look at the id property to get the id of that provenance.
+
+If --create-ltcv-provenance is true, then that's scary, because you're going to write provenances to the database.  You have to build a Provenance object (with Provenance.get()), and you have to pass it all the right stuff.  Set your process based on what was passed in --ltcv_process (with something like 'phrosty' as a default).  In particular, the upstreams need to include Provenance objects for both the images and the object.  (You can use Provenance.get_by_id to get those, and you can get the ids by looking at the provenance_id attribute of the DiaObject, and of an image, respectively.)  Also make sure to do params right.
+Once you have that provenance, call its save_to_db method, setting the tag argument with what was passed on the command line.  Read the docstring on that and think about what you want to do with exists.  Be VERY careful, and probably just don't use, replace_tag.
+
+It's an error to pass both --create-ltcv-provenance and --ltcv-provenance-id on the command line.
+
+Re: find_images for finding images, you may want to have additional arguments for figuring out what are templates and what are science images.  If you want to pass a list of images to use (like you do now), you can use the get_image method of your image collection to get images, just like you do right now.
