@@ -42,31 +42,49 @@ Inputs: Galaxy Photometry, spec-z (or potentially photo-z) w/ uncertainties, pos
 Outputs: Mass, fit redshift?, possible additions: star formation, age, restframe U-R
 
 Data Products:
+
 Repo:
+
 PyPI name:
+
 Documentation:
+
 Paper(s):
 
 ## Photometric Typing
 
 Owner: Rick & Ben
+
 Inputs: Transient Light curves
+
 Outputs: 
+
 Data Products:
+
 Repo:
+
 PyPI name:
+
 Documentation:
+
 Paper(s):
 
 ## Spectroscopic Typing/Template Fitting
 
 Owner: Mitchel Dixon & David Jones
+
 Inputs: Transient spectral timeseries
+
 Outputs:
+
 Data Products:
+
 Repo:
+
 PyPI name:
+
 Documentation:
+
 Paper(s):
 
 ## SALT2 Training & Fits
@@ -78,18 +96,29 @@ Inputs: SN light-curves, spectra
 Outputs: Trained SN model
 
 Data Products:
+
 Repo:
+
 PyPI name:
+
 Documentation:
+
 Paper(s):
 
 ## Spectral Time Series Standardization
 
 Owner: Patrick Armstrong
+
 Inputs: transient spectral time series
+
 Outputs: Posteriors for: magnitude, phase, Av color, 3 additional machine learning parameters
+
 Data Products:
+
 Repo:
+
 PyPI name:
+
 Documentation:
+
 Paper(s):
