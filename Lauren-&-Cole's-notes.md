@@ -14,18 +14,18 @@ Things we can do now:
 Things we will do in the future but have to wait for Rob/snappl:
 * Save lightcurve
 
-Rob's notes on implementing all the provenance stuff:
+## Rob's wisdom on implementing all the provenance stuff:
 I would recommend having all of the following arguments (it's a lot):
---image-provenance-tag
---image-process
---diaobject-id
---diaobject-provenance-tag
---diaobject-process
-(maybe other ways to identify diaobject)
---ltcv-provenance-id
---ltcv-provenance-tag
---ltcv-process
---create-ltcv-provenance bool, default False
+* --image-provenance-tag
+* --image-process
+* --diaobject-id
+* --diaobject-provenance-tag
+* --diaobject-process
+* (maybe other ways to identify diaobject)
+* --ltcv-provenance-id
+* --ltcv-provenance-tag
+* --ltcv-process
+* --create-ltcv-provenance bool, default False
 
 First: get your object.  Pass all of the --diaobject arguments to DiaObject.get_object.  You don't have to do any verification yourself, that function should do it.  (If it doesn't we should fix that.)  You get back a DiaObject
 
