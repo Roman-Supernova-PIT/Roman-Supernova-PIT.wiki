@@ -52,22 +52,22 @@ Re: find_images for finding images, you may want to have additional arguments fo
 ## More Rob wisdom, some of this repeats the above:
 
 For sanity, it would be good if campari and phrosty had the same command-line arguments for the same things.  These are my recommendations:
---image-provenance-tag
---image-process
---diaobject-id
---diaobject-provenance-tag
---diaobject-process
-(maybe other ways to identify diaobject)
---diaobject-position-provenance-tag (if this is None, it means use the position in the DiaObject)
---diaobject-position-process
---ltcv-provenance-id
---ltcv-provenance-tag
---ltcv-process
---create-ltcv-provenance bool, default False
+*--image-provenance-tag
+*--image-process
+*--diaobject-id
+*--diaobject-provenance-tag
+*--diaobject-process
+*(maybe other ways to identify diaobject)
+*--diaobject-position-provenance-tag (if this is None, it means use the position in the DiaObject)
+*--diaobject-position-process
+*--ltcv-provenance-id
+*--ltcv-provenance-tag
+*--ltcv-process
+*--create-ltcv-provenance bool, default False
 
 
 Also:
---image-collection (default snpitdb)
---image-subset (default None)
---diaobject-collection (default snpitdb)
---diaobject-subset (default None)
+*--image-collection (default snpitdb)
+*--image-subset (default None)
+*--diaobject-collection (default snpitdb)
+*--diaobject-subset (default None)
