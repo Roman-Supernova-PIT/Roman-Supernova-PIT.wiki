@@ -34,6 +34,7 @@ Keywords for the database
 - provenance_id : UUID
 - diaobject_id : UUID
 - diaobject_position_id : UUID
+- image_ids : list of UUID
 - band (likely always P120 or prism) : string
 - nfiles : int (number of files combined in individual spectrum)
 - filepath : string
