@@ -21,6 +21,7 @@ The PIT database will do its best to fill in all these parameters. If something 
 * redshift_source # spec, photo-z, sn, host
 * class
 * prob_Ia_{classifier}
+* summary stats of things like mjd, peak flux, ...
 
 ## Data
 
