@@ -73,9 +73,9 @@ Also:
 * --diaobject-subset (default None)
 
 ## Provenance tags and processes
-     tag      |             process             |            provenance_id             
---------------|------------------------------------------------------------------------
- ou2024       | load_ou2024_diaobject           | fdde8181-dc30-1ac7-2dd1-0f75b0279537
- ou2024_truth | ou2024_diaobject_truth_position | 057fd685-11f6-605f-492b-98912f2d8e8b
- ou2024       | load_ou2024_image               | 305dbfc3-bbb4-8dde-f008-e616e3625e51
- ou2024       | load_ou2024_segmap              | 91be1351-d5e1-31b1-d131-7e1638b3a2fe
+|     tag      |             process             |            provenance_id             |
+|--------------|------------------------------------------------------------------------|
+| ou2024       | load_ou2024_diaobject           | fdde8181-dc30-1ac7-2dd1-0f75b0279537 |
+| ou2024_truth | ou2024_diaobject_truth_position | 057fd685-11f6-605f-492b-98912f2d8e8b |
+| ou2024       | load_ou2024_image               | 305dbfc3-bbb4-8dde-f008-e616e3625e51 |
+| ou2024       | load_ou2024_segmap              | 91be1351-d5e1-31b1-d131-7e1638b3a2fe |
