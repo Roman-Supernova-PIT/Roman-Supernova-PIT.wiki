@@ -145,7 +145,7 @@ Group m4385 and titled Roman Supernova Cosmology
 
 ### Requesting Access
 
-Contact Rob Knop.
+Follow instructions at https://docs.nersc.gov/accounts/ and use group ID m4385.
 
 ## NAS
 
