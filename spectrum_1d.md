@@ -13,14 +13,14 @@ A dict:
     'individual': list of dict
   }
 ```
-where 'func' is, I think, the uncertainty on flam.
+where 'flam' is in _what units?_ and 'func' is the uncertainty on flam.
 
 Each dictionary in the individual list holds:
 ```
-  { 'meta': { 'filename': str, 'x0': int },
+  { 'meta': { 'imageid': UUID, 'x0': int },
     'data': numpy recarray with fields ('lamb', '<f8'), ('flam', '<f8'), ('func', '<f8'), ('count', '<u2')
 ```
-where 'func' is, I think, then uncertainty on flam
+where 'func' is the uncertainty on flam.  (What is `x0`?)
 
 # Output File Type
 
@@ -34,12 +34,14 @@ Keywords for the database
 - provenance_id : UUID
 - diaobject_id : UUID
 - diaobject_position_id : UUID
-- image_ids : list of UUID
 - band (likely always P120 or prism) : string
-- nfiles : int (number of files combined in individual spectrum)
 - filepath : string
-- date (or epoch) : days (mjd)
+- epoch : MJD*1000 in millidays (`int( floor( <average MJD of constituent images> * 1000 + 0.5 ) )`)
 - created_at : timestamp
+
+There is also an association table that joins the 1d spectrum table to its constituent l2 images.
+
+The `epoch` field is not very convenient for users, but users won't have to worry about that.  Actual APIs will take epochs in days. 
 
 ## Metadata
 This is the top-level metadata dict
