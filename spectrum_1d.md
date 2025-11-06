@@ -17,7 +17,7 @@ where 'flam' is in _what units?_ and 'func' is the uncertainty on flam.
 
 Each dictionary in the individual list holds:
 ```
-  { 'meta': { 'imageid': UUID, 'x0': int },
+  { 'meta': { 'imageid': UUID, 'x0': float, 'y0': float },
     'data': numpy recarray with fields ('lamb', '<f8'), ('flam', '<f8'), ('func', '<f8'), ('count', '<u2')
 ```
 where 'func' is the uncertainty on flam.  (What is `x0`?)
