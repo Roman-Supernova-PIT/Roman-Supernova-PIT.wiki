@@ -3,24 +3,44 @@ This is the final output of the Spectroscopy Pipeline.  There will be one spectr
 
 # Storage in memory
 
-A dict:
+A dict, described below.  Note that the keywords in the various `meta` fields are the required keywords.  It's allowed to have additional ones.  Note that _none_ of the required keywords in the top-level `meta` dictionary need to be set when creating a `snappl.spectrum1d.Spectrum1d` object, as long as enough things are passed to the consructor; they will be automatically filled with information from the things passed to the constructor, and from elsewhere in the data_dict.
 
 ```
   { 'meta': dict,
-    'combined': { 'meta': { 'nfiles': int },
-                  'data': numpy recarray with fields: ('lamb', '<f8'), ('flam', '<f8'), ('func', '<f8'), ('count', '<u2')
-                }
+    'combined': { 'meta': { 
+                     'provenance_id': UUID,                 # Provenance of this spectrum
+                     'diaobject_id': UUID,                  # Object this is a spectrum for
+                     'diaobject_position_id': UUID or None, # Updated object position
+                     'nfiles': int,                         # Number of files combined
+                     'band': str,                           # Band of the individual images
+                     'filepath': str or Path                # Path of file relative to spectrum1d base directory
+                  },
+                  'data': {
+                     'lamb': (1d numpy array of floats),
+                     'flam': (1d numpy array of floats),
+                     'func': (1d numpy array of floats),
+                     'count': (1d numpy array of ints)
+                  }
+    }
     'individual': list of dict
   }
 ```
-where 'flam' is in _what units?_ and 'func' is the uncertainty on flam.
+where `lamb` is in Å, `flam` is in erg/s/cm²/Å, `func` is the uncertainty on flam, and `count` is the number of individual images that contributed to this data point.
 
 Each dictionary in the individual list holds:
 ```
-  { 'meta': { 'image_id': UUID, 'x0': float, 'y0': float },
-    'data': numpy recarray with fields ('lamb', '<f8'), ('flam', '<f8'), ('func', '<f8'), ('count', '<u2')
+  { 'meta': { 
+       'image_id': UUID,    # Id of this individual image
+       'x0': float,         # Where the object was (0th order?) on this image
+       'y0': float          # "
+     },
+    'data': {
+       'lamb': (1d numpy array of floats),
+       'flam': (1d numpy array of floats),
+       'func': (1d numpy array of floats)
+     }
+  }
 ```
-where 'func' is the uncertainty on flam.  (What is `x0`?)
 
 # Output File Type
 
