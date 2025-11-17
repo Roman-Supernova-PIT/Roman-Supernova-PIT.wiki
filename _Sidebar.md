@@ -18,6 +18,7 @@
     * calibration
     * [[Characterization - SN Lightcurve]]
     * [[Characterization - SN Typing]]
+    * [[Characterization - Host Galaxy Properties]]
 * General
     * [[Key Papers]] for Roman
 * Notes
