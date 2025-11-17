@@ -17,6 +17,7 @@
     * [[catalog]] (aka all the characterization, none of the underline data)
     * calibration
     * [[Characterization - SN Lightcurve]]
+    * [[Characterization - SN Typing]]
 * General
     * [[Key Papers]] for Roman
 * Notes
