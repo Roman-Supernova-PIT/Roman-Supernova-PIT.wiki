@@ -62,31 +62,31 @@ Optional/needs discussion:
 
 * redshift - redshift of host galaxy
 
-* d_DLR - Directional Light Radius - of the radius of the host galaxy to the ...
+* d_DLR - Directional Light Radius - ratio of the radius of the host galaxy to the distance from the SN to the center of the host galaxy.
 
-* logMass, Log(solar masses), float
+* logMass - logarithm of the stellar mass of the host galaxy (in solar masses)
 
-* tage, Gyr, float
+* tage - age of the galaxy (Gyrs)
 
-* tau, Gyr, float
+* tau - e-folding time of the galaxy (determines how quickly it drops off)
 
-* SFR, log((solar masses)/Gyr), float
+* SFR - this is a calculated parameter using tage and tau. Currently using the parametric model (SFR propto exp[-tage/tau])
 
-* Av, mag, float
+* Av - extinction in the host galaxy (aka dust2 param in fsps). This assumes the Calzetti et al. (2000) attenuation curve
 
-* Log(zsol), dex
+* Log(zsol) - logarithm of galaxy metallicity (in solar metalicity)
 
-* R062, mag, float
+* R062 - R band magnitude
 
-* Z087, mag, float
+* Z087 - Z band magnitude
 
-* Y106, mag, float
+* Y106 - Y band magnitude
 
-* J129, mag, float
+* J129 - J band magnitude
 
-* H158, mag, float
+* H158 - H band magnitude
 
-* F184, mag, float
+* F184 - F band magnitude
 
-* K213, mag, float
+* K213, K band magnitude
 
