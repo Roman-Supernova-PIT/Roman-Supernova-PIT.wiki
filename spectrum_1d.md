@@ -6,14 +6,15 @@ This is the final output of the Spectroscopy Pipeline.  There will be one spectr
 A dict, described below.  Note that the keywords in the various `meta` fields are the required keywords.  It's allowed to have additional ones.  Note that _none_ of the required keywords in the top-level `meta` dictionary need to be set when creating a `snappl.spectrum1d.Spectrum1d` object, as long as enough things are passed to the consructor; they will be automatically filled with information from the things passed to the constructor, and from elsewhere in the data_dict.
 
 ```
-  { 'meta': dict,
-    'combined': { 'meta': { 
+  { 'meta': { 
                      'provenance_id': UUID,                 # Provenance of this spectrum
                      'diaobject_id': UUID,                  # Object this is a spectrum for
                      'diaobject_position_id': UUID or None, # Updated object position
-                     'nfiles': int,                         # Number of files combined
                      'band': str,                           # Band of the individual images
                      'filepath': str or Path                # Path of file relative to spectrum1d base directory
+                  }
+    'combined': { 'meta': { 
+                     'nfiles': int,                         # Number of files combined
                   },
                   'data': {
                      'lamb': (1d numpy array of floats),
