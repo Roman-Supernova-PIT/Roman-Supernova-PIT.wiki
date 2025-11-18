@@ -9,7 +9,7 @@ This guide will walk you through some of the basics of using containers on the S
 
 The recommended containers are Singularity. This can be loaded directly from `spack`:
 ```bash
-spack load singularityce@4.1.0
+spack load singularityce
 ```
 
 *Aside:* To get `spack` run `source /shared/spack/share/spack/setup-env.sh`. 
