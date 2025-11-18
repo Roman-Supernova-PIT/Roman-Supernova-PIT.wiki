@@ -55,6 +55,8 @@ There is also an example of this in https://roman-supernova-pit.github.io/phrost
 
 You can check that things are working with the command `nvidia-smi`. 
 
+This tensor flow example works on smce https://docs.sylabs.io/guides/3.5/user-guide/gpu.html#example-tensorflow-gpu.
+
 ## Troubleshooting
 
 - If you encounter any issues, please contact your system administrator or support team
