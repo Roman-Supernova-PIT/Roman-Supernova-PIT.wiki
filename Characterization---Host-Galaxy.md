@@ -32,11 +32,49 @@ Stored in database (or on disc?) as parquet file
 
 * tau, Gyr, float
 
+* SFR, log((solar masses)/Gyr), float
+
 * Av, mag, float
 
 * Log(zsol), dex
 
 Optional/needs discussion:
+
+* R062, mag, float
+
+* Z087, mag, float
+
+* Y106, mag, float
+
+* J129, mag, float
+
+* H158, mag, float
+
+* F184, mag, float
+
+* K213, mag, float
+
+##Documentation - stuff that I would normally put in comments
+
+* RA - right ascension of host galaxy center (degrees)
+
+* Dec - declination of host galaxy center (degrees)
+
+* redshift - redshift of host galaxy
+
+* d_DLR - Directional Light Radius - of the radius of the host galaxy to the ...
+
+* logMass, Log(solar masses), float
+
+* tage, Gyr, float
+
+* tau, Gyr, float
+
+* SFR, log((solar masses)/Gyr), float
+
+* Av, mag, float
+
+* Log(zsol), dex
 
 * R062, mag, float
 
