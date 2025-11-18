@@ -18,6 +18,14 @@ Stored in database (or on disc?) as parquet file
 
 (key, unit, type)
 
+* RA, degrees, float
+
+* Dec, degrees, float
+
+* redshift, None, float
+
+* d_DLR, unitless?, float
+
 * logMass, Log(solar masses), float
 
 * tage, Gyr, float
@@ -28,6 +36,19 @@ Stored in database (or on disc?) as parquet file
 
 * Log(zsol), dex
 
-### Optional - 
+Optional/needs discussion:
 
-* redshift, None, float
+* R062, mag, float
+
+* Z087, mag, float
+
+* Y106, mag, float
+
+* J129, mag, float
+
+* H158, mag, float
+
+* F184, mag, float
+
+* K213, mag, float
+
