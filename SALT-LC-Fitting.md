@@ -16,9 +16,9 @@ Stored in database (or on disc?) as parquet file
 
 (key, unit, type)
 
-* color, ?, float
+* c, ?, float
 
-* stretch, ?, float
+* x1, ?, float
 
 * peak_mag, AB mag, float
 
