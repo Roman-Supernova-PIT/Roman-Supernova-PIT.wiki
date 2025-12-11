@@ -1,7 +1,7 @@
 WORK IN PROGRESS, MODIFIED FROM SPECTRUM_1D
 
 # Background
-This is the final output of the SN typing portion of the Characterization Pipeline. There will be one entry for each SNe for each spectroscopic and photometric typing.
+This is the final output of the SN typing portion of the Characterization Pipeline. There will be an entry for each SNe for each spectroscopic and photometric typing, potentially multiple if we use different classifiers.
 
 # Storage in memory
 
@@ -10,9 +10,15 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
 ```
   { 'meta': { 
                      'provenance_id': UUID,                 # Provenance of this spectrum
-                     'diaobject_id': UUID,                  # Object this is a spectrum for
-                     'other_properties': vals or None,      # UPDATE with properties from lc fits
-                     'filepath': str or Path                # If we want to save a path of file with potentially more information
+                     'diaobject_id': UUID,                  # Object this is the characterization for
+                     'characterization': str,               # Spectroscopic or photometric
+                  },
+    'data': { 
+                     'classifier': str,                     # Classifier used
+                     'z': float,                            # Redshift
+                     'zERR': float,                         # Redshift uncertainty 
+                     'classification': str,                 # Transient type
+                     'confidence': float                    # Confidence of classification
                   }
   }
 ```
