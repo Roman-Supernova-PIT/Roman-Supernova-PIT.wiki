@@ -15,26 +15,13 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
                      'filepath': str or Path                # If we want to save a path of file with potentially more information
                   },
     'data': {
-                     'zHEL': float,                         # Heliocentric redshift
-                     'zHELERR': float,                      # Heliocentric redshift uncertainty
-                     'zCMB': float,                         # CMB redshift
-                     'zCMBERR': float,                      # CMB redshift uncertainty
-                     'zHD': float,                          # Hubble diagram redshift that includes a VPEC correction
-                     'zHDERR': float,                       # Hubble diagram redshift uncertainty that includes VPEC uncertainty
-                     'VPEC': float,                         # Peculiar velocity
-                     'VPECERR': float,                      # Peculiar velocity uncertainty 
                      'PKMJDINI': float,                     # Peak MJD intial guess
                      'SNRMAX': float,                       # the nearest-peak Signal-to-Noise ratio
                      'PKMJD': float,                        # Bestfit Peak MJD
                      'PKMJDERR': float,                     # Bestfit Peak MJD uncertainty
-                     'x1': float,                           # Bestfit stretch parameter
-                     'x1ERR': float,                        # Bestfit stretch parameter uncertainty
-                     'c': float,                            # Bestfit color parameter
-                     'cERR': float,                         # Bestfit color parameter uncertainty
-                     'mB': float,                           # Best fit apparent magnitude in Bessel B parameter
-                     'mBERR': float,                        # Best fit apparent magnitude uncertainty
-                     'x0': float,                           # Bestfit amplitude 
-                     'x0ERR': float,                        # Bestfit amplitude uncertainty
+                     'FITPARAM_NAMES': (1d array of strs),  # Array of fit parameter names
+                     'FITPARAM': (1d array of floats),      # Array of fit parameter values
+                     'FITPARAMERR': (1d array of floats),   # Array of fit parameter uncertainties
                      'NDOF': float,                         # Number of degrees of freedom in fit
                      'FITCHI2': float,                      # Chi^2 value 
                      'FITPROB': float                       # Fit probability
