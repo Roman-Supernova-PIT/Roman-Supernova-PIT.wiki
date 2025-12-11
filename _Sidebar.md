@@ -18,9 +18,9 @@
     * [[rich_spectral_time_series]]
     * [[catalog]] (aka all the characterization, none of the underline data)
     * calibration
-    * [[Characterization - SN Lightcurve]]
-    * [[Characterization - SN Typing]]
-    * [[Characterization - Host Galaxy Properties]]
+    * [[Characterization: SN Lightcurve Fitting]]
+    * [[Characterization: SN Typing]]
+    * [[Characterization: Host Galaxy Properties]]
 * General
     * [[Key Papers]] for Roman
 * Notes
