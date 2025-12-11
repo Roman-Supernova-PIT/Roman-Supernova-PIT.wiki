@@ -11,10 +11,34 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
   { 'meta': { 
                      'provenance_id': UUID,                 # Provenance of this spectrum
                      'diaobject_id': UUID,                  # Object this is a spectrum for
-                     'other_properties': vals or None,      # UPDATE with properties from lc fits
-                     'band': str,                           # Band of the individual images
+                     'fitter': str                          # Fitter that was used
                      'filepath': str or Path                # If we want to save a path of file with potentially more information
-                  }
+                  },
+    'data': {
+                     'zHEL': float,                         # Heliocentric redshift
+                     'zHELERR': float,                      # Heliocentric redshift uncertainty
+                     'zCMB': float,                         # CMB redshift
+                     'zCMBERR': float,                      # CMB redshift uncertainty
+                     'zHD': float,                          # Hubble diagram redshift that includes a VPEC correction
+                     'zHDERR': float,                       # Hubble diagram redshift uncertainty that includes VPEC uncertainty
+                     'VPEC': float,                         # Peculiar velocity
+                     'VPECERR': float,                      # Peculiar velocity uncertainty 
+                     'PKMJDINI': float,                     # Peak MJD intial guess
+                     'SNRMAX': float,                       # the nearest-peak Signal-to-Noise ratio
+                     'PKMJD': float,                        # Bestfit Peak MJD
+                     'PKMJDERR': float,                     # Bestfit Peak MJD uncertainty
+                     'x1': float,                           # Bestfit stretch parameter
+                     'x1ERR': float,                        # Bestfit stretch parameter uncertainty
+                     'c': float,                            # Bestfit color parameter
+                     'cERR': float,                         # Bestfit color parameter uncertainty
+                     'mB': float,                           # Best fit apparent magnitude in Bessel B parameter
+                     'mBERR': float,                        # Best fit apparent magnitude uncertainty
+                     'x0': float,                           # Bestfit amplitude 
+                     'x0ERR': float,                        # Bestfit amplitude uncertainty
+                     'NDOF': float,                         # Number of degrees of freedom in fit
+                     'FITCHI2': float,                      # Chi^2 value 
+                     'FITPROB': float                       # Fit probability
+}
   }
 ```
 
