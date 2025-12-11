@@ -1,7 +1,7 @@
 WORK IN PROGRESS, MODIFIED FROM SPECTRUM_1D
 
 # Background
-This is the final output of the Light Curve fitting portion of the Characterization Pipeline.  There will be one entry with fitting properties for each SNe for each epoch.
+This is the final output of the Light Curve fitting portion of the Characterization Pipeline.  There will be one entry with fitting properties for each SN.
 
 # Storage in memory
 
