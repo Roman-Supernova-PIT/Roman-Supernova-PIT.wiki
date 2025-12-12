@@ -21,6 +21,7 @@
     * [[Characterization:  SN Lightcurve Fitting]]
     * [[Characterization: SN Typing]]
     * [[Characterization: Host Galaxy Properties]]
+    * [[Characterization: Host Association]]
 * General
     * [[Key Papers]] for Roman
 * Notes
