@@ -9,10 +9,19 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
 
 ```
   { 'meta': { 
-                  'provenance_id': UUID,                    # Provenance of this spectrum
-                  'diaobject_id': (1d array of UUIDs),      # Object this is a spectrum for
-                  'other_properties': vals or None,         # UPDATE with host properties
+                  'provenance_id': UUID,                    # Provenance of this association
+                  'diaobject_id': (1d array of UUIDs),      # Object this is an association for
                   'filepath': str or Path                   # If we want to save a path of file with potentially more information
+               }
+    'data': {
+                  'hostgal_1': UUID,                        # Most likely host galaxy this matches to
+                  'ddlr_1': float,                          # dDLR separation from the most likely host
+                  'sep_1': float,                           # on sky separation from the most likely host
+                  'dlr_1': float,                           # directional light radius separation from the most likely host
+                  'hostgal_2': UUID,                        # Second most likely host galaxy this matches to
+                  'ddlr_2': float,                          # dDLR separation from the second most likely host
+                  'sep_2': float,                           # on sky separation from the second most likely host
+                  'dlr_2': float,                           # directional light radius separation from the second most likely host
                }
   }
 ```
@@ -30,7 +39,6 @@ Keywords for the database
 - provenance_id : UUID
 - diaobject_id : UUID
 - filepath : string
-- other_properties : UPDATE
 - created_at : timestamp
 
 ## Metadata
@@ -41,6 +49,13 @@ This is the top-level metadata dict
 
 ## Data
 
-- UPDATE
+- hostgal_1, --, UUID
+- ddlr_1, --, float
+- sep_1, arcsec, float
+- dlr_1, arcsec, float
+- hostgal_2, --, UUID
+- ddlr_2, --, float
+- sep_2, arcsec, float
+- dlr_2, arcsec, float
 
 
