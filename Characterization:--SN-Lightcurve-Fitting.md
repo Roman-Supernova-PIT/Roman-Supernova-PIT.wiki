@@ -9,8 +9,8 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
 
 ```
   { 'meta': { 
-                     'provenance_id': UUID,                 # Provenance of this spectrum
-                     'diaobject_id': UUID,                  # Object this is a spectrum for
+                     'provenance_id': UUID,                 # Provenance of this fit
+                     'diaobject_id': UUID,                  # Object this is a fit for
                      'fitter': str                          # Fitter that was used
                      'filepath': str or Path                # If we want to save a path of file with potentially more information
                   },
@@ -41,9 +41,7 @@ Keywords for the database
 - id : UUID
 - provenance_id : UUID
 - diaobject_id : UUID
-- band (likely always P120 or prism) : string
-- filepath : string
-- other_properties : UPDATE
+- fitter : string
 - created_at : timestamp
 
 ## Metadata
@@ -54,6 +52,13 @@ This is the top-level metadata dict
 
 ## Data
 
-- UPDATE
-
-
+- PKMJDINI, days, float
+- SNRMAX, --, float
+- PKMJD, days, float
+- PKMJDERR, days, float
+- FITPARAM_NAMES, --, (1d array of strs)
+- FITPARAM, --, (1d array of floats)
+- FITPARAMERR, --, (1d array of floats)
+- NDOF, --, float
+- FITCHI2, --, float
+- FITPROB, --, float
