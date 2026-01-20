@@ -57,6 +57,10 @@ This is the top-level metadata dict
 *Maybe/need more discussion*
 - redshift : depends on what we want to do here - are we always fixing the redshift to a know value we wont need this, but if we are sometimes fitting for redshift we should include it here, with additional columns for error, some prior information, and maybe a keyword to indicate whether redshift was fixed or fit for
 - LSST_data : str/bool #Indicate whether LSST (or other external data) was used for fitting host properties or if it was only the Roman filters
-- 
+- SFR100Myr : float # average star formation rate over past 100 Myrs (in M_dot per yr), plus error
+- logAGNtau : float # log AGN optical depth (relating to the extinction of an AGN/how obscured it is)
+- fAGN : float # fractional AGN contribution to the galaxy luminosity
+- MWA : float # stands for mass weighted age
+
 
 
