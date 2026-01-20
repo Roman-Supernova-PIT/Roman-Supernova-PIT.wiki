@@ -50,7 +50,9 @@ This is the top-level metadata dict
 - tage : float # age of galaxy in Gyrs
 - tage_err_high : float # upper 1-sigma error on tage
 - tage_err_low : float # lower 1-sigma error on tage
-- A_v : float # dust attenuation in mags
+- A_v : float # dust attenuation in mags (for V band)
+- A_v : float # upper 1-sigma error on A_v
+- A_v : float # lower 1-sigma error on A_v
 
 *Maybe/need more discussion*
 - redshift : depends on what we want to do here - are we always fixing the redshift to a know value we wont need this, but if we are sometimes fitting for redshift we should include it here, with additional columns for error, some prior information, and maybe a keyword to indicate whether redshift was fixed or fit for
