@@ -60,7 +60,7 @@ This is the top-level metadata dict
 - SFR100Myr : float # average star formation rate over past 100 Myrs (in M_dot per yr), plus error
 - logAGNtau : float # log AGN optical depth (relating to the extinction of an AGN/how obscured it is)
 - fAGN : float # fractional AGN contribution to the galaxy luminosity
-- MWA : float # stands for mass weighted age - averages the age of all of the stars, but weighted by their mass. This gives an estimate for how long ago the bulk of star formation occurred/how old most stars in the galaxy are
+- MWA : float # stands for mass weighted age - averages the age of all of the stars, but weighted by their mass. This gives an estimate for how long ago the bulk of star formation occurred/when most of the mass formed into stars
 
 
 
