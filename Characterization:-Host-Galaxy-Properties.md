@@ -41,14 +41,14 @@ This is the top-level metadata dict
 - LSST_data (boolean) # Whether LSST data was included in the fit
 - redshift_prior (str) # Indicates whether the redshift was fixed, and if not, what kind of redshift prior was used
 - SFR_model (str) # Which star formation history was used
+- gal_age_model (str) # Which galaxy age metric is used (tage for regular age, MWA for mass weighted age)
 
 
 ## Data
 *For sure*
 - logM : float # log stellar mass in solar masses (log[M/M_dot])
 - logZ : float # log metallicity in solar metallicity (log[Z/Z_dot])
-- tage : float # age of galaxy in Gyrs
-- MWA : float # stands for mass weighted age - averages the age of all of the stars, but weighted by their mass. This gives an estimate for how long ago the bulk of star formation occurred/when most of the mass formed into stars
+- age : float # galaxy age in Gyrs. May be prospector tage (just the age) or mass weighted age (MWA; averages the age of all of the stars, but weighted by their mass. This gives an estimate for how long ago the bulk of star formation occurred/when most of the mass formed into stars). Model used is indicated by the gal_age_model metadata parameter.
 - A_v : float # dust attenuation in mags (for V band)
 - redshift : float # will either be the fixed redshift value, or the most likely redshift value from the fit (as indicated by the 'redshift_prior' term in metadata)
 - SFR : float # Some star formation rate (in M_dot per yr), the model used is indicated by SFR_model keyword in metadata
