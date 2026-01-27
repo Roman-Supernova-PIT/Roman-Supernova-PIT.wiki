@@ -11,9 +11,23 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
   { 'meta': { 
                      'provenance_id': UUID,                 # Provenance of this spectrum
                      'diaobject_id': UUID,                  # Object this is a spectrum for
+                     'LSST_data': boolean                   # Whether LSST data was included in the fit
+                     'redshift_prior': str                  # Indicates whether the redshift was fixed, and if not, what kind of redshift prior was used
+                     'SFR_model': str                       # Which star formation history was used
+                     'gal_age_model': str                   # Which galaxy age metric is used (tage for regular age, MWA for mass weighted age)
                      'other_properties': vals or None,      # UPDATE with host properties
                      'filepath': str or Path                # If we want to save a path of file with potentially more information
-                  }
+                  },
+    'data': {
+                     'logM': float                          # log stellar mass in solar masses (log[M/M_dot])
+                     'logZ': float                          # log metallicity in solar metallicity (log[Z/Z_dot])
+                     'age': float                           # galaxy age in Gyrs. May be prospector tage (just the age) or mass weighted age (MWA; averages the age of all of the stars, but weighted by their mass. This gives an estimate for how long ago the bulk of star formation occurred/when most of the mass formed into stars). Model used is indicated by the gal_age_model metadata parameter.
+                     'A_v': float                           # dust attenuation in mags (for V band)
+                     'redshift': float                      # will either be the fixed redshift value, or the most likely redshift value from the fit (as indicated by the 'redshift_prior' term in metadata)
+                     'SFR': float                           # Some star formation rate (in M_dot per yr), the model used is indicated by SFR_model keyword in metadata
+                     'logAGNtau': float                     # log AGN optical depth (relating to the extinction of an AGN/how obscured it is)
+                     'fAGN': float                          # fractional AGN contribution to the galaxy luminosity
+                 }
   }
 ```
 
