@@ -1,1 +1,9 @@
-1. First of all, do this in the Nexus because the environment is already set up. Go to the Nexus and login with your MyST account: [roman.science.stsci.edu](roman.science.stsci.edu)
+1. First of all, do this in the Nexus because the environment is already set up. Go to the Nexus and login with your MyST account: [roman.science.stsci.edu](roman.science.stsci.edu) A personal server on the default settings is fine.
+
+2. Go to references > roman_notebooks > notebooks > time_domain_simulations > time_domain_simulations.ipynb. Make a copy of this. Select the Roman Research Nexus kernel. This shows you how to make a single SN with the SALT3-NIR model using sncosmo with a single galaxy. Note that Roman I-sim wants input units to be maggies, which are defined as: 10^(-0.4 * AB mag). So, you get the mags from sncosmo out, and then convert with this horrendous equation. 
+
+Currently, for every timestamp in your series of observations, you need a separate catalog. That includes all your stationary things like galaxies--these need to be repeated. When you create your input catalog, which has (RA, dec, point source type (extended or point and if it's extended then you also have galaxy params), a flux column in maggies for each WFI filter you want to simulate which is the truth flux for the source). It ignores extra columns, so feel free to add whatever you need. This will simulate level 1 images. Then, use the exposure level pipeline from romancal to simulate level 2. This gives best fidelity. There is also a tutorial about how to do this. 
+
+If you want faster level 2 images, you can run Roman I-Sim to generate level 2 images and then do source injection into the level 2 rate image. The romanisim tutorial shows you how to do this. 
+
+3. Make a copy of the
