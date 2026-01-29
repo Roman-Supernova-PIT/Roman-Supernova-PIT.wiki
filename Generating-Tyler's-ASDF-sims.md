@@ -15,7 +15,7 @@ Note that the tutorial used in Method 2 assumes you've gone through the tutorial
 NOTE: The file name format is `{bunch of numbers I don't understand}_{exposure number}_wfi{sca}_{band}_{cal_level}.asdf`. `cal_level` is either `uncal`, which corresponds to level 1 data, or `cal`, which corresponds to level 2 data.
 
 ## Method 2 (slower, higher fidelity)
-### TL;DR Simulate level 1 images and then use the exposure pipeline to simulate level 2 images.
+### TL;DR Simulate level 1 images and then use the exposure pipeline (romancal) to simulate level 2 images.
 This shows you how to make a single SN with the SALT3-NIR model using sncosmo with a single galaxy. 
 
 1. Go to references > roman_notebooks > notebooks > time_domain_simulations > time_domain_simulations.ipynb. Make a copy of this in some other folder. If you edit the one in the references folder, your changes will disappear when you next log in---it syncs with GitHub every time you load up the Nexus. 
