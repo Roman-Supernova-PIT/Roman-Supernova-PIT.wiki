@@ -18,8 +18,6 @@ NOTE: The file name format is `{bunch of numbers I don't understand}_{exposure n
 ### TL;DR Simulate level 1 images and then use the exposure pipeline to simulate level 2 images.
 This shows you how to make a single SN with the SALT3-NIR model using sncosmo with a single galaxy. 
 
-Note that Roman I-sim wants input units to be maggies, which are defined as: 10^(-0.4 * AB mag). So, you get the mags from sncosmo out, and then convert with this horrendous equation. 
-
 1. Go to references > roman_notebooks > notebooks > time_domain_simulations > time_domain_simulations.ipynb. Make a copy of this in some other folder. If you edit the one in the references folder, your changes will disappear when you next log in---it syncs with GitHub every time you load up the Nexus. 
 
 2. Select the Roman Research Nexus kernel. This shows you how to make a single SN with the SALT3-NIR model using sncosmo with a single galaxy. 
