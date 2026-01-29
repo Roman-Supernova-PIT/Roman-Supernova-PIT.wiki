@@ -14,8 +14,7 @@ Note that Roman I-sim wants input units to be maggies, which are defined as: 10^
 Currently, for every timestamp in your series of observations, you need a separate catalog. That includes all your stationary things like galaxies--these need to be repeated. When you create your input catalog, which has (RA, dec, point source type (extended or point and if it's extended then you also have galaxy params), a flux column in maggies for each WFI filter you want to simulate which is the truth flux for the source). It ignores extra columns, so feel free to add whatever you need. 
 
 ## Method 2 (faster, lower fidelity)
-
-If you want faster level 2 images, you can run Roman I-Sim to generate level 2 images and then do source injection into the level 2 rate image. The romanisim tutorial shows you how to do this. 
+### If you want faster level 2 images, you can run Roman I-Sim to generate level 2 images and then do source injection into the level 2 rate image. 
 
 3. Go to /references/roman_notebooks/notebooks/romanisim/romanisim.ipynb Make a copy of this in some other folder. If you edit the one in the references folder, your changes will disappear when you next log in---it syncs with GitHub every time you load up the Nexus. \
 
