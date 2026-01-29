@@ -1,5 +1,5 @@
 ## Go to the Nexus. Use Jupyter notebooks. Sorry.
-First of all, do this in the Nexus because the environment is already set up. Go to the Nexus and login with your MyST account: [roman.science.stsci.edu](roman.science.stsci.edu) A personal server on the default settings is fine.
+First of all, do this in the Nexus because the environment is already set up. Go to the Nexus and login with your MyST account: [roman.science.stsci.edu](roman.science.stsci.edu) A personal server on the default settings is fine. If you're doing something like mosaicing a bunch of detectors together you'll probably need the medium server. 
 
 ## Method 1 (slower, higher fidelity)
 ### TL;DR Simulate level 1 images and then use the exposure pipeline to simulate level 2 images.
