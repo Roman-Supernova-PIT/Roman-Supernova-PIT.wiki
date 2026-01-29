@@ -12,6 +12,8 @@ Note that the tutorial used in Method 2 assumes you've gone through the tutorial
 
 3. Follow tutorial.
 
+NOTE: The file name format is `{bunch of numbers I don't understand}_{exposure number}_wfi{sca}_{band}_{cal_level}.asdf`. `cal_level` is either `uncal`, which corresponds to level 1 data, or `cal`, which corresponds to level 2 data.
+
 ## Method 2 (slower, higher fidelity)
 ### TL;DR Simulate level 1 images and then use the exposure pipeline to simulate level 2 images.
 This shows you how to make a single SN with the SALT3-NIR model using sncosmo with a single galaxy. 
