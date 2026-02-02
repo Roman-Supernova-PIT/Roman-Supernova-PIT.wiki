@@ -1,5 +1,5 @@
 ## Go to the Nexus. Use Jupyter notebooks. Sorry.
-First of all, do this in the Nexus because the environment is already set up. Go to the Nexus and login with your MyST account: [http://roman.science.stsci.edu](roman.science.stsci.edu) A personal server on the default settings is fine. If you're doing something like mosaicing a bunch of detectors together you'll probably need the medium server. 
+First of all, do this in the Nexus because the environment is already set up. Go to the Nexus and login with your MyST account: [http://roman.science.stsci.edu](http://roman.science.stsci.edu) A personal server on the default settings is fine. If you're doing something like mosaicing a bunch of detectors together you'll probably need the medium server. 
 
 Note that the tutorial used in Method 2 assumes you've gone through the tutorial in Method 1. Also, Roman I-sim wants input units to be maggies, which are defined as: $10^{-0.4 * \mathrm{AB mag}}$. So, you get the mags from sncosmo out, and then convert with this horrendous equation. 
 
