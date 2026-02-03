@@ -1,5 +1,3 @@
-WORK IN PROGRESS, MODIFIED FROM SPECTRUM_1D
-
 # Background
 This is the final output of the Light Curve fitting portion of the Characterization Pipeline.  There will be one entry with fit properties for each SN.
 
