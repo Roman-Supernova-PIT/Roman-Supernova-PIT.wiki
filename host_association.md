@@ -1,5 +1,3 @@
-WORK IN PROGRESS, MODIFIED FROM SPECTRUM_1D
-
 # Background
 This is the final output of the host association portion of the Characterization Pipeline. There will be one entry with likely host matches for each SNe.
 
@@ -54,11 +52,11 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
 
 ## Database Table
 Keywords for the database
-- id : UUID
-- provenance_id : UUID
-- diaobject_id : UUID
-- soc_cat : string
-- created_at : timestamp
+- id: UUID
+- provenance_id: UUID
+- diaobject_id: UUID
+- soc_cat: string
+- created_at: timestamp
 
 ## Metadata
 This is the top-level metadata dict
