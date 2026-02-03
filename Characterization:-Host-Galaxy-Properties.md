@@ -17,8 +17,8 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
                      'gal_age_model': str                   # Which galaxy age metric is used (tage - regular age, MWA - mass weighted age)
                      'AGN_info': bool                       # Whether 'logAGNtau' and 'fAGN' are included in the fit
                      'filters' : array                      # Array of strings indicating the filters used for the fit
-                     'mags' : array                          # Array of floats, the associated magnitudes of each filter listed in 'filters'
-                     'mag_errs' : array                      # Array of floats, the associated errors of each filter listed in 'filters'
+                     'mags' : array                         # Array of floats, the associated magnitudes of each filter listed in 'filters'
+                     'mag_errs' : array                     # Array of floats, the associated errors of each filter listed in 'filters'
                      'filepath': str or Path                # If we want to save a path of file with potentially more information
                   },
     'data': {
