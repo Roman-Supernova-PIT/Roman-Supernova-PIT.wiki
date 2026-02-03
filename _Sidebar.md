@@ -20,7 +20,7 @@
     * calibration
     * [[lc_fitting]]
     * [[sn_typing]]
-    * [[Characterization: Host Galaxy Properties]]
+    * [[hostgal_properties]]
     * [[Characterization: Host Association]]
 * General
     * [[Key Papers]] for Roman
