@@ -19,7 +19,7 @@
     * [[catalog]] (aka all the characterization, none of the underline data)
     * calibration
     * [[lc_fitting]]
-    * [[Characterization: SN Typing]]
+    * [[sn_typing]]
     * [[Characterization: Host Galaxy Properties]]
     * [[Characterization: Host Association]]
 * General
