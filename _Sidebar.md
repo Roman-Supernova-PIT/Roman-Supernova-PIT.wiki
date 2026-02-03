@@ -21,7 +21,7 @@
     * [[lc_fitting]]
     * [[sn_typing]]
     * [[hostgal_properties]]
-    * [[Characterization: Host Association]]
+    * [[host_association]]
 * General
     * [[Key Papers]] for Roman
 * Notes
