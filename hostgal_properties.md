@@ -1,7 +1,5 @@
-WORK IN PROGRESS, MODIFIED FROM SPECTRUM_1D
-
 # Background
-This is the final output of the host properties portion of the Characterization Pipeline.  There will be one entry with host matching information as well as host properties for each SNe.
+This is the final output of the host properties portion of the Characterization Pipeline.  There will be one entry per potential host galaxy.
 
 # Storage in memory
 
@@ -35,17 +33,17 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
                      'Av_err_high': float                   # upper 1-sigma error on A_v
                      'Av_err_low': float                    # lower 1-sigma error on A_v
                      'redshift': float                      # either a fixed redshift value, or fit redshift associated with 'redshift_prior'
-                     'redshift_err_high': float or None     # upper 1-sigma error on redshift, None indicates redshift was fixed
-                     'redshift_err_low': float or None      # lower 1-sigma error on redshift, None indicates redshift was fixed 
+                     'redshift_err_high': float             # upper 1-sigma error on redshift
+                     'redshift_err_low': float              # lower 1-sigma error on redshift 
                      'SFR': float                           # Star formation rate associated with 'SFR_model' model (in M_dot per yr)
                      'SFR_err_high': float                  # upper 1-sigma error on SFR
                      'SFR_err_low': float                   # lower 1-sigma error on SFR
-                     'logAGNtau': float or None             # log AGN optical depth (None means it was not included in the fit)
-                     'logAGNtau_err_high': float or None    # upper 1-sigma error on logAGNtau
-                     'logAGNtau_err_low': float or None     # lower 1-sigma error on logAGNtau
-                     'fAGN': float or None                  # fractional AGN contribution to the galaxy luminosity
-                     'fAGN_err_high': float or None         # upper 1-sigma error on fAGN
-                     'fAGN_err_low': float or None          # lower 1-sigma error on fAGN
+                     'logAGNtau': float.                    # log AGN optical depth 
+                     'logAGNtau_err_high': float            # upper 1-sigma error on logAGNtau
+                     'logAGNtau_err_low': float             # lower 1-sigma error on logAGNtau
+                     'fAGN': float                          # fractional AGN contribution to the galaxy luminosity
+                     'fAGN_err_high': float                 # upper 1-sigma error on fAGN
+                     'fAGN_err_low': float                  # lower 1-sigma error on fAGN
                  }
   }
 ```
@@ -60,12 +58,10 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
 
 ## Database Table
 Keywords for the database
-- id : UUID
-- provenance_id : UUID
-- diaobject_id : UUID
-- filepath : string
-- other_properties : UPDATE
-- created_at : timestamp
+- id: UUID
+- provenance_id: UUID
+- diaobject_id: UUID
+- created_at: timestamp
 
 ## Metadata
 This is the top-level metadata dict
@@ -83,34 +79,27 @@ This is the top-level metadata dict
 
 ## Data
 
-- logM : float # log stellar mass in solar masses (log[M/M_dot])
-- logM_err_high : float # upper 1-sigma error on log mass
-- logM_err_low : float # lower 1-sigma error on log mass
-
-- logZ : float # log metallicity in solar metallicity (log[Z/Z_dot])
-- logZ_err_high : float # upper 1-sigma error on log metallicity
-- logZ_err_low : float # lower 1-sigma error on log metallicity
-
-- age : float # galaxy age in Gyrs. May be prospector tage (just the age) or mass weighted age (MWA; averages the age of all of the stars, but weighted by their mass. This gives an estimate for how long ago the bulk of star formation occurred/when most of the mass formed into stars). Model used is indicated by the gal_age_model metadata parameter.
-- age_err_high : float # upper 1-sigma error on age
-- age_err_low : float # lower 1-sigma error on age
-
-- Av : float # dust attenuation in mags (for V band)
-- Av_err_high : float # upper 1-sigma error on A_v
-- Av_err_low : float # lower 1-sigma error on A_v
-
-- redshift : float # will either be the fixed redshift value, or the most likely redshift value from the fit (as indicated by the 'redshift_prior' term in metadata)
-- redshift_err_high : float or None # upper 1-sigma error on redshift, None indicates redshift was fixed
-- redshift_err_low : float or None # lower 1-sigma error on redshift, None indicates redshift was fixed
-
-- SFR : float # Some star formation rate (in M_dot per yr), the model used is indicated by SFR_model keyword in metadata
-- SFR_err_high : float or None # upper 1-sigma error on SFR
-- SFR_err_low : float or None # lower 1-sigma error on SFR
-
-- logAGNtau : float or None # log AGN optical depth (relating to the extinction of an AGN/how obscured it is - None means it was not included in the fit)
-- logAGNtau_err_high : float or None # upper 1-sigma error on logAGNtau
-- logAGNtau_err_low : float or None # lower 1-sigma error on logAGNtau
-
-- fAGN : float or None # fractional AGN contribution to the galaxy luminosity (None means it was not included in the fit)
-- fAGN_err_high : float or None # upper 1-sigma error on fAGN
-- fAGN_err_low : float or None # lower 1-sigma error on fAGN
+- logM, solar masses, float
+- logM_err_high, solar masses, float
+- logM_err_low, solar masses, float
+- logZ, solar metallicity, float
+- logZ_err_high, solar metallicity, float
+- logZ_err_low, solar metallicity, float
+- age, Gyrs, float
+- age_err_high, Gyrs, float
+- age_err_low, Gyrs, float
+- Av, mag, float
+- Av_err_high, mag, float
+- Av_err_low, mag, float
+- redshift, --, float
+- redshift_err_high, --, float # None indicates redshift was fixed
+- redshift_err_low, --, float # None indicates redshift was fixed
+- SFR, M_dot per yr, float
+- SFR_err_high, M_dot per yr, float
+- SFR_err_low, M_dot per yr, float
+- logAGNtau, --, float # None means it was not included in the fit
+- logAGNtau_err_high, --, float # None means it was not included in the fit
+- logAGNtau_err_low, --, float # None means it was not included in the fit
+- fAGN, --, float # None means it was not included in the fit
+- fAGN_err_high, --, float # None means it was not included in the fit
+- fAGN_err_low, --, float # None means it was not included in the fit
