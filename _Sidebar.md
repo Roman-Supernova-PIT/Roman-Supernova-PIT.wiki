@@ -18,7 +18,7 @@
     * [[rich_spectral_time_series]]
     * [[catalog]] (aka all the characterization, none of the underline data)
     * calibration
-    * [[Characterization:  SN Lightcurve Fitting]]
+    * [[lc_fitting]]
     * [[Characterization: SN Typing]]
     * [[Characterization: Host Galaxy Properties]]
     * [[Characterization: Host Association]]
