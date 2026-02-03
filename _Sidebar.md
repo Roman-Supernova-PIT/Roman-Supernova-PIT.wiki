@@ -22,6 +22,7 @@
     * [[sn_typing]]
     * [[hostgal_properties]]
     * [[host_association]]
+    * [[hostgal_extdata]]
 * General
     * [[Key Papers]] for Roman
 * Notes
