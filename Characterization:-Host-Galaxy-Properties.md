@@ -16,6 +16,9 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
                      'SFR_model': str                       # Which star formation history is used
                      'gal_age_model': str                   # Which galaxy age metric is used (tage - regular age, MWA - mass weighted age)
                      'AGN_info': bool                       # Whether 'logAGNtau' and 'fAGN' are included in the fit
+                     'filters' : array                      # Array of strings indicating the filters used for the fit
+                     'mags' : array                          # Array of floats, the associated magnitudes of each filter listed in 'filters'
+                     'mag_errs' : array                      # Array of floats, the associated errors of each filter listed in 'filters'
                      'filepath': str or Path                # If we want to save a path of file with potentially more information
                   },
     'data': {
@@ -50,8 +53,8 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
 
 # Output File Type
 
-- h5 files to save the chains/all fit info for each host galaxy
-- txt/asdf files for individual values
+- h5 files to save the chains/all fit info for each host galaxy - only if necessary
+- txt/asdf files for individual values? - I'm fine with these values just being saved in the database
 
 # Schema
 
@@ -74,10 +77,12 @@ This is the top-level metadata dict
 - SFR_model (str) # Which star formation history was used
 - gal_age_model (str) # Which galaxy age metric is used (tage for regular age, MWA for mass weighted age)
 - AGN_info (bool) # Whether AGN optical depth ('logAGNtau') and fractional AGN contribution ('fAGN') are included as parameters in the fit
-
+- filters (array) # Array of strings indicating the filters (telescope + filter name) used for estimating host galaxy properties
+- mags (array) # Array of floats, the magnitudes associated with each of the corresponding filters listed in 'filters'
+- mag_errs (array) # Array of floats, the error (in magnitudes) on each corresponding filter magnitudes listed in 'filters' and 'mags'
 
 ## Data
-*For sure*
+
 - logM : float # log stellar mass in solar masses (log[M/M_dot])
 - logM_err_high : float # upper 1-sigma error on log mass
 - logM_err_low : float # lower 1-sigma error on log mass
