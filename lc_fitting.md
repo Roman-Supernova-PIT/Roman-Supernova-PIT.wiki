@@ -1,7 +1,7 @@
 WORK IN PROGRESS, MODIFIED FROM SPECTRUM_1D
 
 # Background
-This is the final output of the Light Curve fitting portion of the Characterization Pipeline.  There will be one entry with fitting properties for each SN.
+This is the final output of the Light Curve fitting portion of the Characterization Pipeline.  There will be one entry with fit properties for each SN.
 
 # Storage in memory
 
@@ -12,10 +12,9 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
                      'provenance_id': UUID,                 # Provenance of this fit
                      'diaobject_id': UUID,                  # Object this is a fit for
                      'fitter': str                          # Fitter that was used
-                     'filepath': str or Path                # If we want to save a path of file with potentially more information
                   },
     'data': {
-                     'PKMJDINI': float,                     # Peak MJD intial guess
+                     'PKMJDINI': float,                     # Peak MJD initial guess
                      'SNRMAX': float,                       # the nearest-peak Signal-to-Noise ratio
                      'PKMJD': float,                        # Bestfit Peak MJD
                      'PKMJDERR': float,                     # Bestfit Peak MJD uncertainty
@@ -29,11 +28,6 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
   }
 ```
 
-
-# Output File Type
-
-Text (UPDATE)
-
 # Schema
 
 ## Database Table
@@ -41,7 +35,7 @@ Keywords for the database
 - id : UUID
 - provenance_id : UUID
 - diaobject_id : UUID
-- fitter : string
+- fitter: string
 - created_at : timestamp
 
 ## Metadata
