@@ -12,10 +12,10 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
                   },
     'data': {
                      'hostgal_photometry': float,           # Host galaxy properties found
+                     'z_CMB': float,                       # Spectroscopic redshift
+                     'z_CMB_err': (1d array of strs),      # Error on spectroscopic redshift
                      'z_phot': float,                       # Photometric redshift
                      'z_phot_err': float,                   # Error on photometric redshift
-                     'z_spec': float,                       # Spectroscopic redshift
-                     'z_spec_err': (1d array of strs),      # Error on spectroscopic redshift
 }
   }
 ```
@@ -37,8 +37,9 @@ This is the top-level metadata dict
 
 ## Data
 
+
 - hostgal_photometry, units, type
+- z_CMB, -- ,`float32`
+- z_CMB_err, -- ,`float32`
 - z_phot, -- , float
 - z_phot_err, -- , float
-- z_spec, -- , float
-- z_spec_err, -- , float
