@@ -39,58 +39,58 @@ This is the top-level metadata dict
 ## Data
 - 2D spectra
 - The code currently outputs a 2D array per parameter. Here is a list of all possible parameters. Not all the parameters will be used in production, but the decision on which parameters we will have has not yet been made.
-tau
-Tcut
-sfr
-epsilon
-age
-mu
-tauV
-zmet 
-logzsol 
-pmetals 
-gas_logu 
-gas_logz 
-imf1 
-imf2 
-imf3 
-imf_upper_limit 
-imf_lower_limit 
-sf_start 
-sf_trunc 
-tage 
-fburst 
-tburst 
-sf_slope 
-tau 
-const 
-dust_tesc 
-dust1 
-dust2 
-dust3 
-frac_nodust 
-frac_obrun 
-dust_index 
-dust1_index 
-mwr 
-duste_gamma 
-duste_umin 
-duste_qpah 
-fagn 
-agn_tau 
-agb_dust 
-dell 
-delt 
-redgb 
-agb 
-fcstar 
-sbss 
-fbhb 
-pagb 
-frac_xrb
-vdmc
-mdave
-igm_factor
-masscut
-uvb
-logt_wmb_hot
+* tau
+* Tcut
+* sfr
+* epsilon
+* age
+* mu
+* tauV
+* zmet 
+* logzsol 
+* pmetals 
+* gas_logu 
+* gas_logz 
+* imf1 
+* imf2 
+* imf3 
+* imf_upper_limit 
+* imf_lower_limit 
+* sf_start 
+* sf_trunc 
+* tage 
+* fburst 
+* tburst 
+* sf_slope 
+* tau 
+* const 
+* dust_tesc 
+* dust1 
+* dust2 
+* dust3 
+* frac_nodust 
+* frac_obrun 
+* dust_index 
+* dust1_index 
+* mwr 
+* duste_gamma 
+* duste_umin 
+* duste_qpah 
+* fagn 
+* agn_tau 
+* agb_dust 
+* dell 
+* delt 
+* redgb 
+* agb 
+* fcstar 
+* sbss 
+* fbhb 
+* pagb 
+* frac_xrb
+* vdmc
+* mdave
+* igm_factor
+* masscut
+* uvb
+* logt_wmb_hot
