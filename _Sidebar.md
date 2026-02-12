@@ -21,6 +21,7 @@
     * [[lc_fitting]]
     * [[sn_typing]]
     * [[hostgal_properties]]
+    * [[hostgal_modeling]]
     * [[hostgal_association]]
     * [[hostgal_extdata]]
 * General
