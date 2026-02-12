@@ -12,16 +12,16 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
                      'fitter': str                          # Fitter that was used
                   },
     'data': {
-                     'PKMJDINI': float,                     # Peak MJD initial guess
-                     'SNRMAX': float,                       # the nearest-peak Signal-to-Noise ratio
-                     'PKMJD': float,                        # Bestfit Peak MJD
-                     'PKMJDERR': float,                     # Bestfit Peak MJD uncertainty
-                     'FITPARAM_NAMES': (1d array of strs),  # Array of fit parameter names
-                     'FITPARAM': (1d array of floats),      # Array of fit parameter values
-                     'FITPARAMERR': (1d array of floats),   # Array of fit parameter uncertainties
-                     'NDOF': float,                         # Number of degrees of freedom in fit
-                     'FITCHI2': float,                      # Chi^2 value 
-                     'FITPROB': float                       # Fit probability
+                     'pkmjdini': float,                     # Peak MJD initial guess
+                     'snrmax': float,                       # the nearest-peak Signal-to-Noise ratio
+                     'pkmjd': float,                        # Bestfit Peak MJD
+                     'pkmjderr': float,                     # Bestfit Peak MJD uncertainty
+                     'fitparam_names': (1d array of strs),  # Array of fit parameter names
+                     'fitparam': (1d array of floats),      # Array of fit parameter values
+                     'fitparamerr': (1d array of floats),   # Array of fit parameter uncertainties
+                     'ndof': float,                         # Number of degrees of freedom in fit
+                     'fitchi2': float,                      # Chi^2 value 
+                     'fitprob': float                       # Fit probability
 }
   }
 ```
