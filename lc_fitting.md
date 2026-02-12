@@ -3,7 +3,7 @@ This is the final output of the Light Curve fitting portion of the Characterizat
 
 # Storage in memory
 
-A dict, described below.  Note that the keywords in the various `meta` fields are the required keywords.  It's allowed to have additional ones.  
+A dict, described below.  Note that the keywords in the various `meta` fields are the required keywords.  It's allowed to have additional ones. Ideally, we want to allow for multiple different fitters, which makes it hard to have columns that should always be present, but we would also like to have the possibility to search on: x1, c, initial mjd, mjd max, snr max per band...
 
 ```
   { 'meta': { 
