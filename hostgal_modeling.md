@@ -9,6 +9,11 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
   { 'meta': { 
                      'provenance_id': UUID,                 # Provenance of this spectrum
                      'diaobject_id': UUID,                  # Object this is a spectrum for
+                     'redshift': float,                     # Redshift of the object
+                     'age': float,                          # log of the age in years
+                     'metallicity': float,                  # Metallicity at the supernova location in log(Z/Z_solar)
+                     'sfr': float,                          # SFR at the supernova location in solar masses/yr
+                     'dust': float,                         # Dust mass at the supernova location in solar masses
                      
                   },
     'data': {
