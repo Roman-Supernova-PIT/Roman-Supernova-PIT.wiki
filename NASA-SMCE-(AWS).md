@@ -16,4 +16,13 @@ Get an interactive job/node via `salloc -p <partition name> --time=00:20:00`.
 
 ### Containers
 
-[[SMCE Containers]]
+Basics:
+```bash
+singularity run roman-snpit-env_cpu-dev.sif /bin/bash 
+```
+or
+```bash
+singularity run --nv roman-snpit-env_cuda-dev.sif /bin/bash
+```
+
+Full details at [[SMCE Containers]]
