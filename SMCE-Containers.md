@@ -5,6 +5,7 @@ This guide will walk you through some of the basics of using containers on the S
 - Access to the SMCE AWS Roman Cluster
 - Basic knowledge of terminal commands
 
+
 ## Singularity
 
 The recommended containers are Singularity. This can be loaded directly from `spack`:
@@ -26,7 +27,7 @@ singularity-eos  singularity-legacy
 
 Images will can be pulled via `singularity pull`, for example:
 ```bash
-singularity pull -U docker://rknop/roman-snpit-env:cpu-dev
+singularity pull docker://rknop/roman-snpit-env:cpu-dev
 ```
 
 This saves a .sif file in the local directory. So running `ls *.sif` is like `docker list`.
@@ -46,7 +47,7 @@ Singularity is a leaky container, it is not fully isolated like Docker. Therefor
 
 A test container can be downloaded by running:
 ```bash
-singularity pull -U docker://rknop/roman-snpit-env:cuda-dev 
+singularity pull docker://rknop/roman-snpit-env:cuda-dev 
 ```
 
 *To do:* Still working on developing the best way to run a container with GPU access.
