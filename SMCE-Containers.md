@@ -51,6 +51,10 @@ singularity pull -U docker://rknop/roman-snpit-env:cuda-dev
 
 *To do:* Still working on developing the best way to run a container with GPU access.
 
+```bash
+singularity run --nv roman-snpit-env-cuda-dev.sif /bin/bash
+```
+
 There is also an example of this in https://roman-supernova-pit.github.io/phrosty/usage.html "Run the container" section.
 
 You can check that things are working with the command `nvidia-smi`. 
@@ -73,4 +77,4 @@ spack load podman@4.5.1
 
 ---
 * author: Benjamin Rose
-* date: Aug 5, 2025
+* date: Feb 27, 2026
