@@ -26,3 +26,6 @@ singularity run --nv roman-snpit-env_cuda-dev.sif /bin/bash
 ```
 
 Full details at [[SMCE Containers]]
+
+### Visualization Tools
+https://github.com/RomanSpaceTelescope/RST_SMDC_users/blob/main/documentation/image-visualization-tools-setup.md
