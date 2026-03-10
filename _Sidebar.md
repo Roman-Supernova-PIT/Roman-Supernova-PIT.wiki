@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Computing Resources]]
     * [[Computing Needs In Production]]
-    * [[NASA SMCE (AWS)]]
+    * [[NASA SMDC (AWS)]]
         * [[SMCE Containers]]
 * [[Roles]]
 * [[Pipeline Details]]
