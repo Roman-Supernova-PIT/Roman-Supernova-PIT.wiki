@@ -8,11 +8,6 @@ Contact Eric Switzer at NASA and/or Ben Rose
 
 `ssh hpc.roman.sciencecloud.nasa.gov`
 
-takes you to a us-east2 head node that has access to GPU instances. `/mnt/roman-science` is an s3 mount in us-east1 (we think)
-
-If you log into the us-east-1 head node, there is a cpu cluster available via slurm, and the same /mnt/roman-science/ directory
-
-
 ## Best Practices
 
 ### Slurm and available nodes
@@ -41,3 +36,9 @@ Full details at [[SMCE Containers]]
 
 ### Visualization Tools
 https://github.com/RomanSpaceTelescope/RST_SMDC_users/blob/main/documentation/image-visualization-tools-setup.md
+
+## File System
+
+For most things, store data in `/data/snpit` or another `/data` folder.
+
+Also, `/mnt/roman-science` is an s3 mount in us-east1 (we think). If you log into the old/deactivated us-east-1 head node, there is a cpu cluster available via slurm, and the same /mnt/roman-science/ directory
