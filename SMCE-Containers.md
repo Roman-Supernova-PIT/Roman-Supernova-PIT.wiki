@@ -25,23 +25,23 @@ singularity-eos  singularity-legacy
 
 ### Working with basic (cpu) Docker images
 
-Images will can be pulled via `singularity pull`, for example:
-```bash
-singularity pull docker://rknop/roman-snpit-env:cpu-dev
-```
+We already have container files on the SMDC. For now they are in /data/snpit but might move to a subfolder later.
 
-This saves a .sif file in the local directory. So running `ls *.sif` is like `docker list`.
-
-Containers can be run from local images (a cached/`pull`ed image): 
+Containers can be run via: 
 ```bash
-singularity run roman-snpit-env_cpu-dev.sif /bin/bash 
+singularity run /data/snpit/roman-snpit-env-cpu-0.1.36.sif /bin/bash 
 ```
-Images can also be download at run time:
+for CPU tasks and 
 ```bash
-singularity run docker://rknop/roman-snpit-env:cpu-dev /bin/bash 
+singularity run --nv /data/snpit/roman-snpit-env-cuda-dev-0.1.36.sif /bin/bash
 ```
+for GPU tasks.
 
-### Singularity and GPUs
+### Pulling new containers 
+
+Do this with caution, and use the script `/data/snpit/snpit-batch-cpu.sh` or `*-gpu.sh`. 
+
+### Singularity and GPUs (older notes)
 
 Singularity is a leaky container, it is not fully isolated like Docker. Therefore, the options and linked libraries are very different to run on a GPU with Singularity than with with Docker.
 
@@ -49,11 +49,10 @@ A test container can be downloaded by running:
 ```bash
 singularity pull docker://rknop/roman-snpit-env:cuda-dev 
 ```
-
-*To do:* Still working on developing the best way to run a container with GPU access.
+on Mar 10, 2026, this was taking 85 mins to download.
 
 ```bash
-singularity run --nv roman-snpit-env_cuda-dev.sif /bin/bash
+singularity run --nv /data/snpit/roman-snpit-env-cuda-dev-0.1.36.sif /bin/bash
 ```
 
 There is also an example of this in https://roman-supernova-pit.github.io/phrosty/usage.html "Run the container" section.
