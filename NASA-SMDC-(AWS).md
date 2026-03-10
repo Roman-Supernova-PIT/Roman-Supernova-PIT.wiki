@@ -21,16 +21,21 @@ This system uses slurm ([an introduction](https://datascience.101workbook.org/06
 
 Get an interactive job/node via `salloc -p <partition name> --time=00:20:00`.
 
+Current node types are available on [Outerspace](https://outerspace.stsci.edu/spaces/IWG/pages/381911199/RST+Science+Infrastructure+Overview#RSTScienceInfrastructureOverview-Nodetypes). SMDC is on East-2.
+
 ### Containers
 
 Basics:
+Containers can be run via: 
 ```bash
-singularity run roman-snpit-env_cpu-dev.sif /bin/bash 
+singularity run /data/snpit/roman-snpit-env-cpu-0.1.36.sif /bin/bash 
 ```
-or
+for CPU tasks and 
 ```bash
-singularity run --nv roman-snpit-env_cuda-dev.sif /bin/bash
+singularity run --nv /data/snpit/roman-snpit-env-cuda-dev-0.1.36.sif /bin/bash
 ```
+for GPU tasks.
+
 
 Full details at [[SMCE Containers]]
 
