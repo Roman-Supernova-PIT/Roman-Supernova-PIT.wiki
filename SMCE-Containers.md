@@ -5,22 +5,11 @@ This guide will walk you through some of the basics of using containers on the S
 - Access to the SMCE AWS Roman Cluster
 - Basic knowledge of terminal commands
 
-
-## Singularity
-
-The recommended containers are Singularity. This can be loaded directly from `spack`:
-```bash
-spack load singularityce
+I (Ben Rose) have this in my .bashrc file. I am unsure if any of this is needed at this point of if they are all old debugging.
 ```
-
-*Aside:* To get `spack` run `source /shared/spack/share/spack/setup-env.sh`. 
-
-To see all available Singularity options run:
-```bash
-~$ spack list singularity
-singularity      singularity-hpc     singularityce
-singularity-eos  singularity-legacy
-==> 5 packages
+source /shared/spack/share/spack/setup-env.sh
+export CONTAINERS_STORAGE_CONF=$HOME/.config/containers/storage.conf
+export CONTAINERS_CONF=$HOME/.config/containers/containers.conf
 ```
 
 ### Working with PIT images
@@ -64,6 +53,24 @@ This tensor flow example works on smce https://docs.sylabs.io/guides/3.5/user-gu
 ## Troubleshooting
 
 - If you encounter any issues, please contact your system administrator or support team
+
+### if you don't have singularity.
+
+The recommended containers are Singularity. This can be loaded directly from `spack`:
+```bash
+spack load singularityce
+```
+- this singularityce might be dead now.
+
+*Aside:* To get `spack` run `source /shared/spack/share/spack/setup-env.sh`. 
+
+To see all available Singularity options run:
+```bash
+~$ spack list singularity
+singularity      singularity-hpc     singularityce
+singularity-eos  singularity-legacy
+==> 5 packages
+```
 
 
 ## Appendix, Podman 
