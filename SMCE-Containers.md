@@ -5,12 +5,6 @@ This guide will walk you through some of the basics of using containers on the S
 - Access to the SMCE AWS Roman Cluster
 - Basic knowledge of terminal commands
 
-I (Ben Rose) have this in my .bashrc file. I am unsure if any of this is needed at this point of if they are all old debugging.
-```
-source /shared/spack/share/spack/setup-env.sh
-export CONTAINERS_STORAGE_CONF=$HOME/.config/containers/storage.conf
-export CONTAINERS_CONF=$HOME/.config/containers/containers.conf
-```
 
 ### Working with PIT images
 
