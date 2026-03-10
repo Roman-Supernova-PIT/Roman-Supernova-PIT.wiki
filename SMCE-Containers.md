@@ -23,7 +23,7 @@ singularity-eos  singularity-legacy
 ==> 5 packages
 ```
 
-### Working with basic (cpu) Docker images
+### Working with PIT images
 
 We already have container files on the SMDC. For now they are in /data/snpit but might move to a subfolder later.
 
