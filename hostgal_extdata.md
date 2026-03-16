@@ -11,11 +11,18 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
                      'diaobject_id': UUID,                  # Object this is info for
                   },
     'data': {
-                     'hostgal_photometry': float,           # Host galaxy properties found
-                     'z_CMB': float,                       # Spectroscopic redshift
-                     'z_CMB_err': (1d array of strs),      # Error on spectroscopic redshift
-                     'z_phot': float,                       # Photometric redshift
-                     'z_phot_err': float,                   # Error on photometric redshift
+                     'hostgal_1': float,                    # Most likely host galaxy
+                     'soc_key_1': int,                      # Primary key for the most likely host galaxy in the SOC catalog
+                     'coadd_object_id_1': int,              # Unique identifier for the coadded objects of the most likely host
+                     'photo_z_1': float,                    # Mean photometric redshift for the most likely host
+                     'photo_z_err_1': float,                # Sigma photometric redshift error for the most likely host
+                     'photo_z_mc_1': float,                 # Montecarlo realization of the photometric redshift PDF for the most likely host
+                     'hostgal_2': float,                    # Second most likely host galaxy
+                     'soc_key_2': int,                      # Primary key for the second most likely host galaxy in the SOC catalog
+                     'coadd_object_id_2': int,              # Unique identifier for the coadded objects of the second most likely host
+                     'photo_z_2': float,                    # Mean photometric redshift for the second most likely host
+                     'photo_z_err_2': float,                # Sigma photometric redshift error for the second most likely host
+                     'photo_z_mc_2': float,                 # Montecarlo realization of the photometric redshift PDF for the second most likely host
 }
   }
 ```
@@ -38,8 +45,13 @@ This is the top-level metadata dict
 ## Data
 
 
-- hostgal_photometry, units, type
-- z_CMB, -- ,`float32`
-- z_CMB_err, -- ,`float32`
-- z_phot, -- , float
-- z_phot_err, -- , float
+- hostgal_1, units, type
+- coadd_object_id_1, --, `int`
+- photo_z_1, --, `float`
+- photo_z_err_1, --, `float`
+- photo_z_mc_1, --, `float`
+- hostgal_2, units, type
+- coadd_object_id_2, --, `int`
+- photo_z_2, --, `float`
+- photo_z_err_2, --, `float`
+- photo_z_mc_2, --, `float`
