@@ -44,7 +44,7 @@ activate the new kernel:    `source kernel-activate snpit411`
 Available kernels:
   python3      /home/sosey/envs/conda/snpit411/share/jupyter/kernels/python3
   roman-cal    /home/sosey/.local/share/jupyter/kernels/roman-cal
-  snpit411     /home/sosey/.local/share/jupyter/kernels/snpit411```
+  snpit411     /home/sosey/.local/share/jupyter/kernels/snpit411
 ```
 
 from the file menu in jupyterlab, you should see “New Launcher” and now the kernel shows up:
