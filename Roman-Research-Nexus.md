@@ -1,0 +1,52 @@
+# When you log in with your MyST account, and bring up a team server
+There are 3 servers you can bring up
+* your own, with individual resource allocations
+* a supernova team server with different resource allocations
+* a collaborative team server to work together, but save files to /team/sn411
+
+## There is an environment file with software to install that makes it the current versions we are testing:
+/teams/sn411/environment.yml 
+
+This is what is currently staged for installation:
+```
+name: snpit411 
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.12
+  - pip
+  - pip:
+    - GalSim>=2.8.4
+    - astropy>=7.2.0
+    - gwcs>=1.0.3
+    - roman_datamodels>=0.30.0
+    - romanisim>=0.13.0
+    - s3fs
+    - stpsf
+```
+
+## You have to create a kernel, where the last thing is the string you’ll see when you select a kernel in the nexus
+`kernel-create snpit411 /teams/sn411/environment.yml  “SNPIT411”`
+
+## Once that is done, make sure you have deactivate the default env, roman-cal, and you should see (base) in your prompt:
+`source kernel-deactivate`
+
+## Now you should see your prompt put you in (base)
+activate the new kernel:    `source kernel-activate snpit411`
+
+## Now can see what kernels are availalable:
+`jupyter kernelspec list`
+
+### Example
+```(/home/sosey/envs/conda/snpit411) sosey@notebook:~/envs/conda$ jupyter kernelspec list
+
+
+Available kernels:
+  python3      /home/sosey/envs/conda/snpit411/share/jupyter/kernels/python3
+  roman-cal    /home/sosey/.local/share/jupyter/kernels/roman-cal
+  snpit411     /home/sosey/.local/share/jupyter/kernels/snpit411```
+```
+
+from the file menu in jupyterlab, you should see “New Launcher” and now the kernel shows up:
+
+<img width="475" height="404" alt="kernel view" src="https://github.com/user-attachments/assets/06614830-5df3-4e86-8c3d-912223a94474" />
