@@ -1,8 +1,12 @@
-# When you log in with your MyST account, and bring up a team server
-There are 3 servers you can bring up
+# There are 3 servers you can bring up
+
 * your own, with individual resource allocations
 * a supernova team server with different resource allocations
 * a collaborative team server to work together, but save files to /team/sn411
+
+# When you log in with your MyST account, and bring up a team server
+You can use an environment file that we have saved in the /teams/sn411 directory to create a new kernel for yourself
+Dont create it in the collaborative server as it will not persist.
 
 ## There is an environment file with software to install that makes it the current versions we are testing:
 /teams/sn411/environment.yml 
