@@ -37,6 +37,7 @@ dependencies:
 
 ## Now you should see your prompt put you in (base)
 activate the new kernel:    `source kernel-activate snpit411`
+If you need more software, you can pip install into the environment from this point.
 
 ## Now can see what kernels are availalable:
 `jupyter kernelspec list`
@@ -54,3 +55,6 @@ Available kernels:
 from the file menu in jupyterlab, you should see “New Launcher” and now the kernel shows up:
 
 <img width="475" height="404" alt="kernel view" src="https://github.com/user-attachments/assets/06614830-5df3-4e86-8c3d-912223a94474" />
+
+You can remove specs from the kernel list:
+`jupyter kernelspec remove snpit411`
