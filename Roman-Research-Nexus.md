@@ -2,7 +2,7 @@
 
 * your own, with individual resource allocations
 * a supernova team server with different resource allocations
-* a collaborative team server to work together, but save files to /team/sn411
+* a collaborative team server to work together, but save files you want to persist to /team/sn411
 
 # When you log in with your MyST account, and bring up a team server
 You can use an environment file that we have saved in the /teams/sn411 directory to create a new kernel for yourself
