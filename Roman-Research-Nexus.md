@@ -4,6 +4,16 @@
 * a supernova team server with different resource allocations
 * a collaborative team server to work together, but save files you want to persist to /team/sn411
 
+<img width="900" height="534" alt="Screenshot 2026-03-17 at 10 06 47 AM" src="https://github.com/user-attachments/assets/c9beaac0-48e5-456c-8a5b-bb357c27c2bd" />
+
+In the image above, you can see there is a blue dot where my Personal Server has been selected. When I press the start server button, that will be instantiated. 
+
+If you want to use the team server, make sure it is selected and the blue dot appears.
+
+If you want to use the collaborative team server to work with someone at the same time, make sure you click the link that says "sn411 Real Time Collaboration Server"
+
+
+
 # When you log in with your MyST account, and bring up a team server
 You can use an environment file that we have saved in the /teams/sn411 directory to create a new kernel for yourself
 Dont create it in the collaborative server as it will not persist.
@@ -30,7 +40,7 @@ dependencies:
 ```
 
 ## You have to create a kernel, where the last thing is the string you’ll see when you select a kernel in the nexus
-`kernel-create snpit411 /teams/sn411/environment.yml  “SNPIT411”`
+`kernel-create snpit411 /teams/sn411/environment.yml  "SNPIT411"`
 
 ## Once that is done, make sure you have deactivate the default env, roman-cal, and you should see (base) in your prompt:
 `source kernel-deactivate`
