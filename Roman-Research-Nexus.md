@@ -1,5 +1,10 @@
-# There are 3 servers you can bring up
+# The Roman Research Nexus
 
+Can be accessed via: http://roman.science.stsci.edu
+
+Once there, you need to log in with your MyST account information
+
+## There are 3 servers you can bring up
 * your own, with individual resource allocations
 * a supernova team server with different resource allocations
 * a collaborative team server to work together, but save files you want to persist to /team/sn411
@@ -14,7 +19,7 @@ If you want to use the collaborative team server to work with someone at the sam
 
 
 
-# When you log in with your MyST account, and bring up a team server
+## After you log in with your MyST account, and bring up a team server
 You can use an environment file that we have saved in the /teams/sn411 directory to create a new kernel for yourself
 Dont create it in the collaborative server as it will not persist.
 
@@ -42,11 +47,14 @@ dependencies:
 ## You have to create a kernel, where the last thing is the string you’ll see when you select a kernel in the nexus
 `kernel-create snpit411 /teams/sn411/environment.yml  "SNPIT411"`
 
-## Once that is done, make sure you have deactivate the default env, roman-cal, and you should see (base) in your prompt:
+## Once that is done, make sure you have deactivated the default env, roman-cal
+You should see (base) in your prompt, and then you can issue: 
+
 `source kernel-deactivate`
 
 ## Now you should see your prompt put you in (base)
 activate the new kernel:    `source kernel-activate snpit411`
+
 If you need more software, you can pip install into the environment from this point.
 
 ## Now can see what kernels are availalable:
