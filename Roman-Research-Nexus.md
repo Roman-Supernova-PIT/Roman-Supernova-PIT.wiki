@@ -76,3 +76,53 @@ from the file menu in jupyterlab, you should see “New Launcher” and now the 
 
 You can remove specs from the kernel list:
 `jupyter kernelspec remove snpit411`
+
+# March 17, 2026
+the environment spec in this page installs the latest version of romanisim and it's dependencies. These have not yet been installed in the default environment for the Nexus. As such, there are a few things that users need to update on their own servers to ensure that everything works as expected.
+
+These are the environment variables that control how CRDS knows what data to get you:
+```
+CRDS_PATH=/home/sosey/crds_cache
+CRDS_SERVER_URL=https://roman-crds.stsci.edu
+CRDS_CONTEXT=roman_0041.pmap
+```
+As reference files change, or are added, the CRDS_CONTEXT needs to be updated.
+Set this to the following:
+`export CRDS_CONTEXT='roman_0046.pmap'`
+
+That is the latest version of the reference files. You can find it on the front page of the server, which is the CRDS_SERVER_URL 
+<img width="1204" height="233" alt="Roman CRDS" src="https://github.com/user-attachments/assets/f831f4d2-67fe-415f-b5db-a8104db7fab5" />
+
+### Bug in 0.13.0 romanisim
+After install, edit the script where romanisim was installed, in ris_make_utils.py:
+
+```
+try:
+        if getattr(args, 'webbpsf', False) or getattr(args, 'stpsf', False):
+            log.warning('Warning: webbpsf and stpsf arguments are deprecated, please use '
+                        '"--psftype stpsf" instead.')
+            del args.stpsf
+            del args.webbpsf
+            args.psftype = 'stpsf'
+    except AttributeError:
+        log.warning('Warning: webbpsf and stpsf arguments are deprecated, please use '
+                        '"--psftype stpsf" instead. Setting psftype to stpsf.')
+        args.psftype = 'stpsf'
+```
+
+Then this bug below should go away:
+```
+2026-03-17 16:14:11 WARNING  Warning: webbpsf and stpsf arguments are deprecated, please use “--psftype stpsf” instead.
+Traceback (most recent call last):
+  File “/home/kessler/romanisim/./romanisim_snpit.py”, line 689, in <module>
+    run_sim(args, full_cat, sca, band_soc, mjd)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File “/home/kessler/romanisim/./romanisim_snpit.py”, line 413, in run_sim
+    ris.simulate_image_file(args, metadata, full_cat, rng, persist)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File “/home/kessler/envs/conda/snpit411/lib/python3.14/site-packages/romanisim/ris_make_utils.py”, line 329, in simulate_image_file
+    del args.webbpsf
+        ^^^^^^^^^^^^
+AttributeError: ‘Namespace’ object has no attribute ‘webbpsf’
+```
+see https://github.com/spacetelescope/romanisim/pull/342
