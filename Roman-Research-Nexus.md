@@ -93,24 +93,9 @@ Set this to the following:
 That is the latest version of the reference files. You can find it on the front page of the server, which is the CRDS_SERVER_URL 
 <img width="1204" height="233" alt="Roman CRDS" src="https://github.com/user-attachments/assets/f831f4d2-67fe-415f-b5db-a8104db7fab5" />
 
-### Bug in 0.13.0 romanisim
-After install, edit the script where romanisim was installed, in ris_make_utils.py:
+### Calling v0.13.0 romanisim
+If you see something like this:
 
-```
-try:
-        if getattr(args, 'webbpsf', False) or getattr(args, 'stpsf', False):
-            log.warning('Warning: webbpsf and stpsf arguments are deprecated, please use '
-                        '"--psftype stpsf" instead.')
-            del args.stpsf
-            del args.webbpsf
-            args.psftype = 'stpsf'
-    except AttributeError:
-        log.warning('Warning: webbpsf and stpsf arguments are deprecated, please use '
-                        '"--psftype stpsf" instead. Setting psftype to stpsf.')
-        args.psftype = 'stpsf'
-```
-
-Then this bug below should go away:
 ```
 2026-03-17 16:14:11 WARNING  Warning: webbpsf and stpsf arguments are deprecated, please use “--psftype stpsf” instead.
 Traceback (most recent call last):
@@ -125,4 +110,6 @@ Traceback (most recent call last):
         ^^^^^^^^^^^^
 AttributeError: ‘Namespace’ object has no attribute ‘webbpsf’
 ```
-see https://github.com/spacetelescope/romanisim/pull/342
+The error statement in this case is a little misleading, because of the code block implementation.
+Note that romanisim 0.13.0 has updated input parameters. The calling code should not
+use either --stpsf or --webbpsf, instead use psftype="stpsf" or --psftype stpsf, depending on how you have setup the calls in your code.
