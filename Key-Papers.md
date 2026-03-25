@@ -8,6 +8,8 @@ detectors - [Mosby 2020](https://ui.adsabs.harvard.edu/abs/2020JATIS...6d6001M/a
 
 filters - https://ui.adsabs.harvard.edu/abs/2025ApOpt..6410525S/abstract
 
+telescope (chromatic) response - Li et al. 2016
+
 ## Cosmology
 
 FoM/stage 4 - 
