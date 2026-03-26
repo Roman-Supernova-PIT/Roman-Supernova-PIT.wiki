@@ -14,7 +14,7 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 | DIA photometry | 100 | 500 | 40 GB (GPU) | 
 | SMP photometry | 375 | --- | 256 GB (~8GB/CPU) | 
 | **Prism** | 
-| Prism host subtraction | 100–500 | --- | 512 GB | no
+| Prism host subtraction | 100–500 | --- | 512 GB | no | | | 512px x 512px cutouts
 | 2D to 1D spectra | de minimus | --- | de minimus | | no | 
 | **Characterization** |
 | Training SN Models & Classifiers | 1.5 | yes | 54 GB | mostly no | --- |  
