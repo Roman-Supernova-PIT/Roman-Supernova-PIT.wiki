@@ -7,14 +7,14 @@ For the whole HLTDS (SN Ia+), we are looking at 75k objects, 12.5M photometric v
 |:-------------------|----------|----------|---------|-------------|-----------|--------------|-------------------|--------------|
 | **Calibration** |
 | Calibration Validation |
-| Applying Photometric Calibration | 
+| Applying Photometric Calibration, pixels| | | | | | | HLTDS L2 | |
 | **Photometry** |
 | Deep Template Creation | 50 | 50 | 256 (CPU)/40 (GPU) | | | 0.5*HLTDS L2 | 0.1*HLTDS L2 | |
 | Transient Detection (duplicate of DIA) | 100 | 500 | 40 GB (GPU) |  | | 4*HLTDS L2 | 2*HLTDS L2 | 
 | DIA photometry | 100 | 500 | 40 GB (GPU) | 
-| SMP photometry | 375 | --- | 256 GB (CPU) | 
+| SMP photometry | 375 | --- | 256 GB (~8GB/CPU) | 
 | **Prism** | 
-| Prism host subtraction | 100–1,000 | unknown | 500 GB | no
+| Prism host subtraction | 100–500 | --- | 512 GB | no
 | 2D to 1D spectra | de minimus | --- | de minimus | | no | 
 | **Characterization** |
 | Training SN Models & Classifiers | 1.5 | yes | 54 GB | mostly no | --- |  
