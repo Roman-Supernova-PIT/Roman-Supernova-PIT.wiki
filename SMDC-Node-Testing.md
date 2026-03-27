@@ -1,7 +1,7 @@
 The goal is to complete the [Pathfinder resource studies](https://outerspace.stsci.edu/spaces/IWG/pages/381911199/RST+Science+Infrastructure+Overview#RSTScienceInfrastructureOverview-Phase1%3APathfinder). We are keeping internal notes on [Google Sheets](https://docs.google.com/spreadsheets/d/10n7kKzd7M68Q-jrf2RUrODeC5wPIBrARnqRdERbmkHY/edit?pli=1&gid=434976803#gid=434976803).
 
 
-All 13 independent pipeline codes should test on SMDC with at least two node types.
+All 13 independent pipeline codes should test on SMDC with at least two node types. We want cpu-hrs/data. The data could be SCA or SN or anything relevant.
 
 <details>
 <summary>13 pipelines</summary>
@@ -20,4 +20,33 @@ All 13 independent pipeline codes should test on SMDC with at least two node typ
 * Transient typing & characterization, photometric
 </details>
 
+## Example 
 
+Example slurm submission that uses the singularity container.
+```bash
+#!/bin/bash
+#SBATCH --partition=cpu-lg
+#SBATCH -N 1
+#SBATCH --time=24:00:00
+#SBATCH -J JOBNAME
+#SBATCH -o JOBNAME.o%j
+#SBATCH -e JOBNAME.e%j
+
+echo "Job started at $(date)"
+
+cd $SLURM_SUBMIT_DIR
+
+singularity exec /data/snpit/roman-snpit-env-cpu-0.1.36.sif python run_assoc_sourceout.py
+
+echo "Job ended at $(date)"
+```
+
+`--partition` is name of the AWS node type you want. The most up to date list of available nodes can be found on [Outerspace](https://outerspace.stsci.edu/spaces/IWG/pages/381911199/RST+Science+Infrastructure+Overview#RSTScienceInfrastructureOverview-Nodetypes) or via `sinfo` on SMDC.
+
+Notes:
+
+We are using AWS not a physical cluster. So there is no limit to the nodes and therefore no queue time. This means you don't need to do tricks like requesting a single cpu in order to get through the queue faster. Also, we will always pay for the full node even if SLURM only gives your job part of the node. In short, you don't need keys like:
+```
+--cpus-per-task
+--tasks-per-node
+```
