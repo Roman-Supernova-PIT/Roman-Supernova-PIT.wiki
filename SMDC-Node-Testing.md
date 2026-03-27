@@ -41,7 +41,7 @@ singularity exec /data/snpit/roman-snpit-env-cpu-0.1.36.sif python run_assoc_sou
 echo "Job ended at $(date)"
 ```
 
-`--partition` is name of the AWS node type you want. The most up to date list of available nodes can be found on [Outerspace](https://outerspace.stsci.edu/spaces/IWG/pages/381911199/RST+Science+Infrastructure+Overview#RSTScienceInfrastructureOverview-Nodetypes) or via `sinfo` on SMDC.
+`--partition` is name of the AWS node type you want. The most up to date list of available nodes can be found on [Outerspace](https://outerspace.stsci.edu/spaces/IWG/pages/381911199/RST+Science+Infrastructure+Overview#RSTScienceInfrastructureOverview-Nodetypes) or via `sinfo` on SMDC. If you are comfortable, you can use --partitions in the command line rather than the submit script.
 
 _Warning_: We are using AWS not a physical cluster. So there is no limit to the nodes and therefore no queue time. This means you don't need to do tricks like requesting a single cpu in order to get through the queue faster. Also, we will always pay for the full node even if SLURM only gives your job part of the node. In short, you don't need keys like:
 ```
