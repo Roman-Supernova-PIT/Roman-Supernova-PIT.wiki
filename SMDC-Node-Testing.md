@@ -43,10 +43,12 @@ echo "Job ended at $(date)"
 
 `--partition` is name of the AWS node type you want. The most up to date list of available nodes can be found on [Outerspace](https://outerspace.stsci.edu/spaces/IWG/pages/381911199/RST+Science+Infrastructure+Overview#RSTScienceInfrastructureOverview-Nodetypes) or via `sinfo` on SMDC.
 
-Notes:
-
-We are using AWS not a physical cluster. So there is no limit to the nodes and therefore no queue time. This means you don't need to do tricks like requesting a single cpu in order to get through the queue faster. Also, we will always pay for the full node even if SLURM only gives your job part of the node. In short, you don't need keys like:
+_Warning_: We are using AWS not a physical cluster. So there is no limit to the nodes and therefore no queue time. This means you don't need to do tricks like requesting a single cpu in order to get through the queue faster. Also, we will always pay for the full node even if SLURM only gives your job part of the node. In short, you don't need keys like:
 ```
 --cpus-per-task
 --tasks-per-node
 ```
+
+## Results: Collecting job stats
+
+After running, record the partition used as well as the "Job ID", "Cores", "Job Wall-clock time", "Memory Utilized" and "Cores" for a given job by running `jobstats <jobid>`.
