@@ -3,6 +3,7 @@
     * [[Computing Needs In Production]]
     * [[NASA SMDC (AWS)]]
         * [[SMCE Containers]]
+        * [[SMDC Node Testing]]
 * [[Roles]]
 * [[Pipeline Details]]
 * [[Links to Information]]
