@@ -18,7 +18,7 @@ This system uses slurm ([an introduction](https://datascience.101workbook.org/06
 
 Get an interactive job/node via `salloc -p <partition name> --time=00:20:00`.
 
-Current node types are available on [Outerspace](https://outerspace.stsci.edu/spaces/IWG/pages/381911199/RST+Science+Infrastructure+Overview#RSTScienceInfrastructureOverview-Nodetypes). SMDC is on East-2.
+Current node types are available on [Outerspace](https://outerspace.stsci.edu/spaces/IWG/pages/381911199/RST+Science+Infrastructure+Overview#RSTScienceInfrastructureOverview-Nodetypes). The main SMDC is using the East-2 cluster.
 
 ### Containers
 
