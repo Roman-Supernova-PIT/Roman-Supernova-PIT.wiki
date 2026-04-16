@@ -8,6 +8,8 @@ Contact Eric Switzer at NASA and/or Ben Rose
 
 `ssh hpc.roman.sciencecloud.nasa.gov`
 
+There is also a cluster in AWS East1 at `hpc-east-1.roman.sciencecloud.nasa.gov`.
+
 ## Best Practices
 
 ### Slurm and available nodes
