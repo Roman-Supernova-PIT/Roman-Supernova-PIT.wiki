@@ -26,6 +26,7 @@ Example slurm submission that uses the singularity container.
 ```bash
 #!/bin/bash
 #SBATCH --partition=cpu-lg
+#SBATCH --exclusive
 #SBATCH -N 1
 #SBATCH --time=24:00:00
 #SBATCH -J JOBNAME
@@ -42,6 +43,8 @@ echo "Job ended at $(date)"
 ```
 
 `--partition` is name of the AWS node type you want. The most up to date list of available nodes can be found on [Outerspace](https://outerspace.stsci.edu/spaces/IWG/pages/381911199/RST+Science+Infrastructure+Overview#RSTScienceInfrastructureOverview-Nodetypes) or via `sinfo` on SMDC. If you are comfortable, you can use --partitions in the command line rather than the submit script.
+
+'--exclusive' uses all available cpus on the node rather than defaulting to using only one.
 
 _Warning_: We are using AWS not a physical cluster. So there is no limit to the nodes and therefore no queue time. This means you don't need to do tricks like requesting a single cpu in order to get through the queue faster. Also, we will always pay for the full node even if SLURM only gives your job part of the node. In short, you don't need keys like:
 ```
