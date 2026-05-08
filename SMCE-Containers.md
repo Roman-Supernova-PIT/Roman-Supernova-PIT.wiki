@@ -25,6 +25,13 @@ If you want an writable python environment, so you can use `pip install -e .`
 singularity overlay create --sparse --size 1024 pit_overlay && singularity run --overlay pit_overlay /data/snpit/roman-snpit-env-cpu-0.1.36.sif /bin/bash
 ```
 
+Once inside the container, run
+```bash
+python -m venv /new_venv
+source /new_venv/bin/ativate
+```
+Now you can pip install your own package.
+
 ### Pulling new containers 
 
 Do this with caution, and use the script `/data/snpit/snpit-batch-cpu.sh` or `*-gpu.sh`. 
