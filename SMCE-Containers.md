@@ -27,8 +27,8 @@ singularity overlay create --sparse --size 1024 pit_overlay && singularity run -
 
 Once inside the container, run
 ```bash
-python -m venv /new_venv
-source /new_venv/bin/activate
+python -m virtualenv new_venv
+source new_venv/bin/activate
 ```
 Now you can pip install your own package.
 
