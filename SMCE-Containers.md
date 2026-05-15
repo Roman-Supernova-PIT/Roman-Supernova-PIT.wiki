@@ -87,7 +87,7 @@ and run `romanisim-make-image`:
 romanisim-make-image out_bright.asdf --psftype stpsf --catalog catalog.csv --usecrds
 ```
 
-[MWV: 2026-05-15]  I found running `romanisim-make-image` qualitatively slower on SMDC than on NERSC.  I'll gather more quantitative timing information in the future.
+[MWV: 2026-05-15]  I found running `romanisim-make-image` qualitatively slower on SMDC than on NERSC.  I'll gather more quantitative timing information in the future.  I took 4 minutes on the `med-mem` node I used on SMDC.
 
 ### Pulling new containers 
 
