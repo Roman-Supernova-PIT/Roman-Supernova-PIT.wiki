@@ -22,7 +22,8 @@ for GPU tasks.
 
 If you want an writable python environment, so you can use `pip install -e .`
 ```bash
-singularity overlay create --sparse --size 1024 pit_overlay && singularity run --overlay pit_overlay /data/snpit/roman-snpit-env-cpu-0.1.36.sif /bin/bash
+singularity overlay create --sparse --size 1024 pit_overlay
+singularity run --overlay pit_overlay /data/snpit/roman-snpit-env-cpu-0.1.36.sif /bin/bash
 ```
 
 Once inside the container, run
@@ -31,6 +32,62 @@ python -m virtualenv new_venv
 source new_venv/bin/activate
 ```
 Now you can pip install your own package.
+
+### Example of running romanisim
+
+Do the above to get your own overlay and Python environment.  Then you can pip install romancal:
+
+```
+pip install romancal
+```
+The pip install takes a while.  Perhaps 10 minutes.  I (MWV) am not sure why; filesystem lots of small-file access, compiling on S3, mumble, mumble.
+
+Now you're going to get a specified node that's not the login node to get enough memory to do anything.  The login nodes you get only has ~< 4 GB of memory.  Since we're in a system set up to emulate SBATCH, we can `salloc` to get a node.
+
+First exit from the container above so we can return to an environment in which we have SBATCH tools:
+
+```
+salloc -p mem-med --time 00:20:00
+```
+Notes:
+  * The --time part is optional, but I'm in the general habit of specifying a time limit in case I forget to log out of nodes.
+  * The `salloc` command will tell you the name of the node you get, and you can ssh into that node from another session from the SMDC login node.  E.g., 
+```
+wmwoodvasey@ip-10-20-1-79:~$ salloc -p mem-med --time 00:20:00
+salloc: Granted job allocation 3300
+salloc: Waiting for resource configuration
+salloc: Nodes mem-med-dy-r6i-2xlarge-1 are ready for job
+```
+And then I can `ssh mem-med-dy-r6i-2xlarge-1` from another login to SMDC.
+
+Then from that new node:
+
+```
+singularity run --overlay pit_overlay /data/snpit/roman-snpit-env-cpu-0.1.36.sif /bin/bash
+source new_venv/bin/activate
+```
+
+To get your environment
+
+And set the environment variables for CRDS  (eventually you'll want these in a bashrc, and this is an example of the kind of environment curating we'd like to provide):
+```
+export CRDS_PATH=${HOME}/crds_cache
+mkdir -p ${CRDS_PATH}
+export CRDS_SERVER_URL=https://roman-crds.stsci.edu
+```
+
+Create a catalog file
+```
+printf "ra,dec,type,n,half_light_radius,pa,ba,F087\n270.36,65.52,PSF,-1.0,0.0,0.0,1.0,3e-9" > catalog.csv
+```
+
+and run `romanisim-make-image`:
+
+```
+romanisim-make-image out_bright.asdf --psftype stpsf --catalog catalog.csv --usecrds
+```
+
+[MWV: 2026-05-15]  I found running `romanisim-make-image` qualitatively slower on SMDC than on NERSC.  I'll gather more quantitative timing information in the future.
 
 ### Pulling new containers 
 
