@@ -18,7 +18,7 @@ This system uses slurm ([an introduction](https://datascience.101workbook.org/06
 
 Get an interactive job/node via `salloc -p <partition name> --time=00:20:00`.
 
-Current node types are available on [Outerspace](https://outerspace.stsci.edu/spaces/IWG/pages/406093952/HPC+in+Science+Cloud). The main SMDC is using the East-2 cluster.
+Current node types are available on [Outerspace](https://outerspace.stsci.edu/spaces/IWG/pages/406093952/HPC+in+Science+Cloud). You can get a list of descriptive names of node types by running `sinfo`.  The main SMDC is using the East-2 cluster.
 
 ### Containers
 
