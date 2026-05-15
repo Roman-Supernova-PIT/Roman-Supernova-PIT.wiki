@@ -42,7 +42,7 @@ singularity exec /data/snpit/roman-snpit-env-cpu-0.1.36.sif python run_assoc_sou
 echo "Job ended at $(date)"
 ```
 
-`--partition` is name of the AWS node type you want. The most up to date list of available nodes can be found on [Outerspace](https://outerspace.stsci.edu/spaces/IWG/pages/381911199/RST+Science+Infrastructure+Overview#RSTScienceInfrastructureOverview-Nodetypes) or via `sinfo` on SMDC. If you are comfortable, you can use --partitions in the command line rather than the submit script.
+`--partition` is name of the AWS node type you want. The most up to date list of available nodes can be found on [Outerspace](https://outerspace.stsci.edu/spaces/IWG/pages/406093952/HPC+in+Science+Cloud) or via `sinfo` on SMDC. If you are comfortable, you can use --partitions in the command line rather than the submit script.
 
 '--exclusive' uses all available cpus on the node rather than defaulting to using only one.
 
