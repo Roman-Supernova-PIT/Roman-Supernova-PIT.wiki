@@ -26,12 +26,12 @@ Example slurm submission that uses the singularity container.
 ```bash
 #!/bin/bash
 #SBATCH --partition=cpu-lg
+#SBATCH --job-name=JOBNAME
 #SBATCH --exclusive
 #SBATCH -N 1
 #SBATCH --time=24:00:00
-#SBATCH -J JOBNAME
-#SBATCH -o JOBNAME.o%j
-#SBATCH -e JOBNAME.e%j
+#SBATCH --output=%x_%j.txt
+#SBATCH --error=%x_%j.err
 
 echo "Job started at $(date)"
 
