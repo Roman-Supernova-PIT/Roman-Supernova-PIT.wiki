@@ -4,7 +4,7 @@ AKA: SMDC
 
 Contact Eric Switzer at NASA and/or Ben Rose
 
-## Loggin in
+## Logging in
 
 `ssh hpc.roman.sciencecloud.nasa.gov`
 
