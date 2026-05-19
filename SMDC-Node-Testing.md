@@ -54,4 +54,4 @@ _Warning_: We are using AWS not a physical cluster. So there is no limit to the 
 
 ## Results: Collecting job stats
 
-After running, record the partition used as well as the "Job ID", "Cores", "Job Wall-clock time", and "Memory Utilized" for a given job by running `jobstats <jobid>`. Please communicate these to Ben Rose.
+After running, record the partition used as well as the "Job ID", "Cores", "Job Wall-clock time", and "Memory Utilized" for a given job by running `jobstats <jobid>`. Please communicate these to Ben Rose. If `jobstats` does not work try `scontrol show job <jobid>`.
