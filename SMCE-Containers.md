@@ -89,7 +89,7 @@ romanisim-make-image out_bright.asdf --psftype stpsf --catalog catalog.csv --use
 
 [MWV: 2026-05-15]  I found running `romanisim-make-image` qualitatively slower on SMDC than on NERSC.  I'll gather more quantitative timing information in the future.  I took 4 minutes on the `med-mem` node I used on SMDC.
 
-You can do the above in batch with two files.  An SBATCH file to control the job and whose only line is to run the container:
+You can do the above in batch with two files.  An SBATCH file, we could call it `test.sbatch`, to control the job and whose only line is to run the container:
 ```
 #!/bin/bash
 #SBATCH -p mem-med
@@ -110,8 +110,10 @@ export CRDS_PATH=${HOME}/crds_cache
 mkdir -p ${CRDS_PATH}
 export CRDS_SERVER_URL=https://roman-crds.stsci.edu
 
-romanisim-make-image out_bright4.asdf --psftype stpsf --catalog catalog.csv --usecrds
+romanisim-make-image out_bright.asdf --psftype stpsf --catalog catalog.csv --usecrds
 ```
+
+The submit by running `sbatch test.sbatch` from the environment you're in when you first log in to SMDC (the singularity image doesn't have the sbatch related software installed).
 
 ### Pulling new containers 
 
