@@ -89,6 +89,30 @@ romanisim-make-image out_bright.asdf --psftype stpsf --catalog catalog.csv --use
 
 [MWV: 2026-05-15]  I found running `romanisim-make-image` qualitatively slower on SMDC than on NERSC.  I'll gather more quantitative timing information in the future.  I took 4 minutes on the `med-mem` node I used on SMDC.
 
+You can do the above in batch with two files.  An SBATCH file to control the job and whose only line is to run the container:
+```
+#!/bin/bash
+#SBATCH -p mem-med
+#SBATCH --time 00:20:00
+#SBATCH --output test.out
+
+singularity run --overlay pit_overlay /data/snpit/roman-snpit-env-cpu-0.1.36.sif /bin/bash ${PWD}/test.sh
+```
+
+(MWV: The ${PWD} above isn't necessary, or even really correct.  I put it there to remind me that make sure you know where the script file is in an absolute sense is important if you're running the `sbatch` from a different directory.)
+
+and then the `test.sh` file that is actually run by the `singularity run ... /bin/bash` line:
+
+```
+source ${HOME}/new_venv/bin/activate
+
+export CRDS_PATH=${HOME}/crds_cache
+mkdir -p ${CRDS_PATH}
+export CRDS_SERVER_URL=https://roman-crds.stsci.edu
+
+romanisim-make-image out_bright4.asdf --psftype stpsf --catalog catalog.csv --usecrds
+```
+
 ### Pulling new containers 
 
 Do this with caution, and use the script `/data/snpit/snpit-batch-cpu.sh` or `*-gpu.sh`. 
