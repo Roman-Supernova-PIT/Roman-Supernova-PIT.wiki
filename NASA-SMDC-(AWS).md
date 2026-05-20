@@ -43,4 +43,24 @@ https://github.com/RomanSpaceTelescope/RST_SMDC_users/blob/main/documentation/im
 
 For most things, store data in `/data/snpit` or another `/data` folder.
 
-Also, `/mnt/roman-science` is an s3 mount in us-east1 (we think). If you log into the old/deactivated us-east-1 head node, there is a cpu cluster available via slurm, and the same /mnt/roman-science/ directory
+Also, `/mnt/roman-science` is an s3 mount in us-east1.
+
+## Recommended `ssh` settings
+
+Full details can be found at https://github.com/RomanSpaceTelescope/rst-smdc-onboarding/blob/main/hpc-ssh-walkthrough.md. An example ssh-config setting 
+
+```
+Host smdc-hpc
+  HostName hpc.roman.sciencecloud.nasa.gov
+  User <username>
+  IdentityFile <location of private key>
+  ServerAliveInterval 60
+  ServerAliveCountMax 3
+
+Host smdc-hpc-east1
+  HostName hpc-east-1.roman.sciencecloud.nasa.gov
+  User <username>
+  IdentityFile <location of private key>
+  ServerAliveInterval 60
+  ServerAliveCountMax 3
+```
