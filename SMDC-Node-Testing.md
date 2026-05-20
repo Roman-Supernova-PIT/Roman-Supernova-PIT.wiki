@@ -5,6 +5,7 @@ All 13 independent pipeline codes should test on SMDC with at least two node typ
 
 <details>
 <summary>13 pipelines</summary>
+
 * Pixel level calibration
 * Detection & forced photometry
 * Transient host association
@@ -18,6 +19,7 @@ All 13 independent pipeline codes should test on SMDC with at least two node typ
 * Host characterization, photometric
 * Transient typing & characterization, spectral
 * Transient typing & characterization, photometric
+
 </details>
 
 ## Example 
@@ -28,12 +30,11 @@ Example slurm submission that uses the singularity container.
 #SBATCH --partition=cpu-lg
 #SBATCH --job-name=JOBNAME
 #SBATCH --exclusive
-#SBATCH -N 1
 #SBATCH --time=24:00:00
 #SBATCH --output=%x_%j.txt
-#SBATCH --error=%x_%j.err
 
 echo "Job started at $(date)"
+echo "Running with $SLURM_JOB_CPUS_PER_NODE"
 
 cd $SLURM_SUBMIT_DIR
 
