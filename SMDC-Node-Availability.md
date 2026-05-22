@@ -85,6 +85,8 @@ The sallocs consistently returned "Granted job allocation" within ~one second.  
 
 Note for future:  I'm a bit confused by the list on the Outerspace page.  It describes "gpu-int" as being any of (g5.xlarge, g6.xlarge, or g6e.xlarge) and "gpu-med" as being any of (g5.2xlarge, g6.2xlarge, g6e.2xlarge).  The (g5.xlarge, g6.xlarge) g5.2xlarge and g6.2xlarge only come with 24 GB of GPU memory, which would not be enough.  The g6e.xlarge and g6e.2xlarge (which is what I got when i ran the above for "gpu-int" and "gpu-med") have 48 GB of memory, which is enough.
 
+The g6e series gives us NVIDIA L40S GPUs.  NERSC has only NVIDIA A100 nodes, so that's what we've been running there.  Will have to check and make sure things work.  The key difference is that the L40S GPUs only support 32-bit float and do not support 64-bit float.
+
 ## References
 
 1. For SMDC provision node names and types see
