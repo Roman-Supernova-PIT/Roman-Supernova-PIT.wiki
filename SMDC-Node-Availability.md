@@ -82,3 +82,17 @@ Fri May 22 17:53:46 UTC 2026
 ```
 
 The sallocs consistently returned "Granted job allocation" within ~one second.  It then took 3-4 minutes to provision the node and make it available, regardless of node type.  The exception was requesting gpu-big (p4d.24xlarge​) and gpu-huge (p5.48xlarge).  Both of these node types failed.  ("salloc: error: Node failure on ...") but these are 8-GPU machines, which we don't really need anyway.  I decided to remove these from future monitoring (and so they don't appear in the script summary above).
+
+Note for future:  I'm a bit confused by the list on the Outerspace page.  It describes "gpu-med" as being any of g5.2xlarge, g6.2xlarge, g6e.2xlarge.  THe g5.2xlarge and g6.2xlarge only come with 24 GB of GPU memory, which would not be enough.  The g6e.2xlarge (which is what I got when i ran the above) has 48 GB of memory, which is enough.
+
+## References
+
+1. For SMDC provision node names and types see
+
+https://outerspace.stsci.edu/pages/viewpage.action?pageId=406093952&spaceKey=IWG&title=HPC%2Bin%2BScience%2BCloud
+
+(requires Outerspace credentials)
+
+2. For AWS Node GPU g6 types see "Product Details- Single GPU VMs" at:
+
+https://aws.amazon.com/es/ec2/instance-types/g6/
