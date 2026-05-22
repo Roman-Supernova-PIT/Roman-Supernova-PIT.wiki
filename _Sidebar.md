@@ -4,6 +4,7 @@
     * [[NASA SMDC (AWS)]]
         * [[SMCE Containers]]
         * [[SMDC Node Testing]]
+        * [[SMDC Node Availability]]
 * [[Roles]]
 * [[Pipeline Details]]
 * [[Links to Information]]
