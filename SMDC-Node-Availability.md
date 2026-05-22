@@ -1,0 +1,84 @@
+Tracking Node availability experience.
+2026-05-22 MWV
+
+How long does it take to get a node for an interactive salloc.
+
+Plan. I will periodically run the following script
+
+```
+# Run each of these tests and time with just simple date commands.
+
+for name in gpu-int gpu-med gpu-big gpu-huge mem-med mem-lg; do
+    echo $name
+    date
+    salloc -p $name date
+    date
+done
+```
+
+On 2026-05-22 I had the following output on `hpc.roman.sciencecloud.nasa.gov`, which is on AWS east-2.  I ran for each of `gpu-int`, `gpu-med`, `gpu-big`, `gpu-huge`, `mem-med`, `mem-lg`
+
+
+```
+wmwoodvasey@ip-10-20-1-79:~$ for name in gpu-int gpu-med gpu-big gpu-huge mem-med mem-lg; do
+>     echo $name
+>     date
+>     salloc -p $name date
+>     date
+> done
+gpu-int
+Fri May 22 17:35:59 UTC 2026
+salloc: Granted job allocation 3413
+salloc: Waiting for resource configuration
+salloc: Nodes gpu-int-dy-g6e-xlarge-2 are ready for job
+Fri May 22 17:39:21 UTC 2026
+salloc: Relinquishing job allocation 3413
+Fri May 22 17:39:21 UTC 2026
+gpu-med
+Fri May 22 17:39:21 UTC 2026
+salloc: Granted job allocation 3414
+salloc: Waiting for resource configuration
+salloc: Nodes gpu-med-dy-g6e-2xlarge-3 are ready for job
+Fri May 22 17:42:16 UTC 2026
+salloc: Relinquishing job allocation 3414
+Fri May 22 17:42:16 UTC 2026
+gpu-big
+Fri May 22 17:42:16 UTC 2026
+salloc: Required node not available (down, drained or reserved)
+salloc: Pending job allocation 3415
+salloc: job 3415 queued and waiting for resources
+salloc: job 3415 has been allocated resources
+salloc: Granted job allocation 3415
+salloc: Waiting for resource configuration
+salloc: error: Node failure on gpu-big-dy-p4d-24xlarge-1
+salloc: Job allocation 3415 has been revoked.
+salloc: error: Job allocation 3415 has been revoked
+Fri May 22 17:46:42 UTC 2026
+gpu-huge
+Fri May 22 17:46:42 UTC 2026
+salloc: Granted job allocation 3416
+salloc: Waiting for resource configuration
+salloc: Job allocation 3416 has been revoked.
+salloc: error: Node failure on gpu-huge-dy-p5-48xlarge-1
+salloc: error: Job allocation 3416 has been revoked
+Fri May 22 17:47:14 UTC 2026
+mem-med
+Fri May 22 17:47:14 UTC 2026
+salloc: Granted job allocation 3417
+salloc: Waiting for resource configuration
+salloc: Nodes mem-med-dy-r6i-2xlarge-1 are ready for job
+Fri May 22 17:50:23 UTC 2026
+salloc: Relinquishing job allocation 3417
+salloc: Job allocation 3417 has been revoked.
+Fri May 22 17:50:23 UTC 2026
+mem-lg
+Fri May 22 17:50:23 UTC 2026
+salloc: Granted job allocation 3418
+salloc: Waiting for resource configuration
+salloc: Nodes mem-lg-dy-r6i-4xlarge-1 are ready for job
+Fri May 22 17:53:46 UTC 2026
+salloc: Relinquishing job allocation 3418
+Fri May 22 17:53:46 UTC 2026
+```
+
+The sallocs consistently returned "Granted job allocation" within ~one second.  It then took 3-4 minutes to provision the node and make it available, regardless of node type.  The exception was requesting gpu-big (p4d.24xlarge​) and gpu-huge (p5.48xlarge).  Both of these node types failed.  ("salloc: error: Node failure on ...") but these are 8-GPU machines, which we don't really need anyway.  I decided to remove these from future monitoring (and so they don't appear in the script summary above).
