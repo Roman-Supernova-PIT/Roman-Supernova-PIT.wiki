@@ -87,6 +87,12 @@ Note for future:  I'm a bit confused by the list on the Outerspace page.  It des
 
 The g6e series gives us NVIDIA L40S GPUs.  NERSC has only NVIDIA A100 nodes, so that's what we've been running there.  Will have to check and make sure things work.  The key difference is that the L40S GPUs only support 32-bit float and do not support 64-bit float.
 
+## 2025-05-23
+
+I ran on hpc-east-1.roman.sciencecloud.nasa and got 4-6 minutes to provision a node.  Allocations were immediate for all node types (even for gpu-big and gpu-huge), but provisioning took 4-6 minutes.
+
+I ran on hpc.roman.sciencecloud.nasa and got 3-5 minutes to provision a node.
+
 ## References
 
 1. For SMDC provision node names and types see
