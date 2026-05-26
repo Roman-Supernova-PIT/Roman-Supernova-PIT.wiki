@@ -1,4 +1,4 @@
-Tracking Node availability experience.
+# Tracking Node availability experience.
 2026-05-22 MWV
 
 How long does it take to get a node for an interactive salloc.
@@ -15,6 +15,8 @@ for name in gpu-int gpu-med gpu-big gpu-huge mem-med mem-lg; do
     date
 done
 ```
+
+### 2026-05-22
 
 On 2026-05-22 I had the following output on `hpc.roman.sciencecloud.nasa.gov`, which is on AWS east-2.  I ran for each of `gpu-int`, `gpu-med`, `gpu-big`, `gpu-huge`, `mem-med`, `mem-lg`
 
@@ -87,11 +89,17 @@ Note for future:  I'm a bit confused by the list on the Outerspace page.  It des
 
 The g6e series gives us NVIDIA L40S GPUs.  NERSC has only NVIDIA A100 nodes, so that's what we've been running there.  Will have to check and make sure things work.  The key difference is that the L40S GPUs only support 32-bit float and do not support 64-bit float.
 
-## 2025-05-23
+### 2026-05-23
 
-I ran on hpc-east-1.roman.sciencecloud.nasa and got 4-6 minutes to provision a node.  Allocations were immediate for all node types (even for gpu-big and gpu-huge), but provisioning took 4-6 minutes.
+I ran on `hpc.roman.sciencecloud.nasa` and got 3-5 minutes as the typical time to provision a node.
 
-I ran on hpc.roman.sciencecloud.nasa and got 3-5 minutes to provision a node.
+I ran on `hpc-east-1.roman.sciencecloud.nasa` and got 4-6 minutes to provision a node.  Allocations were immediate for all node types (even for gpu-big and gpu-huge), but provisioning took 4-6 minutes.
+
+### 2026-05-26
+
+Took 3-5 minutes to provision a node on `hpc.roman.science.cloud.nasa`.  With the exception that a provisioned gpu-int was already available and idle, so getting a salloc onto that one took < 1 second.  Allocations were <1 second.
+
+On `hpc-east-1.roman.sciencecloud.nasa` it took 5-6 minutes to provision nodes today.  The allocation is <1 second across all node types.
 
 ## References
 
