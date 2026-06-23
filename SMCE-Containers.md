@@ -63,7 +63,7 @@ And then I can `ssh mem-med-dy-r6i-2xlarge-1` from another login to SMDC.
 Then from that new node:
 
 ```
-singularity run --overlay pit_overlay /data/snpit/roman-snpit-env-cpu-0.1.36.sif /bin/bash
+singularity run --overlay pit_overlay.img /data/snpit/roman-snpit-env-cpu-0.1.41.sif /bin/bash
 source new_venv/bin/activate
 ```
 
@@ -96,7 +96,7 @@ You can do the above in batch with two files.  An SBATCH file, we could call it 
 #SBATCH --time 00:20:00
 #SBATCH --output test.out
 
-singularity run --overlay pit_overlay /data/snpit/roman-snpit-env-cpu-0.1.36.sif /bin/bash ${PWD}/test.sh
+singularity run --overlay pit_overlay.img /data/snpit/roman-snpit-env-cpu-0.1.41.sif /bin/bash ${PWD}/test.sh
 ```
 
 (MWV: The ${PWD} above isn't necessary, or even really correct.  I put it there to remind me that make sure you know where the script file is in an absolute sense is important if you're running the `sbatch` from a different directory.)
@@ -130,7 +130,7 @@ singularity pull docker://rknop/roman-snpit-env:cuda-dev
 on Mar 10, 2026, this was taking 85 mins to download.
 
 ```bash
-singularity run --nv /data/snpit/roman-snpit-env-cuda-dev-0.1.36.sif /bin/bash
+singularity run --nv /data/snpit/roman-snpit-env-cuda-dev-0.1.41.sif /bin/bash
 ```
 
 There is also an example of this in https://roman-supernova-pit.github.io/phrosty/usage.html "Run the container" section.
