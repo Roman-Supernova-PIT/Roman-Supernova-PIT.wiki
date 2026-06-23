@@ -47,11 +47,6 @@ echo "Job ended at $(date)"
 
 '--exclusive' uses all available cpus on the node rather than defaulting to using only one.
 
-_Warning_: We are using AWS not a physical cluster. So there is no limit to the nodes and therefore no queue time. This means you don't need to do tricks like requesting a single cpu in order to get through the queue faster. Also, we will always pay for the full node even if SLURM only gives your job part of the node. In short, you don't need keys like:
-```
---cpus-per-task
---tasks-per-node
-```
 
 ## Results: Collecting job stats
 
