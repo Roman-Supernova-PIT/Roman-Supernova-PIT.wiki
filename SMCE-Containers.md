@@ -12,17 +12,17 @@ We already have container files on the SMDC. For now they are in /data/snpit but
 
 Containers can be run via: 
 ```bash
-singularity run /data/snpit/roman-snpit-env-cpu-0.1.36.sif /bin/bash 
+singularity run /data/snpit/roman-snpit-env-cpu-0.1.41.sif /bin/bash 
 ```
 for CPU tasks and 
 ```bash
-singularity run --nv /data/snpit/roman-snpit-env-cuda-dev-0.1.36.sif /bin/bash
+singularity run --nv /data/snpit/roman-snpit-env-cuda-dev-0.1.41.sif /bin/bash
 ```
 for GPU tasks.
 
 If you want an writable python environment, so you can use `pip install -e .`
 ```bash
-singularity overlay create --sparse --size 1024 pit_overlay
+singularity overlay create --sparse --size 1024 pit_overlay.img
 singularity run --overlay pit_overlay.img /data/snpit/roman-snpit-env-cpu-0.1.41.sif /bin/bash
 ```
 
