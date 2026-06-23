@@ -28,7 +28,7 @@ singularity run --overlay pit_overlay /data/snpit/roman-snpit-env-cpu-0.1.36.sif
 
 Once inside the container, run
 ```bash
-python -m virtualenv new_venv
+python -m venv new_venv
 source new_venv/bin/activate
 ```
 Now you can pip install your own package.
