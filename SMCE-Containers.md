@@ -23,7 +23,7 @@ for GPU tasks.
 If you want an writable python environment, so you can use `pip install -e .`
 ```bash
 singularity overlay create --sparse --size 1024 pit_overlay
-singularity run --overlay pit_overlay /data/snpit/roman-snpit-env-cpu-0.1.36.sif /bin/bash
+singularity run --overlay pit_overlay.img /data/snpit/roman-snpit-env-cpu-0.1.41.sif /bin/bash
 ```
 
 Once inside the container, run
