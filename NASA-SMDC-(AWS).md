@@ -35,7 +35,7 @@ Full details can be found at https://github.com/RomanSpaceTelescope/rst-smdc-onb
 
 ## File System and storage
 
-For most things, store data in `/data/snpit` or another `/data` folder. Also, `/mnt/roman-science` is an s3 mount in us-east1.
+For most things, store data in `/data/snpit` or another `/data` folder. For lot of files (like sims) use `/mnt/roman-science-east-2/snpit`. Also, `/mnt/roman-science` is an s3 mount in us-east1—physically close to the RRN servers.
 
 Current file system descriptions can be found at https://outerspace.stsci.edu/spaces/IWG/pages/413204740/RST+Science+Infrastructure+Primer#RSTScienceInfrastructurePrimer-Filesystems. 
 
