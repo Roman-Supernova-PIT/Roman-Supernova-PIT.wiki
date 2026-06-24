@@ -7,8 +7,8 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
 
 ```
   { 'meta': { 
-                     'provenance_id': UUID,                 # Provenance of this spectrum
-                     'diaobject_id': UUID,                  # Object this is a spectrum for
+                     'provenance_id': UUID,                 # Provenance of this photometry
+                     'diaobject_id': UUID,                  # Object this is photometry for
                      'LSST_data': bool                      # Whether LSST data was included in the fit
                      'redshift_prior': str                  # Indicates whether the redshift is fixed, and if not, what redshift prior is used
                      'SFR_model': str                       # Which star formation history is used
