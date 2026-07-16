@@ -50,6 +50,10 @@ Get an interactive job/node via `salloc -p <node type name> --time=00:20:00`.
 
 A more complete description of the specifications for each node time is available at [Outerspace](https://outerspace.stsci.edu/spaces/IWG/pages/406093952/HPC+in+Science+Cloud).  The main SMDC is using the East-2 cluster.
 
+### spack
+
+https://github.com/Roman-Supernova-PIT/Roman-Supernova-PIT/wiki/SMCE-Containers#troubleshooting
+
 ### Containers
 
 Basics:
