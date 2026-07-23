@@ -26,7 +26,8 @@
 | NERSC | `lsst` ('m1727') | `/global/cfs/cdirs/lsst/www/DESC_TD_PUBLIC/Roman+DESC` | Rob Knop | Transient truth files |
 | NASA NCCS | s2996 | `/discover/nobackup/projects/snpit/OpenUniverse2024` | Ben Rose | Roman TDS only |
 | Roman Science Platform |  | | | in asdf format |
-| Open Universe AWS Bucket | `s3://nasa-irsa-simulations/openuniverse2024/roman/` | | | Roman only |
+| Open Universe AWS Bucket | `s3://nasa-irsa-simulations/openuniverse2024/roman/` | Nothing permanent, but you can use mount-s3 to make it available where you want.  E.g., `mkdir s3_mount; mount-s3 --no-sign-request s3://nasa-irsa-simulations/openuniverse2024/roman/ s3_mount`
+ | | Roman only |
 
 ### Roman ImSim/ RomanCal image sims (examples made by Rebekah Hounsell)
 
