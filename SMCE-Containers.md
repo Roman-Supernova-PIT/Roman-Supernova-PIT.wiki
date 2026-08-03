@@ -117,21 +117,43 @@ The submit by running `sbatch test.sbatch` from the environment you're in when y
 
 ### Pulling new containers 
 
-Do this with caution, and use the script `/data/snpit/snpit-batch-cpu.sh` or `*-gpu.sh`. 
+For this to complete in a reasonable amount of time, you need to work somewhere where you have fast temporary access.  A `mem-med` node will work for this.
+
+Get the node with
+```
+salloc -p mem-med
+```
+
+Once you're there, leave that terminal open.  In another terminal, run `squeue --me` to figure out which node you were allocated, and then `ssh` into that same node.  (The reason for this is that the session you're in from the `salloc` command does not have all of your groups set up!  This is a problematic shortcoming of SMDC.)
+
+In this second session on the `mem-med` node, run:
+```
+APPTAINER_TMPDIR=/dev/shm apptainer pull <imagename>.sif <imagelocation>
+```
+
+where `<imagename>.sif` is where the singularity image is written.  If you're doing this for yourself, put it where you're want it.  If you're doing this for the PIT, then you will want `<imagename>.sif` to be one of:
+
+* `/data/snpit/roman-snpit-env-cpu-x.y.z.sif`
+* `/data/snpit/roman-snpit-env-cpu-dev-x.y.z.sif`
+* `/data/snpit/roman-snpit-env-cuda-dev-x.y.z.sif`
+
+`<imagelocation>` is where the image lives.  There are a few places you can get them, but the most reliabile is probably `docker://rknop/roman-snpit-env:<whichimage>-x.y.z`, where `<whichimage>` is one of `cpu`, `cpu-dev`, or `cuda-dev` (and should match what you put in `<imagename>`.
+
+`x.y.z` is the current version of the image.  To figure out what's current look at the `environment` github repo and (ROB DOCUMENT).
+
+
 
 ### Singularity and GPUs (older notes)
 
 Singularity is a leaky container, it is not fully isolated like Docker. Therefore, the options and linked libraries are very different to run on a GPU with Singularity than with with Docker.
 
-A test container can be downloaded by running:
-```bash
-singularity pull docker://rknop/roman-snpit-env:cuda-dev 
-```
-on Mar 10, 2026, this was taking 85 mins to download.
+Run a container with:
 
 ```bash
-singularity run --nv /data/snpit/roman-snpit-env-cuda-dev-0.1.41.sif /bin/bash
+singularity run --nv /data/snpit/roman-snpit-env-cuda-dev-0.1.46.sif /bin/bash
 ```
+
+where you might replace `0.1.46` with a newer version.
 
 There is also an example of this in https://roman-supernova-pit.github.io/phrosty/usage.html "Run the container" section.
 
