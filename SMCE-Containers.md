@@ -131,7 +131,7 @@ In this second session on the `mem-med` node, run:
 APPTAINER_TMPDIR=/dev/shm apptainer pull <imagename>.sif <imagelocation>
 ```
 
-where `<imagename>.sif` is where the singularity image is written.  If you're doing this for yourself, put it where you're want it.  If you're doing this for the PIT, then you will want `<imagename>.sif` to be one of:
+where `<imagename>.sif` is where the singularity image is written.  If you're doing this for yourself, put it where you want it.  If you're doing this for the PIT, then you will want `<imagename>.sif` to be one of:
 
 * `/data/snpit/roman-snpit-env-cpu-x.y.z.sif`
 * `/data/snpit/roman-snpit-env-cpu-dev-x.y.z.sif`
