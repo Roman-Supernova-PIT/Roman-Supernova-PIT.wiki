@@ -141,7 +141,7 @@ where `<imagename>.sif` is where the singularity image is written.  If you're do
 
 `x.y.z` is the current version of the image.  To figure out what's current look at the `environment` github repo and (ROB DOCUMENT).
 
-
+**When you're done**, make sure to log out of both terminals that are logged into the node you salloced, and run `squeue --me` to make sure you don't still have a node allocated.  Otherwise, you'll sit there and keep the node locked up for all time.
 
 ### Singularity and GPUs (older notes)
 
