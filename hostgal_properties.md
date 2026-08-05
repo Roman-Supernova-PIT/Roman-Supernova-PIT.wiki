@@ -9,6 +9,7 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
   { 'meta': { 
                      'provenance_id': UUID,                 # Provenance of this photometry
                      'diaobject_id': UUID,                  # Object this is photometry for
+                     'image_id_array': array of image_ids   # The image_ids associated with the images used to obtain the host photometry
                      'LSST_data': bool                      # Whether LSST data was included in the fit
                      'redshift_prior': str                  # Indicates whether the redshift is fixed, and if not, what redshift prior is used
                      'SFR_model': str                       # Which star formation history is used
@@ -35,9 +36,9 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
                      'redshift': float                      # either a fixed redshift value, or fit redshift associated with 'redshift_prior'
                      'redshift_err_high': float             # upper 1-sigma error on redshift
                      'redshift_err_low': float              # lower 1-sigma error on redshift 
-                     'SFR': float                           # Star formation rate associated with 'SFR_model' model (in M_dot per yr)
-                     'SFR_err_high': float                  # upper 1-sigma error on SFR
-                     'SFR_err_low': float                   # lower 1-sigma error on SFR
+                     'sSFR': float                          # Specific star formation rate associated with 'SFR_model' model (in M_dot per yr)
+                     'sSFR_err_high': float                 # upper 1-sigma error on sSFR
+                     'sSFR_err_low': float                  # lower 1-sigma error on sSFR
                      'logAGNtau': float.                    # log AGN optical depth 
                      'logAGNtau_err_high': float            # upper 1-sigma error on logAGNtau
                      'logAGNtau_err_low': float             # lower 1-sigma error on logAGNtau
