@@ -40,7 +40,7 @@ The following are required fields.  There may be additional fields to this.
 
 ## Data
 
-**Stored in memory as an Astropy QTable (cf: `snappl/lightcurve.py::Lightcurve`, the `lightcurve` property).
+**Stored in memory as an Astropy QTable (cf: `snappl/lightcurve.py::Lightcurve`, the `lightcurve` property).**
 
 **Written to disk as a parquet file.**
 
