@@ -1,4 +1,4 @@
-OVERVIEW
+Overview
 ========
 
 All of this assumes all codes are running in database mode, as it's for our pipeline.
@@ -15,7 +15,7 @@ be using provenance tags and processes rather than provenance IDs.
 Many of the codes below will have additional options that can be specified on the command-line, but that are better specified in a config
 file.  This may include options for which PSF we're using, etc.
 
-DATABASE
+Database
 ========
 
 Below, "database" includes two things: (1) the PostgreSQL relational database that stores our tables, and (2) a collection of files, whose
@@ -24,9 +24,11 @@ locations are tracked by the PostgreSQL tables.
 All interaction with the database happens through snappl.  Snappl also handles some non-database things.  For instance, if you use snappl for reading all Images, then you probably don't need to change *any* code to read database and non-database images, you just pass a different command-line option for the "image collection".  snappl should also generally be used to save lightcurve files, both database and
 non-database.
 
+Photometry
+==========
 
-SIDECAR
-=======
+sidecar
+-------
 
 Difference imaging and transient finding.
 
@@ -49,8 +51,8 @@ Provenances:
    * (Output) a DiaSource provenance
 
 
-PHROSTY
-=======
+phrosty
+-------
 
 Difference imaging lightcurve
 
@@ -83,8 +85,8 @@ Provenances:
    * (Output) a Lightcurve provenance
 
 
-CAMPARI
-=======
+campari
+-------
 
 Scene modelling lightcurves
 
@@ -111,3 +113,9 @@ Provenances:
   * (Input) a diaobject_position provenance
   * (Input) an Image provenance
   * (Output) a Lightcurve provenance
+
+Spectroscopy
+============
+
+Characterization
+================
