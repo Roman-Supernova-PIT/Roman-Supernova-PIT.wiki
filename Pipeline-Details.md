@@ -30,13 +30,13 @@ Photometry
 sidecar
 -------
 
-Difference imaging and transient finding.
+Transient identification via difference imaging.
 
 Triggered by:
-   * New science image(s) available
+   * New science image(s) becoming available
    * Manually
 
-Inputs: two L2 images, a science image and a template image (is there anything else)
+Inputs: two L2 images, a science image, and a template image
 
 Database Outputs:
    * DiaObject records in the database
@@ -54,30 +54,29 @@ Provenances:
 phrosty
 -------
 
-Difference imaging lightcurve
+Lightcurves via difference imaging
 
 Triggered by:
-   * New DiaObject either from sidecar, or that was saved from an external source (e.g. RAPID)
+   * New DiaObject either from sidecar an external source (e.g. RAPID)
       --> or maybe not, maybe we only want to do this once there are enough images covering a new DiaObject
    * "Enough" new DiaSource for an existing DiaObject.
    * "Enough" new images that include existing DiaObjects.
-      [TOOD: think about provenances and incrementally built lightcurves]
+      [TODD: think about provenances and incrementally built lightcurves]
    * Manually
 
 Inputs:
    * DiaObject ID (this is enough to specify ra and dec)
    * List of database Image ids for science, another list for template, using the phrosty-defined CSV file format.
-       [TODO, write the code that generates this list from the database!]
+       [TODO: write the code that generates this list from the database!]
    * Band
 
-Databse Outputs:
+Database Outputs:
    * Lightcurve record saved to the database (both table record and file)
    * diaobject_position record saved to the database
 
 Dev Storage Outputs:
-   * Difference images
+   * Decorrelated difference images (stamps)
    * PSFs
-   * what else?
 
 Provenances:
    * (Input) a DiaObject provenance
@@ -88,7 +87,7 @@ Provenances:
 campari
 -------
 
-Scene modelling lightcurves
+Lightcurves via scene modeling
 
 Triggered by:
    * New diaobject_position records
@@ -99,14 +98,14 @@ Inputs:
      ra/dec. Not sure how fully it's all implemented in Campari yet)
    * List of L2 images ids for science, another for template
       -or-
-     Date ranges for science and template, can then get images from the databse [is this true, Cole?]
+     Date ranges for science and template, can then get images from the database [is this true, Cole?]
    * Band
 
 Database Outputs:
    * Lightcurve record saved to the database (both table record and file)
 
 Dev Storage Outputs:
-   * What are we saving for diagonstic purposes from campari?
+   * What are we saving for diagnostic purposes from campari?
 
 Provenances:
   * (Input) a DiaObject provenance
