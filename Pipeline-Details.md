@@ -1,127 +1,113 @@
-# Overview 
+OVERVIEW
+========
 
-![SN-PIT-Pipeline.pdf](https://github.com/user-attachments/files/22297811/SN-PIT-Pipeline.pdf)
+All of this assumes all codes are running in database mode, as it's for our pipeline.
 
-*Note:* spectroscopy needs to be after phrosty since that will provide RA & Decs that are derived from multiple observations and not a single low S/N initial detection that sidecar will use to initially populate our database.
+"Inputs" are the things that the orchestration will need to supply to the code so it can run.
 
-# Utilities
+"Database Outputs" are our data products saved to the database.
 
-## Databases
-What are these used for (a high level sentence)
-* Owner: Rob Knop
-* Inputs:
-* Outputs:
-* Data Products: 
-* Repo: 
-* PyPI name:
-* Documentation:
-* Paper(s):
+"Dev Storage Outputs" are intermediate files we might want to save for diagnostic purposes, but we don't intend to be part of the "data  products" that we'll keep forever.
 
-## Environment and Computer Hardware
-What are these used for (a high level sentence)
-* Owner: Ben Rose
-* Inputs:
-* Outputs:
-* ~~Data Products:~~
-* Repo: 
-* PyPI name:
-* Documentation:
-* Paper(s):
+"Provenances", both input and output, will all need to be supplied either by config, or by the orchestration manager. Probably this will
+be using provenance tags and processes rather than provenance IDs.
 
-## snpit_utils
-What are these used for (a high level sentence)
-* Owner: Rob Knop
-* Inputs:
-* Outputs:
-* Data Products: 
-* Repo: 
-* PyPI name:
-* Documentation:
-* Paper(s):
+Many of the codes below will have additional options that can be specified on the command-line, but that are better specified in a config
+file.  This may include options for which PSF we're using, etc.
 
-## make_catalogs
-What are these used for (a high level sentence)
-* Owner: 
-* Inputs:
-* Outputs:
-* Data Products: 
-* Repo: 
-* PyPI name:
-* Documentation:
-* Paper(s):
+DATABASE
+========
+
+Below, "database" includes two things: (1) the PostgreSQL relational database that stores our tables, and (2) a collection of files, whose
+locations are tracked by the PostgreSQL tables.
+
+All interaction with the database happens through snappl.  Snappl also handles some non-database things.  For instance, if you use snappl for reading all Images, then you probably don't need to change *any* code to read database and non-database images, you just pass a different command-line option for the "image collection".  snappl should also generally be used to save lightcurve files, both database and
+non-database.
 
 
-# Calibration
+SIDECAR
+=======
 
-## Pixel level
-What are these used for (a high level sentence)
-* Owner:
-* Inputs:
-* Outputs:
-* Repo: 
-* PyPI name:
-* Documentation:
-* Paper(s):
+Difference imaging and transient finding.
 
-## Catalog level
-What are these used for (a high level sentence)
-* Owner:
-* Inputs:
-* Outputs:
-* Repo: 
-* PyPI name:
-* Documentation:
-* Paper(s):
+Triggered by:
+   * New science image(s) available
+   * Manually
 
+Inputs: two L2 images, a science image and a template image (is there anything else)
 
-# Photometry
+Database Outputs:
+   * DiaObject records in the database
+   * (Not implemented yet) DiaSource records in the database
 
-## snappl
-What is this used for (a high level sentence)
-* Owner: Rob Knop
-* Inputs:
-* Outputs:
-* Data Products: 
-* Repo: 
-* PyPI name:
-* Documentation:
-* Paper(s):
+Dev Storage Outputs:
+   * Are we going to keep anything?  The difference images?
+
+Provenances:
+   * (Input) an Image provenance
+   * (Output) a DiaObject provenance [thought required]
+   * (Output) a DiaSource provenance
 
 
-## sidecar
-What is this used for (a high level sentence)
-* Owner: MWV
-* Inputs:
-* Outputs:
-* Data Products: 
-* Repo: 
-* PyPI name:
-* Documentation:
-* Paper(s):
+PHROSTY
+=======
 
-## phrosty
-What is this used for (a high level sentence)
-* Owner: Lauren Aldoroty
-* Inputs:
-* Outputs:
-* Data Products: Diff Images 
-* Repo: 
-* PyPI name:
-* Documentation:
-* Paper(s):
+Difference imaging lightcurve
 
-## campari
-What is this used for (a high level sentence)
-* Owner: Cole Meldorf
-* Inputs:
-* Outputs:
-* Data Products: na
-* Repo: 
-* PyPI name:
-* Documentation:
-* Paper(s):
+Triggered by:
+   * New DiaObject either from sidecar, or that was saved from an external source (e.g. RAPID)
+      --> or maybe not, maybe we only want to do this once there are enough images covering a new DiaObject
+   * "Enough" new DiaSource for an existing DiaObject.
+   * "Enough" new images that include existing DiaObjects.
+      [TOOD: think about provenances and incrementally built lightcurves]
+   * Manually
+
+Inputs:
+   * DiaObject ID (this is enough to specify ra and dec)
+   * List of database Image ids for science, another list for template, using the phrosty-defined CSV file format.
+       [TODO, write the code that generates this list from the database!]
+   * Band
+
+Databse Outputs:
+   * Lightcurve record saved to the database (both table record and file)
+   * diaobject_position record saved to the database
+
+Dev Storage Outputs:
+   * Difference images
+   * PSFs
+   * what else?
+
+Provenances:
+   * (Input) a DiaObject provenance
+   * (Input) an Image provenance
+   * (Output) a Lightcurve provenance
 
 
-## Characterization
+CAMPARI
+=======
 
-[[Pipeline Details - Characterization]]
+Scene modelling lightcurves
+
+Triggered by:
+   * New diaobject_position records
+   * Manually
+
+Inputs:
+   * DiaObject ID (this, together with diaobject_position, is enough to get
+     ra/dec. Not sure how fully it's all implemented in Campari yet)
+   * List of L2 images ids for science, another for template
+      -or-
+     Date ranges for science and template, can then get images from the databse [is this true, Cole?]
+   * Band
+
+Database Outputs:
+   * Lightcurve record saved to the database (both table record and file)
+
+Dev Storage Outputs:
+   * What are we saving for diagonstic purposes from campari?
+
+Provenances:
+  * (Input) a DiaObject provenance
+  * (Input) a diaobject_position provenance
+  * (Input) an Image provenance
+  * (Output) a Lightcurve provenance
