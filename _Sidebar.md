@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Computing Resources]]
+    * [[Using our environments]]
     * [[Computing Needs In Production]]
     * [[NASA SMDC (AWS)]]
         * [[SMCE Containers]]
