@@ -42,6 +42,10 @@
 |:--------|:------|:----------|:----------------|:-----|
 | Midway 2 | |  | Rick Kessler | SCC Survey Variations |
 | Midway 2 | | `$SNANA_ROMAN_USERS/brose3/roman`, `$PIPPIN_OUTPUT/PIPPIN_ROMAN_TRANS/`| Ben Rose | Hourglass | 
+| NERSC | | `/global/cfs/cdirs/m4385/Sundial` | Jillian Paulin | Sundial | 
+| Midway 2 | | `$PIPPIN_OUTPUT/JP_JUN24_SUNDIAL` | Jillian Paulin | Sundial | 
+| SMDC | | `/data/snpit/sundial` | Jillian Paulin | Sundial | 
+
 
 ### TVAC data
 
