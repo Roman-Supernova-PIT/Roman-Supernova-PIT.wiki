@@ -115,8 +115,195 @@ Provenances:
   * (Input) an Image provenance
   * (Output) a Lightcurve provenance
 
-Spectroscopy
+# Spectroscopy
 ============
+
+snpit_spec_pipeline
+-------
+
+Pipeline orchestration.
+
+**Triggered by: N/A**
+
+**Inputs:**
+* YAML config/Dict/Dataclass
+* Per-target dither FITS/ASDF
+* Sky FITS
+
+**Database Outputs: N/A**
+
+**Dev Storage Outputs: N/A**
+
+**Provenances: N/A**
+
+---
+
+snpit_spec_wcsalign
+-------
+
+WCS alignment for L2 images.
+
+**Triggered by:**
+
+**Inputs:**
+* L2 images (all 18 SCA) (FITS/ASDF)
+* Reference catalog
+
+**Database Outputs:**
+
+**Dev Storage Outputs:**
+* WCS aligned exposure (same format)
+
+**Provenances:**
+
+---
+
+snpit_spec_background
+-------
+
+Sky background subtraction for L2 images.
+
+**Triggered by:**
+
+**Inputs:**
+* L2 image (FITS/ASDF)
+* Sky model FITS
+
+**Database Outputs:**
+
+**Dev Storage Outputs:**
+* Sky-subtracted exposure (same format)
+* `*_debug.fits`
+
+**Provenances:**
+
+---
+
+snpit_spec_hostsub
+-------
+
+Host galaxy contamination subtraction.
+
+**Triggered by:**
+
+**Inputs:**
+* WCS-aligned, background-subtracted L2 images
+* SN/host/contam (RA, Dec)
+
+**Database Outputs:**
+
+**Dev Storage Outputs:**
+* `*_hostsub` cutout image
+* `*_snonly` FITS
+* `*_contammodel` FITS
+* `HostSubtractionResults`
+
+**Provenances:**
+
+---
+
+snpit_spec_extract
+-------
+
+1D spectral extraction and dither combination.
+
+**Triggered by:**
+
+**Inputs:**
+* Calibrated 2D spectral cutout
+* Target (RA, Dec)
+
+**Database Outputs:**
+
+**Dev Storage Outputs:**
+* `*_combined_x1d.ecsv` (wavelength, flux, var)
+* Per-dither `*_x1d.ecsv`
+* `ExtractionResults`
+
+**Provenances:**
+
+---
+
+roman_wfss (flux-cube reconstruction mode)
+-------
+
+Wide-field slitless spectroscopy host subtraction and flux-cube reconstruction.
+
+**Triggered by:**
+
+**Inputs:**
+* WCS-aligned, background-subtracted L2 images
+* Seg-map
+* Target IDs
+* *(Optional)* Prior direct-imaging
+
+**Database Outputs:**
+
+**Dev Storage Outputs:**
+* Flux-cube FITS
+
+**Provenances:**
+
+---
+
+roman_wfss (point source extraction mode)
+-------
+
+Wide-field slitless spectroscopy 1D point-source extraction via linear modeling.
+
+**Triggered by:**
+
+**Inputs:**
+* WCS-aligned, background-subtracted L2 images
+* Seg-map
+* Target (Ra, Dec)
+
+**Database Outputs:**
+
+**Dev Storage Outputs:**
+* 1D flux vector
+
+**Provenances:**
+
+---
+
+roman_wfss (flux-cube projection mode)
+-------
+
+Forward-simulation of dispersed 2D detector images.
+
+**Triggered by:**
+
+**Inputs:**
+* 3D flux cube
+* Direct image
+* Seg-map
+
+**Database Outputs:**
+
+**Dev Storage Outputs:**
+* Dispersed 2D image FITS
+
+**Provenances:**
+
+---
+
+snpit_spec_utils
+-------
+
+Core helper library and data structures.
+
+**Triggered by: N/A**
+
+**Inputs: N/A**
+* *(Library only -- imported)*
+
+**Database Outputs: N/A**
+
+**Dev Storage Outputs: N/A**
+
+**Provenances: N/A**
+
 
 Characterization
 ================
