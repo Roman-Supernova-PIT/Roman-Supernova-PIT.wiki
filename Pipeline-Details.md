@@ -307,3 +307,30 @@ Core helper library and data structures.
 
 Characterization
 ================
+
+Martini
+
+Strider
+
+Frankenblast
+
+SALT LC fits
+
+SCONE
+
+PARSNIP
+
+External Data communication -- 
+
+RAILS photo-z
+
+Selecting zHD
+
+Host spec
+
+spec standardization - 
+
+--
+outside the pipeline includes: salt, scone, parsnip, & others ... 
+--
+
