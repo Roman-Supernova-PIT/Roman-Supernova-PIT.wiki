@@ -1,0 +1,9 @@
+Build the database on a Debian image that will get security updates throughout Roman operations (the latest LTS, Trixie, has security support through 2031 and extended support till 2035), so we don't have to worry about upgrading to a whole new version of Debian, just doing live security patches. We will also pick a version of postgres (the version that's in that Debian) and stick with it. If needed we can upgraded the version of `PostgreSQL`, and that's usually painless, but we will plan ahead to not to have to do that.
+
+As such, barring something unforeseen, it's just a matter of either putting in a process to every week do `apt-get update`, `apt-get upgrade`, and maybe `apt-get dist-upgrade`.  We will coordinate so that we have a pause in the pipeline so that we can reboot (as often you need to because the kernel version gets updated). Backups to include a combination of regular `pgdump` and/or filesystem duplications.
+
+These updates should be automated as much as possible, but the coordination will require personal. The current database team is Rob Knop, Lauren Aldoroty, and Maria Acevedo.
+
+We will use ECS Fargate for the database (https://medium.com/@akhilgangwar/host-postgresql-on-ecs-fargate-spot-using-aws-secrets-manager-aws-nlb-and-efs-af51244f831a). If scaling becomes hard to manage, this could be an ec2 instance with 8 CPUs, and RAM optimized (such as r5a.2xlarge). We also need an EFS that can scale up to at least 1TB. 
+
+We will also have a "web" front end to the database. This will be a local web server available in the VPC only. Something like an EC2 m5a.xlarge or m5a.2xlarge instance is sufficient. 
