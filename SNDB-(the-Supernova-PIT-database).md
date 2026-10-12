@@ -4,6 +4,6 @@ As such, barring something unforeseen, it's just a matter of either putting in a
 
 These updates should be automated as much as possible, but the coordination will require personal. The current database team is Rob Knop, Lauren Aldoroty, and Maria Acevedo.
 
-We will use ECS Fargate for the database (https://medium.com/@akhilgangwar/host-postgresql-on-ecs-fargate-spot-using-aws-secrets-manager-aws-nlb-and-efs-af51244f831a). If scaling becomes hard to manage, this could be an ec2 instance with 8 CPUs, and RAM optimized (such as r5a.2xlarge). We also need an EFS that can scale up to at least 1TB. 
+We will use ECS for the database. This could be an ec2 instance with 8 CPUs, and RAM optimized (such as r5a.2xlarge). We also need an EFS that can scale up to at least 1TB. Looked at ECS-Fargate (https://medium.com/@akhilgangwar/host-postgresql-on-ecs-fargate-spot-using-aws-secrets-manager-aws-nlb-and-efs-af51244f831a) but this needs a load balancer in-front of the instances and we are already going to have a web server for API access (rather than direct SQL queries). Unless needed, this feels redundant.
 
 We will also have a "web" front end to the database. This will be a local web server available in the VPC only. Something like an EC2 m5a.xlarge or m5a.2xlarge instance is sufficient. 
