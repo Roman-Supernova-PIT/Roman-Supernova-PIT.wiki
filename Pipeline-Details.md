@@ -45,7 +45,12 @@ Database Outputs:
    * (Not implemented yet) DiaSource records in the database
 
 Dev Storage Outputs:
-   * Are we going to keep anything?  The difference images?
+   * Decorrelated difference image (decorr_diff_*.fits)
+   * Decorrelated PSF (decorr_psf_*.fits)
+   * Difference image (diff*_.fits)
+   * Score image (score_*.fits)
+   * Detections (NEEDS MORE DETAIL TO DIFFERENTIATE FROM score_detection*) (detection_*.ecsv)
+   * Detection scores (NEEDS MORE DETAIL TO DIFFERENTIATE FROM detction_*) (score_detection_*.ecsv)
 
 Provenances:
    * (Input) an Image provenance
@@ -96,18 +101,23 @@ phrosty
 Lightcurves via difference imaging
 
 Triggered by:
-   * New DiaObject either from sidecar an external source (e.g. RAPID)
-      --> or maybe not, maybe we only want to do this once there are enough images covering a new DiaObject
-   * "Enough" new DiaSource for an existing DiaObject.
-   * "Enough" new images that include existing DiaObjects.
-      [TODD: think about provenances and incrementally built lightcurves]
+   * New DiaObject either from sidecar (min. 2 detections, any epoch/filter) an external source (e.g. RAPID)
+   * One new image that includes the existing DiaObject
+   * "Completion" of observations for a given DiaObject
    * Manually
 
+See [the documentation](https://roman-supernova-pit.github.io/phrosty/usage.html#phrosty-functionality) for API details. 
+
 Inputs:
-   * DiaObject ID (this is enough to specify ra and dec)
+   * `--oid`: Object name/DiaObject ID 
    * List of database Image ids for science, another list for template, using the phrosty-defined CSV file format.
        [TODO: write the code that generates this list from the database!]
-   * Band
+   * `-b`: Band
+   * `-r: RA
+   * `-d`: Dec
+   * `-s`: List of science images in a csv with header `path observation_id sca mjd band`.
+   * `-t`: List of template images in a csv with header `path observation_id sca mjd band`. 
+   * `--base-path`: Parent path for ``--template-path`` and ``--science-path``.
 
 Database Outputs:
    * Lightcurve record saved to the database (both table record and file)
@@ -122,6 +132,19 @@ Provenances:
    * (Input) an Image provenance
    * (Output) a Lightcurve provenance
 
+
+Sample API for an ASDF file:
+```
+SNPIT_CONFIG=/Users/laldorot/Documents/phrosty_workingdir/phrosty_config_local.yaml  \
+python phrosty/pipeline.py \
+--oid 11 \
+-b J129 \
+-r 9.366435 \
+-d -43.958825 \
+--base-path /Users/laldorot/Documents/phrosty_workingdir/ \
+-t phrosty/tests/11_instances_templates_1.csv \
+-s phrosty/tests/11_instances_science_2.csv \
+```
 
 campari
 -------
