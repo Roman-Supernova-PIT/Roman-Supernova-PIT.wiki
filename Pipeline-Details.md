@@ -113,7 +113,7 @@ Inputs:
    * List of database Image ids for science, another list for template, using the phrosty-defined CSV file format.
        [TODO: write the code that generates this list from the database!]
    * `-b`: Band
-   * `-r: RA
+   * `-r`: RA
    * `-d`: Dec
    * `-s`: List of science images in a csv with header `path observation_id sca mjd band`.
    * `-t`: List of template images in a csv with header `path observation_id sca mjd band`. 
