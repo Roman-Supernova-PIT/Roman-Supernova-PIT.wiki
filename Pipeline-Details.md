@@ -103,7 +103,7 @@ Lightcurves via difference imaging
 Triggered by:
    * New DiaObject either from sidecar (min. 2 detections, any epoch/filter) an external source (e.g. RAPID)
    * One new image that includes the existing DiaObject
-   * "Completion" of observations for a given DiaObject
+   * "Completion" of observations for a given DiaObject (need to define "completion"--maybe _N_ consecutive observations with S/N < _x_?) (the complete LC run will yield the updated positions that are passed to campari).
    * Manually
 
 See [the documentation](https://roman-supernova-pit.github.io/phrosty/usage.html#phrosty-functionality) for API details. 
@@ -124,8 +124,19 @@ Database Outputs:
    * diaobject_position record saved to the database
 
 Dev Storage Outputs:
-   * Decorrelated difference images (stamps)
-   * PSFs
+   * Decorrelated difference image (full frame and stamp; *.fits)
+   * Decorrelated PSFs (*.fits)
+   * "Zeropoint image" (Decorrelated and sky-subtracted science image; full frame and stamp; *.fits)
+   * Variance image (full frame and stamp; *.fits)
+   * If "keep_intermediate" is toggled on:
+      * Sky-subtracted images (*.fits)
+      * Detection mask (*.fits)
+      * Input PSFs (*.fits)
+      * Aligned template variance image (*.fits)
+      * Cross-convolved science image (*.fits)
+      * Cross-convolved template image (*.fits)
+      * Difference image (*.fits)
+      * Decorrelation kernel (*.fits)
 
 Provenances:
    * (Input) a DiaObject provenance
