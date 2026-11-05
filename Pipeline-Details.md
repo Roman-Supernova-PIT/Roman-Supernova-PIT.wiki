@@ -52,6 +52,45 @@ Provenances:
    * (Output) a DiaObject provenance [thought required]
    * (Output) a DiaSource provenance
 
+Command inputs:
+   * `--config`: Path to the sidecar config file.
+   * `--image-collection`: For now, this should always be "manual_rdm".
+   * `--base-path`: Parent path for ``--template-path`` and ``--science-path``.
+   * `--template-path`: Path to template image, relative to ``--base-path``.
+   * `--science-path`: Path to science image, relative to ``--base-path``.
+   * `--psf-type`: Right now, use "gaussian". Also accepted (and can be used for real Roman images): "STPSF".
+   * `--backend4subtract`: Use "numpy".
+   * `--no-reject-known-stars`: Pending details from MWV.
+   * `--temp-dir`: Directory to write temporary files.
+   * `--output-dir`: Directory to write files for keeps. 
+
+Example call from AWS:
+```
+        "Command": [
+          "python",
+          "/opt/venv/lib/python3.11/site-packages/sidecar/pipeline.py",
+          "--config",
+          "/sidecar/config/sidecar_config.yaml",
+          "--image-collection",
+          "manual_rdm",
+          "--base-path",
+          "/snpit-dev/input_data/output_images_SCAx2_ZYJH_40day/",
+          "--template-path",
+          "SNPIT_VISIT606900033_WFI01_F106_L2.asdf",
+          "--science-path",
+          "SNPIT_VISIT602000033_WFI01_F106_L2.asdf",
+          "--psf-type",
+          "gaussian",
+          "--backend4subtract",
+          "numpy",
+          "--no-reject-known-stars",
+          "--temp-dir",
+          "/snpit-dev/dev_storage/sidecar_out/",
+          "--output-dir",
+          "/snpit-dev/temp_dir/"
+        ]
+```
+
 
 phrosty
 -------
