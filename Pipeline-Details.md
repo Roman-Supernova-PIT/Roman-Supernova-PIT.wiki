@@ -60,7 +60,6 @@ Command inputs:
    * `--science-path`: Path to science image, relative to ``--base-path``.
    * `--psf-type`: Right now, use "gaussian". Also accepted (and can be used for real Roman images): "STPSF".
    * `--backend4subtract`: Use "numpy".
-   * `--no-reject-known-stars`: Pending details from MWV.
    * `--temp-dir`: Directory to write temporary files.
    * `--output-dir`: Directory to write files for keeps. 
 
