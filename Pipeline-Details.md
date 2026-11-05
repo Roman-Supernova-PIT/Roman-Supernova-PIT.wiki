@@ -82,7 +82,6 @@ Example call from AWS:
           "gaussian",
           "--backend4subtract",
           "numpy",
-          "--no-reject-known-stars",
           "--temp-dir",
           "/snpit-dev/dev_storage/sidecar_out/",
           "--output-dir",
