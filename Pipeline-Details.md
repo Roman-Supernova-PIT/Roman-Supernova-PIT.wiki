@@ -201,9 +201,8 @@ python campari/pipeline.py \
 -f J129 \
 --ra 9.366435 \
 --dec -43.958825 \
---base-path /Users/laldorot/Documents/phrosty_workingdir/ \
--t phrosty/tests/11_instances_templates_1.csv \
--s phrosty/tests/11_instances_science_2.csv \
+--bp /Users/laldorot/Documents/phrosty_workingdir/ \
+-i phrosty/tests/11_instances_science_2.csv \
 ```
 
 
