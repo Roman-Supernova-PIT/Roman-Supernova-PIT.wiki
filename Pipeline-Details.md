@@ -428,6 +428,15 @@ Strider
 Frankenblast
 
 **Inputs**
+* galID
+* field (wide or deep)
+* RA
+* Dec
+* magnitudes
+* magerrs
+* LSST_data (True or False whether LSST photometry is included)
+* subaru_data (True or False whether subaru photometry is included)
+* redshift (can be None if unknown)
 
 **Outputs**
 * .h5 file with posteriors
