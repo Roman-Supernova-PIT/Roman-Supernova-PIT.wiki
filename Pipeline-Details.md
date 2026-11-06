@@ -174,20 +174,11 @@ Inputs:
         If only one entry per line, it will be interpreted as a file path to an image relative to the base path.
    * `--ra`: RA
    * `--dec`: Dec
-   * `--start`: Start date of the transient, MJD
+   * `--start`: Start date of the transient, MJD. Only necessary if this can't be fetched from the Diaobject
    * `--bp`: base path, images are searched for relative to this
    * `--name`: Diaobject name
    * `--diaobject-id` Diaobject id
 
-
-   * DiaObject ID (this, together with diaobject_position, is enough to get
-     ra/dec. Not sure how fully it's all implemented in Campari yet)
-     -or-
-     ra/dec passed along with transient start / end date.
-
-   * List of L2 images, along with a transient start and end date, which can be provided manually or fetched from the Diaobject
-     Date ranges for science and template, can then get images from the database 
-   * Band
 
 Database Outputs:
    * Lightcurve record saved to the database (both table record and file)
