@@ -165,6 +165,21 @@ Triggered by:
    * Manually
 
 Inputs:
+   Always needed:
+   * `-f`: filter
+   * `-p`: a path with images to glob, OR
+   * `-i`: File with list of images. This can come in several formats. If each line has three entries separated by commas, 
+        they will be interpreted as Pointing, SCA, band, and campari will look up the images in the 
+        desired image collection. If each line has two entries, they will be interpreted as Pointing, SCA.
+        If only one entry per line, it will be interpreted as a file path to an image relative to the base path.
+   * `--ra`: RA
+   * `--dec`: Dec
+   * `--start`: Start date of the transient, MJD
+   * `--bp`: base path, images are searched for relative to this
+   * `--name`: Diaobject name
+   * `--diaobject-id` Diaobject id
+
+
    * DiaObject ID (this, together with diaobject_position, is enough to get
      ra/dec. Not sure how fully it's all implemented in Campari yet)
      -or-
