@@ -50,7 +50,7 @@ Dev Storage Outputs:
    * Difference image (diff*_.fits)
    * Score image (score_*.fits)
    * Detections (NEEDS MORE DETAIL TO DIFFERENTIATE FROM score_detection*) (detection_*.ecsv)
-   * Detection scores (NEEDS MORE DETAIL TO DIFFERENTIATE FROM detction_*) (score_detection_*.ecsv)
+   * Detection scores (NEEDS MORE DETAIL TO DIFFERENTIATE FROM detction*) (score_detection_*.ecsv)
 
 Provenances:
    * (Input) an Image provenance
