@@ -445,7 +445,7 @@ Frankenblast
 * parquet file with meta and data including median and 1- 2- and 3-sigma ranges for:
     * log host mass
     * redshift (sometimes None if not fit)
-    * log Z-sol
+    * log solar metallicity
     * Av
     * Tau (e-folding time)
     * age 
