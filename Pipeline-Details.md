@@ -400,6 +400,17 @@ Characterization
 ================
 
 Martini
+**Inputs**
+* RA
+* Dec
+* Galaxy Catalog including:
+    * Semi-major and semi-minor axis for APA method
+    * Ellipse coefficients for GE method
+**Returns**
+* Galaxy catalog sorted by dDLR with additional columns:
+    * Seperation
+    * DLR
+    * dDLR
 
 Strider
 
