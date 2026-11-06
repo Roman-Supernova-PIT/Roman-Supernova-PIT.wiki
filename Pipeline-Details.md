@@ -400,6 +400,7 @@ Characterization
 ================
 
 Martini
+
 **Inputs**
 * RA
 * Dec
@@ -413,6 +414,7 @@ Martini
     * dDLR
 
 Strider
+
 **Inputs**
 * Wavelength
 * Flux (wavelength, visit)
