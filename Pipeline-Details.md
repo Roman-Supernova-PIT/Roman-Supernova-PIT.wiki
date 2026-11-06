@@ -110,8 +110,6 @@ See [the documentation](https://roman-supernova-pit.github.io/phrosty/usage.html
 
 Inputs:
    * `--oid`: Object name/DiaObject ID 
-   * List of database Image ids for science, another list for template, using the phrosty-defined CSV file format.
-       [TODO: write the code that generates this list from the database!]
    * `-b`: Band
    * `-r`: RA
    * `-d`: Dec
