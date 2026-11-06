@@ -170,8 +170,7 @@ Inputs:
      -or-
      ra/dec passed along with transient start / end date.
 
-   * List of L2 images ids for science, another for template
-      -or-
+   * List of L2 images, along with a transient start and end date, which can be provided manually or fetched from the Diaobject
      Date ranges for science and template, can then get images from the database 
    * Band
 
@@ -187,6 +186,20 @@ Provenances:
   * (Input) a diaobject_position provenance
   * (Input) an Image provenance
   * (Output) a Lightcurve provenance
+
+
+Sample API for an ASDF file, running on East1:
+```
+SNPIT_CONFIG="/home/cfmeldorf/packages/campari/examples/East1/campari_config_test.yaml \
+python campari/pipeline.py \
+-f J129 \
+--ra 9.366435 \
+--dec -43.958825 \
+--base-path /Users/laldorot/Documents/phrosty_workingdir/ \
+-t phrosty/tests/11_instances_templates_1.csv \
+-s phrosty/tests/11_instances_science_2.csv \
+```
+
 
 # Spectroscopy
 ============
