@@ -169,9 +169,12 @@ Triggered by:
 Inputs:
    * DiaObject ID (this, together with diaobject_position, is enough to get
      ra/dec. Not sure how fully it's all implemented in Campari yet)
+     -or-
+     ra/dec passed along with transient start / end date.
+
    * List of L2 images ids for science, another for template
       -or-
-     Date ranges for science and template, can then get images from the database [is this true, Cole?]
+     Date ranges for science and template, can then get images from the database 
    * Band
 
 Database Outputs:
@@ -179,6 +182,7 @@ Database Outputs:
 
 Dev Storage Outputs:
    * What are we saving for diagnostic purposes from campari?
+Cole's suggestion: Campari has the ability to save the final cutouts with images of both the transient, the modeled image, and the residuals. These might be worth saving for sanity checking sake. I can also save the entire model that was used to fit the image, which would mean the SN can be rerun with different weights essentially instantly if need be.
 
 Provenances:
   * (Input) a DiaObject provenance
