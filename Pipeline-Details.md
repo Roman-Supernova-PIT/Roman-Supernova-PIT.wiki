@@ -211,8 +211,11 @@ python campari/pipeline.py \
 
 Compute:
    * Runtime: Approximately 30 seconds per image used when using Gaussian PSFs. STPSFs, which are very slow, can balloon this.
+
    * CPUs: 1 (However, can be run in parallel for faster processing for small scale analyses.)
-   * GPUs: 1 (optional)
+
+   * GPUs: Not GPU enabled.
+
    * RAM: Peaks at about 0.6 GB, regardless of number of images in single threaded mode. 
 
 <img width="576" height="455" alt="image" src="https://github.com/user-attachments/assets/366578f4-0a18-426a-b4c0-1eac1176efe3" />
