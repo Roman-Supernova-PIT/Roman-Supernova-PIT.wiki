@@ -32,7 +32,7 @@ Photometry
 sidecar
 -------
 
-Transient identification via difference imaging.
+Summary: Transient identification via difference imaging.
 
 Triggered by:
    * New science image(s) becoming available
@@ -171,27 +171,13 @@ python phrosty/pipeline.py \
 campari
 -------
 
-Lightcurves via scene modeling
+Summary: Lightcurves via scene modeling
 
 Triggered by:
    * New diaobject_position records
    * Manually
 
-Inputs:
-   Always needed:
-   * `-f`: filter
-   * `-p`: a path with images to glob, OR
-   * `-i`: File with list of images. This can come in several formats. If each line has three entries separated by commas, 
-        they will be interpreted as Pointing, SCA, band, and campari will look up the images in the 
-        desired image collection. If each line has two entries, they will be interpreted as Pointing, SCA.
-        If only one entry per line, it will be interpreted as a file path to an image relative to the base path.
-   * `--ra`: RA
-   * `--dec`: Dec
-   * `--start`: Start date of the transient, MJD. Only necessary if this can't be fetched from the Diaobject
-   * `--bp`: base path, images are searched for relative to this
-   * `--name`: Diaobject name
-   * `--diaobject-id` Diaobject id
-
+Inputs (high-level): L2 images, RA, Dec, filter, object ID/name
 
 Database Outputs:
    * Lightcurve record saved to the database (both table record and file)
@@ -206,6 +192,20 @@ Provenances:
   * (Input) an Image provenance
   * (Output) a Lightcurve provenance
 
+Command line inputs:
+   Always needed:
+   * `-f`: filter
+   * `-p`: a path with images to glob, OR
+   * `-i`: File with list of images. This can come in several formats. If each line has three entries separated by commas, 
+        they will be interpreted as Pointing, SCA, band, and campari will look up the images in the 
+        desired image collection. If each line has two entries, they will be interpreted as Pointing, SCA.
+        If only one entry per line, it will be interpreted as a file path to an image relative to the base path.
+   * `--ra`: RA
+   * `--dec`: Dec
+   * `--start`: Start date of the transient, MJD. Only necessary if this can't be fetched from the Diaobject
+   * `--bp`: base path, images are searched for relative to this
+   * `--name`: Diaobject name
+   * `--diaobject-id` Diaobject id
 
 Sample API for an ASDF file, running on East1:
 ```
