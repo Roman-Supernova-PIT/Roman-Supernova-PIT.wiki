@@ -5,26 +5,20 @@ Overview
 
 All of this assumes all codes are running in database mode, as it's for our pipeline.
 
-"Inputs" are the things that the orchestration will need to supply to the code so it can run.
+"Inputs" are the things that the orchestration will need to supply to the code so it can run. You should list "high-level" inputs (e.g., "an L2 image, RA, Dec") as well as "command inputs", which describe each input into an actual command to run the code. Many of the codes below will have additional options that can be specified on the command-line, but that are better specified in a config file. This may include options for which PSF we're using, etc. You may be asked to move these sorts of things to a config file in the future.
 
-"Database Outputs" are our data products saved to the database.
+"Database Outputs" are our data products saved to the database. Questions about database outputs should be directed to Rob. 
 
-"Dev Storage Outputs" are intermediate files we might want to save for diagnostic purposes, but we don't intend to be part of the "data  products" that we'll keep forever.
+"Dev Storage Outputs" are intermediate files we might want to save for diagnostic purposes, but we don't intend to be part of the "data products" that we'll keep forever. e.g., difference images.
 
-"Provenances", both input and output, will all need to be supplied either by config, or by the orchestration manager. Probably this will
-be using provenance tags and processes rather than provenance IDs.
+"Provenances", both input and output, will all need to be supplied either by config, or by the orchestration manager. Probably this will be using provenance tags and processes rather than provenance IDs.
 
-Many of the codes below will have additional options that can be specified on the command-line, but that are better specified in a config
-file.  This may include options for which PSF we're using, etc.
+"Compute" describes your computing requirements: runtime, CPUs, and RAM. This can be approximate, but should be empirically supported (e.g., "when I run this interactively it takes a few minutes" is fine)
 
 Database
 ========
 
-Below, "database" includes two things: (1) the PostgreSQL relational database that stores our tables, and (2) a collection of files, whose
-locations are tracked by the PostgreSQL tables.
-
-All interaction with the database happens through snappl.  Snappl also handles some non-database things.  For instance, if you use snappl for reading all Images, then you probably don't need to change *any* code to read database and non-database images, you just pass a different command-line option for the "image collection".  snappl should also generally be used to save lightcurve files, both database and
-non-database.
+Below, "database" includes two things: (1) the PostgreSQL relational database that stores our tables, and (2) a collection of files, whose locations are tracked by the PostgreSQL tables.
 
 Photometry
 ==========
