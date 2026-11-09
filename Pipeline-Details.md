@@ -193,7 +193,6 @@ Provenances:
   * (Output) a Lightcurve provenance
 
 Command line inputs:
-   Always needed:
    * `-f`: filter
    * `-p`: a path with images to glob, OR
    * `-i`: File with list of images. This can come in several formats. If each line has three entries separated by commas, 
