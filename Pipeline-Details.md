@@ -3,7 +3,7 @@ Overview
 
 All of this assumes all codes are running in database mode, as it's for our pipeline. 
 
-All software to be delivered to the community should have its own independent documentation. See the ["narrative documentation"](https://roman-supernova-pit.github.io/package-template/docs.html) section of our packaging guidelines.
+All software to be delivered to the community should have its own independent documentation. See the ["narrative documentation"](https://roman-supernova-pit.github.io/package-template/docs.html) section of our packaging guidelines. For an example, see [the phrosty documentation](https://roman-supernova-pit.github.io/phrosty/).
 
 "Inputs" are the things that the orchestration will need to supply to the code so it can run. You should list "high-level" inputs (e.g., "an L2 image, RA, Dec") as well as "command inputs", which describe each input into an actual command to run the code. Many of the codes below will have additional options that can be specified on the command-line, but that are better specified in a config file. This may include options for which PSF we're using, etc. You may be asked to move these sorts of things to a config file in the future.
 
