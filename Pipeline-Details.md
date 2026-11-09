@@ -471,8 +471,3 @@ Selecting zHD
 Host spec
 
 spec standardization - 
-
---
-outside the pipeline includes: salt, scone, parsnip, & others ... 
---
-
