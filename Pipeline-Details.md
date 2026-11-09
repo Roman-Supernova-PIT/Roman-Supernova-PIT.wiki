@@ -114,14 +114,7 @@ Triggered by:
 
 See [the documentation](https://roman-supernova-pit.github.io/phrosty/usage.html#phrosty-functionality) for API details. 
 
-Inputs:
-   * `--oid`: Object name/DiaObject ID 
-   * `-b`: Band
-   * `-r`: RA
-   * `-d`: Dec
-   * `-s`: List of science images in a csv with header `path observation_id sca mjd band`.
-   * `-t`: List of template images in a csv with header `path observation_id sca mjd band`. 
-   * `--base-path`: Parent path for ``--template-path`` and ``--science-path``.
+Inputs (high-level): _x_ template images, _y_ science images, RA, Dec, band, object ID.
 
 Database Outputs:
    * Lightcurve record saved to the database (both table record and file)
@@ -152,6 +145,15 @@ Compute:
    * CPUs: 1
    * GPUs: 1 (optional)
    * RAM: x (one science/template pair)
+
+Command inputs:
+   * `--oid`: Object name/DiaObject ID 
+   * `-b`: Band
+   * `-r`: RA
+   * `-d`: Dec
+   * `-s`: List of science images in a csv with header `path observation_id sca mjd band`.
+   * `-t`: List of template images in a csv with header `path observation_id sca mjd band`. 
+   * `--base-path`: Parent path for ``--template-path`` and ``--science-path``.
 
 Sample API for an ASDF file:
 ```
