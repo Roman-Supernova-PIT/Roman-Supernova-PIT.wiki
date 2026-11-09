@@ -74,7 +74,7 @@ Command inputs:
    * `--temp-dir`: Directory to write temporary files.
    * `--output-dir`: Directory to write files for keeps. 
 
-Example call from AWS:
+Example call (AWS, ECS RunTask):
 ```
         "Command": [
           "python",
