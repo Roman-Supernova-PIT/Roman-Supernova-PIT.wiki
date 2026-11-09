@@ -57,6 +57,12 @@ Provenances:
    * (Output) a DiaObject provenance [thought required]
    * (Output) a DiaSource provenance
 
+Compute: 
+   * Runtime: ~few min (one science/template pair)
+   * CPUs: 1
+   * GPUs: 1 (optional)
+   * RAM: x (one science/template pair)
+
 Command inputs:
    * `--config`: Path to the sidecar config file.
    * `--image-collection`: For now, this should always be "manual_rdm".
@@ -141,6 +147,11 @@ Provenances:
    * (Input) an Image provenance
    * (Output) a Lightcurve provenance
 
+Compute: 
+   * Runtime: ~few min (one science/template pair)
+   * CPUs: 1
+   * GPUs: 1 (optional)
+   * RAM: x (one science/template pair)
 
 Sample API for an ASDF file:
 ```
