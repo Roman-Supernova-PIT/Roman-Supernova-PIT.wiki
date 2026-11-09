@@ -1,7 +1,9 @@
 Overview
 ========
 
-All of this assumes all codes are running in database mode, as it's for our pipeline.
+All of this assumes all codes are running in database mode, as it's for our pipeline. 
+
+All software to be delivered to the community should have its own independent documentation. See the ["narrative documentation"](https://roman-supernova-pit.github.io/package-template/docs.html) section of our packaging guidelines.
 
 "Inputs" are the things that the orchestration will need to supply to the code so it can run. You should list "high-level" inputs (e.g., "an L2 image, RA, Dec") as well as "command inputs", which describe each input into an actual command to run the code. Many of the codes below will have additional options that can be specified on the command-line, but that are better specified in a config file. This may include options for which PSF we're using, etc. You may be asked to move these sorts of things to a config file in the future.
 
@@ -211,11 +213,8 @@ python campari/pipeline.py \
 
 Compute:
    * Runtime: Approximately 30 seconds per image used when using Gaussian PSFs. STPSFs, which are very slow, can balloon this.
-
    * CPUs: 1 (However, can be run in parallel for faster processing for small scale analyses.)
-
-   * GPUs: Not GPU enabled.
-
+   * GPUs: 1 (optional)
    * RAM: Peaks at about 0.6 GB, regardless of number of images in single threaded mode. 
 
 <img width="576" height="455" alt="image" src="https://github.com/user-attachments/assets/366578f4-0a18-426a-b4c0-1eac1176efe3" />
