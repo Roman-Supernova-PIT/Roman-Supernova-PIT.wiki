@@ -104,15 +104,15 @@ Example call from AWS:
 phrosty
 -------
 
-Lightcurves via difference imaging
+Summary: Lightcurves via difference imaging and forced photometry.
+
+Documentation: [Link](https://roman-supernova-pit.github.io/phrosty/usage.html#phrosty-functionality) 
 
 Triggered by:
    * New DiaObject either from sidecar (min. 2 detections, any epoch/filter) an external source (e.g. RAPID)
    * One new image that includes the existing DiaObject
    * "Completion" of observations for a given DiaObject (need to define "completion"--maybe _N_ consecutive observations with S/N < _x_?) (the complete LC run will yield the updated positions that are passed to campari).
    * Manually
-
-See [the documentation](https://roman-supernova-pit.github.io/phrosty/usage.html#phrosty-functionality) for API details. 
 
 Inputs (high-level): _x_ template images (L2), _y_ science images (L2), RA, Dec, band, object ID.
 
