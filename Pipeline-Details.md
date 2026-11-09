@@ -1,5 +1,3 @@
-Project tracking : https://github.com/orgs/Roman-Supernova-PIT/projects/10
-
 Overview
 ========
 
