@@ -38,7 +38,7 @@ Triggered by:
    * New science image(s) becoming available
    * Manually
 
-Inputs: two L2 images, a science image, and a template image
+Inputs (high-level): two L2 images, a science image, and a template image
 
 Database Outputs:
    * DiaObject records in the database
@@ -114,7 +114,7 @@ Triggered by:
 
 See [the documentation](https://roman-supernova-pit.github.io/phrosty/usage.html#phrosty-functionality) for API details. 
 
-Inputs (high-level): _x_ template images, _y_ science images, RA, Dec, band, object ID.
+Inputs (high-level): _x_ template images (L2), _y_ science images (L2), RA, Dec, band, object ID.
 
 Database Outputs:
    * Lightcurve record saved to the database (both table record and file)
