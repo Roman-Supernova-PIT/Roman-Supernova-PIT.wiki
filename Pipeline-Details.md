@@ -55,7 +55,7 @@ Compute:
    * Runtime: ~few min (one science/template pair)
    * CPUs: 1
    * GPUs: 1 (optional)
-   * RAM: x (one science/template pair)
+   * RAM: If assumed to be the same as `phrosty`, 48 GB (see `phrosty` section)
 
 Command inputs:
    * `--config`: Path to the sidecar config file.
@@ -138,7 +138,7 @@ Compute:
    * Runtime: ~few min (one science/template pair)
    * CPUs: 1
    * GPUs: 1 (optional)
-   * RAM: x (one science/template pair)
+   * RAM: 47550.87 MB (48 GB) (profiled using `tracemalloc.get_traced_memory()` on 2 OpenUniverse images)
 
 Command inputs:
    * `--oid`: Object name/DiaObject ID 
