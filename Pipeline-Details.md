@@ -505,11 +505,25 @@ Summary: Runs frankenblast to get host galaxy properties
 * (output) host properties fit provenance (?)
 
 **Compute**
-*Runtime: ~6 minutes per galaxy
-*CPUs: 1
-*GPUs: None
-*RAM: 2GB
+* Runtime: ~6 minutes per galaxy
+* CPUs: 1
+* GPUs: None
+* RAM: 2GB
 
+**Command Inputs**
+```
+python witchesbrew.py \
+  --diaobject-id 1234 \
+  --provenance-id 1234 \
+  --galid 12345678 \
+  --field deep \
+  --ra 0.000 \
+  --dec 0.000 \
+  --magnitudes "[20.0, 20.1, 20.2, 20.3, 20.4]" \
+  --magerrs "[0.01, 0.02, 0.03, 0.4, 0.05]" \
+  --lsst-data False \
+  --subaru-data False
+```
 
 SALT LC fits
 
