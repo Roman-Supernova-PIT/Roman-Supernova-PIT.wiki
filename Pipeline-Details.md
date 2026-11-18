@@ -414,6 +414,7 @@ Characterization
 ================
 
 Martini
+-------
 
 **Inputs**
 * RA
@@ -428,6 +429,7 @@ Martini
     * dDLR
 
 Strider
+-------
 
 **Inputs**
 * Wavelength
@@ -441,20 +443,51 @@ Strider
     * redshift - the marginal posterior, primary and competing basins, and coverage-calibrated sets when available
     * signal - signal reliability, without a fitted signal calibration, source probability and grade are null
 
-Frankenblast
+Frankenblast-wrapper
+--------------------
+
+Summary: Runs frankenblast to get host galaxy properties
 
 **Inputs**
+* diaobject_id
+* provenance_id
 * galID
 * field (wide or deep)
 * RA
 * Dec
 * magnitudes
 * magerrs
-* LSST_data (True or False whether LSST photometry is included)
-* subaru_data (True or False whether subaru photometry is included)
+* LSST_data (True or False - whether LSST photometry is included)
+* subaru_data (True or False - whether subaru photometry is included)
 * redshift (can be None if unknown)
 
-**Outputs**
+**Database outputs**
+* logM
+* logM_err_high
+* logM_err_low
+* redshift (sometimes None if redshift was known for the fit)
+* redshift_err_high
+* redshift_err_low
+* logZ
+* logZ_err_high
+* logZ_err_low
+* Av
+* Av_err_high
+* Av_err_low
+* tau (e-folding time)
+* tau_err_high
+* tau_err_low
+* age 
+* age_err_high
+* age_err_low
+* SFR
+* SFR_err_high
+* SFR_err_low
+* logsSFR (in Mdot/yr)
+* logsSFR_err_high
+* logsSFR_err_low
+
+**File Outputs**
 * .h5 file with posteriors
 * parquet file with meta and data including median and 1- 2- and 3-sigma ranges for:
     * log host mass
@@ -465,6 +498,18 @@ Frankenblast
     * age 
     * SFR
     * log sSFR (Mdot/yr)
+
+**Provenances**
+* (input) SN diaobject (?)
+* (input) Host photometry provenance (?)
+* (output) host properties fit provenance (?)
+
+**Compute**
+*Runtime: ~6 minutes per galaxy
+*CPUs: 1
+*GPUs: None
+*RAM: 2GB
+
 
 SALT LC fits
 
