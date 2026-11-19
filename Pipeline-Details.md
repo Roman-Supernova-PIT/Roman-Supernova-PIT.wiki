@@ -649,15 +649,23 @@ Summary: Obtains an early lightcurve classification using Parsnip
 
 External Data communication -- 
 ---------------------------
-Summary:
+Summary: Pulls photometry and redshifts (photo-z or spec-z) from external catalogs
 
 **Inputs**
+* RA 
+* Dec
+* Search radius (arcsecs)
 
 **Database outputs**
+* TBD
 
 **File outputs**
+* TBD
 
 **Provenances**
+* (Input) host galaxy/host association provenance ?
+* (Input) SN diaobject ?
+* (Output) External search provenance?
 
 **Compute**
 * Runtime:
