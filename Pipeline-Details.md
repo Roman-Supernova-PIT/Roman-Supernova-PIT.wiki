@@ -606,7 +606,8 @@ PARSNIP - Early LC classification
 Summary: Obtains an early lightcurve classification using Parsnip
 
 **Inputs**
-
+* path to light curve file. Must include:
+    *
 **Database outputs**
 
 **File outputs**
