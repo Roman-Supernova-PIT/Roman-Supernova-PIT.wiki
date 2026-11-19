@@ -500,6 +500,12 @@ Summary:
 * (input) spectrum provenance
 * (output) spectral classification provenance (?)
 
+**Compute**
+* Runtime:
+* CPUs:
+* GPUs:
+* RAM:
+
 **Command Inputs**
 
 
@@ -565,7 +571,7 @@ Summary: Runs frankenblast to get host galaxy properties
 * (output) host properties fit provenance (?)
 
 **Compute**
-* Runtime: ~6 minutes per galaxy
+* Runtime: ~6 minutes per galaxy (but longer for missing bands)
 * CPUs: 1
 * GPUs: None
 * RAM: 2GB
@@ -597,6 +603,12 @@ Summary:
 
 **Provenances**
 
+**Compute**
+* Runtime:
+* CPUs:
+* GPUs:
+* RAM:
+
 **Command Inputs**
 
 
@@ -606,15 +618,34 @@ PARSNIP - Early LC classification
 Summary: Obtains an early lightcurve classification using Parsnip
 
 **Inputs**
-* path to light curve file. Must include:
-    *
+* path to light curve parquet file. Must include:
+    * Meta:
+        * name
+        * field
+        * redshift (can be nan)
+    * Data
+        * mjd
+        * band
+        * flux
+        * flux_err
+
 **Database outputs**
+* TBD - (is this going in the database? Or elsewhere?)
 
 **File outputs**
+* csv file of predictions (need to double check. can change this)
 
 **Provenances**
+* TBD
+
+**Compute**
+* Runtime: 30s for one object (much faster in bulk)
+* CPUs: TBD - uses multiprocessing
+* GPUs: None
+* RAM: 800 MB
 
 **Command Inputs**
+* TBD
 
 External Data communication -- 
 ---------------------------
@@ -628,9 +659,15 @@ Summary:
 
 **Provenances**
 
+**Compute**
+* Runtime:
+* CPUs:
+* GPUs:
+* RAM:
+
 **Command Inputs**
 
-
+----------------
 RAILS photo-z
 
 Selecting zHD
