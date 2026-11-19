@@ -415,6 +415,7 @@ Characterization
 
 Martini
 -------
+Summary: Identifies the most likely host for Roman transients
 
 **Inputs**
 * RA
@@ -422,11 +423,56 @@ Martini
 * Galaxy Catalog including:
     * Semi-major and semi-minor axis for APA method
     * Ellipse coefficients for GE method
-**Returns**
+
+**Database Outputs**
+* hostgal_1
+* ra_1
+* dec_1
+* x_centroid_1
+* y_centroid_1
+* orientation_sky_1
+* kron_radius_1
+* ixx_1
+* ixy_1
+* iyy_1
+* semimajor_1
+* semiminor_1
+* soc_key_1
+* ddlr_1
+* sep_1
+* dlr_1
+* hostgal_2
+* ra_2
+* dec_2
+* x_centroid_2
+* y_centroid_2
+* orientation_sky_2
+* kron_radius_2
+* ixx_2
+* ixy_2
+* iyy_2
+* semimajor_2
+* semiminor_2
+* soc_key_2
+* ddlr_2
+* sep_2
+* dlr_2
+
+**File Outputs**
 * Galaxy catalog sorted by dDLR with additional columns:
     * Seperation
     * DLR
     * dDLR
+
+**Provenances**
+* (input) Diaobject provenance (?)
+* (output) Host association provenance
+
+**Compute**
+* Runtime: < 1s per object (400 objects per 30 seconds)
+* CPUs: 1
+* GPUs: None
+* RAM: 100 MB
 
 Strider
 -------
