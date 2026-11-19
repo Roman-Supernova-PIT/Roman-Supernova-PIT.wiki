@@ -474,6 +474,9 @@ Summary: Identifies the most likely host for Roman transients
 * GPUs: None
 * RAM: 100 MB
 
+**Command Inputs**
+
+
 Strider
 -------
 Summary: 
@@ -492,6 +495,10 @@ Summary:
     * classification - raw calibrated class probabilities
     * redshift - the marginal posterior, primary and competing basins, and coverage-calibrated sets when available
     * signal - signal reliability, without a fitted signal calibration, source probability and grade are null
+
+**Provenances**
+* (input) spectrum provenance
+* (output) spectral classification provenance (?)
 
 **Command Inputs**
 
@@ -579,12 +586,49 @@ python witchesbrew.py \
 ```
 
 SALT LC fits
+------------
+Summary:
 
-SCONE
+**Inputs**
 
-PARSNIP
+**Database outputs**
+
+**File outputs**
+
+**Provenances**
+
+**Command Inputs**
+
+
+
+PARSNIP - Early LC classification
+----------------------------------
+Summary: Obtains an early lightcurve classification using Parsnip
+
+**Inputs**
+
+**Database outputs**
+
+**File outputs**
+
+**Provenances**
+
+**Command Inputs**
 
 External Data communication -- 
+---------------------------
+Summary:
+
+**Inputs**
+
+**Database outputs**
+
+**File outputs**
+
+**Provenances**
+
+**Command Inputs**
+
 
 RAILS photo-z
 
@@ -593,3 +637,6 @@ Selecting zHD
 Host spec
 
 spec standardization - 
+
+SCONE
+
