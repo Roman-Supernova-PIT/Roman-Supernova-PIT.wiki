@@ -640,7 +640,7 @@ Summary: Obtains an early lightcurve classification using Parsnip
 
 **Compute**
 * Runtime: 30s for one object (much faster in bulk)
-* CPUs: TBD - uses multiprocessing
+* CPUs: 8 (default)
 * GPUs: None
 * RAM: 800 MB
 
