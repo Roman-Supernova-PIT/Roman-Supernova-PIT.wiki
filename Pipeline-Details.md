@@ -476,6 +476,7 @@ Summary: Identifies the most likely host for Roman transients
 
 Strider
 -------
+Summary: 
 
 **Inputs**
 * Wavelength
@@ -483,11 +484,17 @@ Strider
 * Flux error (wavelength, visit)
 * Observer times (times of visits)
 
-**Outputs**
+**Database Outputs**
+
+
+**File Outputs**
 * results dictionary with:
     * classification - raw calibrated class probabilities
     * redshift - the marginal posterior, primary and competing basins, and coverage-calibrated sets when available
     * signal - signal reliability, without a fitted signal calibration, source probability and grade are null
+
+**Command Inputs**
+
 
 Frankenblast-wrapper
 --------------------
