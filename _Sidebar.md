@@ -10,6 +10,7 @@
 * [[Pipeline Details]]
     * Infrastructure Details
         * [[SNDB (the Supernova PIT database)]]
+    * [[Pipeline Use Cases]]
 * [[Links to Information]]
 * [[Programing Resource Library]]
 * [[Pipeline Development Timeline]]
