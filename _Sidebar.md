@@ -7,7 +7,7 @@
         * [[SMDC Node Testing]]
         * [[SMDC Node Availability]]
 * [[Roles]]
-* [[Pipeline Details]]
+* [[Pipeline Component Details]]
     * Infrastructure Details
         * [[SNDB (the Supernova PIT database)]]
     * [[Pipeline Use Cases]]
