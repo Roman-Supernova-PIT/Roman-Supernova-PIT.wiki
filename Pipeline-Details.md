@@ -623,6 +623,7 @@ Summary: Obtains an early lightcurve classification using Parsnip
         * name
         * field
         * redshift (can be nan)
+        * host galaxy redshift (can be nan) 
     * Data
         * mjd
         * band
