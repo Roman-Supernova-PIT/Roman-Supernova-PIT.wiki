@@ -1,4 +1,4 @@
-Here are some papers you can cite for key components of Roman
+Here are some papers you can cite for key components of Roman. Additionally a few acknowledgement templates are hosted in [RODs](https://roman-docs.stsci.edu/roman-acknowledgements-and-citation-guidelines).
 
 ## Hardware
 
