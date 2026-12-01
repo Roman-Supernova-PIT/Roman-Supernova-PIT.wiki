@@ -15,31 +15,22 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
                      'mag_errs' : array                     # Array of floats, the associated errors of each filter listed in 'filters'
                      'filepath': str or Path                # If we want to save a path of file with potentially more information
                   },
-    'data': {.       #NOTE: possibly only logM in database, all others in parquet file
+    'data': {
                      'logM': float                          # log stellar mass in solar masses (log[M/M_dot])
                      'logM_err_high': float                 # upper 1-sigma error on log mass
                      'logM_err_low': float                  # lower 1-sigma error on log mass
-                     'logZ': float                          # log metallicity in solar metallicity (log[Z/Z_dot])
-                     'logZ_err_high': float                 # upper 1-sigma error on log metallicity
-                     'logZ_err_low': float                  # lower 1-sigma error on log metallicity
-                     'age': float                           # galaxy age in Gyrs. May be prospector tage (just the age) or mass weighted age 
-                     'age_err_high': float                  # upper 1-sigma error on age
-                     'age_err_low': float                   # lower 1-sigma error on age
-                     'Av': float                            # dust attenuation in mags (for V band)
-                     'Av_err_high': float                   # upper 1-sigma error on A_v
-                     'Av_err_low': float                    # lower 1-sigma error on A_v
                      'redshift': float                      # either a fixed redshift value, or fit redshift associated with 'redshift_prior'
                      'redshift_err_high': float             # upper 1-sigma error on redshift
                      'redshift_err_low': float              # lower 1-sigma error on redshift 
+                     'SFR': float                           # Star formation rate associated with 'SFR_model' model (in M_dot per yr)
+                     'SFR_err_high': float                  # upper 1-sigma error on SFR
+                     'SFR_err_low': float                   # lower 1-sigma error on SFR
                      'sSFR': float                          # Specific star formation rate associated with 'SFR_model' model (in M_dot per yr)
                      'sSFR_err_high': float                 # upper 1-sigma error on sSFR
                      'sSFR_err_low': float                  # lower 1-sigma error on sSFR
-                     'logAGNtau': float.                    # log AGN optical depth 
-                     'logAGNtau_err_high': float            # upper 1-sigma error on logAGNtau
-                     'logAGNtau_err_low': float             # lower 1-sigma error on logAGNtau
-                     'fAGN': float                          # fractional AGN contribution to the galaxy luminosity
-                     'fAGN_err_high': float                 # upper 1-sigma error on fAGN
-                     'fAGN_err_low': float                  # lower 1-sigma error on fAGN
+                     'color': float                         # U-R color
+                     'color_err_high': float                # upper 1-sigma error on color
+                     'color_err_low': float                 # low 1-sigma error on color
                  }
   }
 ```
@@ -48,7 +39,23 @@ A dict, described below.  Note that the keywords in the various `meta` fields ar
 # Output File Type
 
 - h5 files to save the chains/all fit info for each host galaxy
-- parquet file with attributes
+- parquet file with all host galaxy attributes:
+    PROPERTIES IN PARQUET BUT NOT IN DATABASE (currently)
+    'logZ': float                          # log metallicity in solar metallicity (log[Z/Z_dot])
+    'logZ_err_high': float                 # upper 1-sigma error on log metallicity
+    'logZ_err_low': float                  # lower 1-sigma error on log metallicity
+    'age': float                           # galaxy age in Gyrs. May be prospector tage (just the age) or mass weighted age 
+    'age_err_high': float                  # upper 1-sigma error on age
+    'age_err_low': float                   # lower 1-sigma error on age
+    'Av': float                            # dust attenuation in mags (for V band)
+    'Av_err_high': float                   # upper 1-sigma error on A_v
+    'Av_err_low': float                    # lower 1-sigma error on A_v    
+    'logAGNtau': float.                    # log AGN optical depth 
+    'logAGNtau_err_high': float            # upper 1-sigma error on logAGNtau
+    'logAGNtau_err_low': float             # lower 1-sigma error on logAGNtau
+    'fAGN': float                          # fractional AGN contribution to the galaxy luminosity
+    'fAGN_err_high': float                 # upper 1-sigma error on fAGN
+    'fAGN_err_low': float                  # lower 1-sigma error on fAGN
 
 # Schema
 
