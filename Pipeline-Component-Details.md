@@ -501,10 +501,10 @@ Summary:
 * (output) spectral classification provenance (?)
 
 **Compute**
-* Runtime:
-* CPUs:
-* GPUs:
-* RAM:
+* Runtime: 2s per _spectrum_ (e.g. ~20 seconds for transient with 10 epochs) on CPU; 0.5s per _spectrum_ on GPU
+* CPUs: 1
+* GPUs: 1 (tested on A100 at NERSC)
+* RAM: up to 10 GB for transients with 100+ spectra (CPU); up to 2 GB (GPU)
 
 **Command Inputs**
 
@@ -676,7 +676,39 @@ Summary: Pulls photometry and redshifts (photo-z or spec-z) from external catalo
 
 **Command Inputs**
 
-----------------
+Spectral Standardization --
+-----------------------
+Summary: Performs standardization of SNe Ia
+
+**Inputs**
+* SNe Ia spectra and/or SNe Ia lightcurves
+* redshift
+* estimated time of peak brightness
+* host mass?
+* trained salt model?
+
+**Database outputs**
+* time shift
+* color shift
+* brightness shift
+
+**File outputs**
+
+
+**Provenances**
+* (input) SN diaobject
+* (input) SN lightcurve/spectra provenance
+* (output) Standardization provenance
+
+**Compute**
+* Runtime: 10s per supernova
+* CPUs: 1
+* GPUs: 1 (recommended; Note - at least 20 SN to take advantage of GPU)
+* RAM: 5 GB
+
+**Command Inputs**
+
+--------------------
 RAILS photo-z
 
 Selecting zHD
