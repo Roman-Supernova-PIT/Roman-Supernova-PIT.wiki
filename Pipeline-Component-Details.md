@@ -715,7 +715,5 @@ Selecting zHD
 
 Host spec
 
-spec standardization - 
-
 SCONE
 
