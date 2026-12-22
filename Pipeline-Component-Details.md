@@ -679,7 +679,7 @@ Summary: Binary classification (SN Ia vs non-SN Ia) of transient light curves us
 * (input) Transient photometry provenance
 * (output) Transient type provenance
 
-**Compute** (SMDC compute node)
+**Compute** 
 * Runtime: ~0.9 s per transient (fitting: 19 s, classification: 2 s, for 23 transients)
 * CPUs: 1
 * GPUs: None
