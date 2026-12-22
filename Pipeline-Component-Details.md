@@ -675,9 +675,9 @@ Summary: Binary classification (SN Ia vs non-SN Ia) of transient light curves us
 * CSV files of the full fit parameters, their errors and goodness of fit
 
 **Provenances**
-* (input) SN diaobject provenance
-* (input) SN photometry provenance
-* (output) SN type provenance
+* (input) Transient diaobject provenance
+* (input) Transient photometry provenance
+* (output) Transient type provenance
 
 **Compute** (SMDC compute node)
 * Runtime: ~0.9 s per transient (fitting: 19 s, classification: 2 s, for 23 transients)
@@ -687,19 +687,21 @@ Summary: Binary classification (SN Ia vs non-SN Ia) of transient light curves us
 
 **Command Inputs**
 
+**Command Inputs**
+
 ```
-roman-scmf-fit \
-  --lc-dir /path/to/lc_dir \
-  --field ALL \
-  --n-comp 2 \
-  --mjd-min 61927 \
-  --mjd-max 62672
+roman-scmf-fit
+  --lc-dir /path/to/lc_dir     # required: folder with the HEAD/PHOT light curves
+  --field ALL                  # optional: N_WIDE | S_WIDE | N_DEEP | S_DEEP | WIDE | DEEP | ALL (default: ALL)
+  --n-comp 2                   # optional: number of FPCA components, 1-4 (default: 2)
+  --mjd-min 61927              # optional: keep observations with MJD >= this (default: no cut)
+  --mjd-max 62672              # optional: keep observations with MJD <= this (default: no cut)
 ```
 
 ```
-roman-scmf-classify \
-  --field ALL \
-  --threshold 0.5
+roman-scmf-classify
+  --field ALL                  # optional: field used in roman-scmf-fit (default: ALL)
+  --threshold 0.5              # optional: SN Ia if P_SNIa > threshold (default: 0.5)
 ```
 
 External Data communication -- 
