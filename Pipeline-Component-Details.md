@@ -670,9 +670,9 @@ Summary: Binary classification (SN Ia vs non-SN Ia) of transient light curves us
 * P_SNIa - probability of being an SN Ia
 
 **File outputs**
-* fpca_features_<field>.csv - FPCA features per light curve (peak absolute magnitude and FPCA weights per band, redshift)
-* classified_<field>_threshold_<t>.csv - SNID, P_SNIa, Best_Type (SNIa / Non-SNIa)
-* auxiliary/fpca_long_<field>.csv, auxiliary/fpca_wide_<field>.csv - full fit parameters, their errors and goodness of fit
+* CSV file of FPCA features per light curve (peak absolute magnitude and FPCA weights per band, redshift)
+* CSV file of classifications (SNID, P_SNIa, Best_Type: SNIa / Non-SNIa)
+* CSV files of the full fit parameters, their errors and goodness of fit
 
 **Provenances**
 * (input) SN diaobject provenance
@@ -686,14 +686,21 @@ Summary: Binary classification (SN Ia vs non-SN Ia) of transient light curves us
 * RAM: ~190 MB
 
 **Command Inputs**
-* roman-scmf-fit
-    * --lc-dir : folder with the light curves (required)
-    * --field : N_WIDE, S_WIDE, N_DEEP, S_DEEP, WIDE, DEEP or ALL (default ALL)
-    * --n-comp : number of FPCA components (default 2)
-    * --mjd-min, --mjd-max : MJD cut (default: none)
-* roman-scmf-classify
-    * --field : same field as used in fitting (default ALL)
-    * --threshold : SN Ia probability threshold (default 0.5)
+
+```
+roman-scmf-fit \
+  --lc-dir /path/to/lc_dir \
+  --field ALL \
+  --n-comp 2 \
+  --mjd-min 61927 \
+  --mjd-max 62672
+```
+
+```
+roman-scmf-classify \
+  --field ALL \
+  --threshold 0.5
+```
 
 External Data communication -- 
 ---------------------------
