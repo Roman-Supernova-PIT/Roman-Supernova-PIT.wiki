@@ -648,6 +648,53 @@ Summary: Obtains an early lightcurve classification using Parsnip
 **Command Inputs**
 * TBD
 
+
+roman_scmf
+----------
+Summary: Binary classification (SN Ia vs non-SN Ia) of transient light curves using FPCA (light-curve fitter) and CatBoost (classifier).
+
+**Inputs**
+* Light curves (HEAD/PHOT FITS files), with:
+    * Meta:
+        * SNID
+        * REDSHIFT_HELIO
+        * REDSHIFT_HELIO_ERR (optional)
+    * Data
+        * MJD
+        * BAND
+        * FLUXCAL
+        * FLUXCALERR
+        * FIELD (optional)
+
+**Database outputs**
+* P_SNIa - probability of being an SN Ia
+
+**File outputs**
+* fpca_features_<field>.csv - FPCA features per light curve (peak absolute magnitude and FPCA weights per band, redshift)
+* classified_<field>_threshold_<t>.csv - SNID, P_SNIa, Best_Type (SNIa / Non-SNIa)
+* auxiliary/fpca_long_<field>.csv, auxiliary/fpca_wide_<field>.csv - full fit parameters, their errors and goodness of fit
+
+**Provenances**
+* (input) SN diaobject provenance
+* (input) SN photometry provenance
+* (output) SN type provenance
+
+**Compute** (SMDC compute node)
+* Runtime: ~0.9 s per transient (fitting: 19 s, classification: 2 s, for 23 transients)
+* CPUs: 1
+* GPUs: None
+* RAM: ~190 MB
+
+**Command Inputs**
+* roman-scmf-fit
+    * --lc-dir : folder with the light curves (required)
+    * --field : N_WIDE, S_WIDE, N_DEEP, S_DEEP, WIDE, DEEP or ALL (default ALL)
+    * --n-comp : number of FPCA components (default 2)
+    * --mjd-min, --mjd-max : MJD cut (default: none)
+* roman-scmf-classify
+    * --field : same field as used in fitting (default ALL)
+    * --threshold : SN Ia probability threshold (default 0.5)
+
 External Data communication -- 
 ---------------------------
 Summary: Pulls photometry and redshifts (photo-z or spec-z) from external catalogs
