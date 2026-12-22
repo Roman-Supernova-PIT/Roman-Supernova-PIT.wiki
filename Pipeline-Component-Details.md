@@ -671,7 +671,7 @@ Summary: Binary classification (SN Ia vs non-SN Ia) of Roman HLTDS transient lig
 
 **File outputs**
 * CSV file of FPCA features per light curve (peak absolute magnitude and FPCA weights per band, redshift)
-* CSV file of classifications (SN Ia probability (P_SNIa) Best_Type: SNIa / Non-SNIa)
+* CSV file of classifications (SN Ia probability (P_SNIa), Best_Type: SNIa / Non-SNIa)
 * CSV files of the full fit parameters, their errors and goodness of fit
 
 **Provenances**
