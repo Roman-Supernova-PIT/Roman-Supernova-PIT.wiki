@@ -651,7 +651,7 @@ Summary: Obtains an early lightcurve classification using Parsnip
 
 roman_scmf
 ----------
-Summary: Binary classification (SN Ia vs non-SN Ia) of transient light curves using FPCA (light-curve fitter) and CatBoost (classifier).
+Summary: Binary classification (SN Ia vs non-SN Ia) of Roman HLTDS transient light curves using FPCA (light-curve fitter) and CatBoost (classifier).
 
 **Inputs**
 * Light curves (HEAD/PHOT FITS files), with:
