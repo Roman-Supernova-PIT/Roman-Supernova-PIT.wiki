@@ -685,7 +685,7 @@ Summary: Binary classification (SN Ia vs non-SN Ia) of transient light curves us
 * GPUs: None
 * RAM: ~190 MB
 
-**Command Inputs**
+
 
 **Command Inputs**
 
