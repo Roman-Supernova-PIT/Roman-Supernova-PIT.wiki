@@ -671,7 +671,7 @@ Summary: Binary classification (SN Ia vs non-SN Ia) of transient light curves us
 
 **File outputs**
 * CSV file of FPCA features per light curve (peak absolute magnitude and FPCA weights per band, redshift)
-* CSV file of classifications (SNID, P_SNIa, Best_Type: SNIa / Non-SNIa)
+* CSV file of classifications (P_SNIa, Best_Type: SNIa / Non-SNIa)
 * CSV files of the full fit parameters, their errors and goodness of fit
 
 **Provenances**
@@ -691,7 +691,7 @@ Summary: Binary classification (SN Ia vs non-SN Ia) of transient light curves us
 
 ```
 roman-scmf-fit
-  --lc-dir /path/to/lc_dir     # required: folder with the HEAD/PHOT light curves
+  --lc-dir /path/to/lc_dir     # required: folder with the HEAD/PHOT FITS files
   --field ALL                  # optional: N_WIDE | S_WIDE | N_DEEP | S_DEEP | WIDE | DEEP | ALL (default: ALL)
   --n-comp 2                   # optional: number of FPCA components, 1-4 (default: 2)
   --mjd-min 61927              # optional: keep observations with MJD >= this (default: no cut)
